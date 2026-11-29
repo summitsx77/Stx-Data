@@ -1,4 +1,4 @@
-2026-11-22 15:13 UTC
+2026-11-29 03:35 UTC
 french F-F_Research_Data_Factors_CSV.zip: OK
 french F-F_Research_Data_5_Factors_2x3_CSV.zip: OK
 french F-F_Momentum_Factor_CSV.zip: OK
@@ -32,74 +32,5 @@ french Emerging_Markets_6_Portfolios_ME_BE-ME_CSV.zip: OK
 french Developed_Mom_Factor_CSV.zip: OK
 french Developed_ex_US_Mom_Factor_CSV.zip: OK
 cik_ext: 819 Labels, 852 CIKs (davon per Name 22, per Muster 56)
-fsds 2009q1: 0 Werte, 0 Firmen
-fsds 2009q2: 728 Werte, 12 Firmen
-fsds 2009q3: 31311 Werte, 361 Firmen
-fsds 2009q4: 34244 Werte, 392 Firmen
-fsds 2010q1: 33187 Werte, 396 Firmen
-fsds 2010q2: 26987 Werte, 390 Firmen
-fsds 2010q3: 54209 Werte, 602 Firmen
-fsds 2010q4: 57373 Werte, 634 Firmen
-fsds 2011q1: 64909 Werte, 643 Firmen
-fsds 2011q2: 47489 Werte, 645 Firmen
-fsds 2011q3: 61970 Werte, 671 Firmen
-fsds 2011q4: 63480 Werte, 673 Firmen
-fsds 2012q1: 76974 Werte, 683 Firmen
-fsds 2012q2: 50477 Werte, 683 Firmen
-fsds 2012q3: 63892 Werte, 678 Firmen
-fsds 2012q4: 64356 Werte, 687 Firmen
-fsds 2013q1: 78813 Werte, 673 Firmen
-fsds 2013q2: 52574 Werte, 686 Firmen
-fsds 2013q3: 64331 Werte, 688 Firmen
-fsds 2013q4: 65225 Werte, 698 Firmen
-fsds 2014q1: 77497 Werte, 678 Firmen
-fsds 2014q2: 52550 Werte, 690 Firmen
-fsds 2014q3: 64365 Werte, 686 Firmen
-fsds 2014q4: 66954 Werte, 700 Firmen
-fsds 2015q1: 79139 Werte, 690 Firmen
-fsds 2015q2: 51987 Werte, 685 Firmen
-fsds 2015q3: 64262 Werte, 690 Firmen
-fsds 2015q4: 65464 Werte, 694 Firmen
-fsds 2016q1: 80560 Werte, 690 Firmen
-fsds 2016q2: 50865 Werte, 685 Firmen
-fsds 2016q3: 58062 Werte, 620 Firmen
-fsds 2016q4: 64547 Werte, 678 Firmen
-fsds 2017q1: 78491 Werte, 674 Firmen
-fsds 2017q2: 50652 Werte, 672 Firmen
-fsds 2017q3: 62644 Werte, 662 Firmen
-fsds 2017q4: 63105 Werte, 669 Firmen
-fsds 2018q1: 76619 Werte, 656 Firmen
-fsds 2018q2: 52424 Werte, 666 Firmen
-fsds 2018q3: 62602 Werte, 660 Firmen
-fsds 2018q4: 63612 Werte, 663 Firmen
-fsds 2019q1: 76458 Werte, 647 Firmen
-fsds 2019q2: 54373 Werte, 662 Firmen
-fsds 2019q3: 64898 Werte, 651 Firmen
-fsds 2019q4: 67961 Werte, 656 Firmen
-fsds 2020q1: 78353 Werte, 650 Firmen
-fsds 2020q2: 50446 Werte, 645 Firmen
-fsds 2020q3: 65776 Werte, 649 Firmen
-fsds 2020q4: 65935 Werte, 650 Firmen
-fsds 2021q1: 71846 Werte, 649 Firmen
-fsds 2021q2: 50076 Werte, 647 Firmen
-fsds 2021q3: 64107 Werte, 647 Firmen
-fsds 2021q4: 64011 Werte, 645 Firmen
-fsds 2022q1: 62058 Werte, 648 Firmen
-fsds 2022q2: 49311 Werte, 641 Firmen
-fsds 2022q3: 62991 Werte, 638 Firmen
-fsds 2022q4: 64435 Werte, 640 Firmen
-fsds 2023q1: 60435 Werte, 640 Firmen
-fsds 2023q2: 50061 Werte, 641 Firmen
-fsds 2023q3: 63071 Werte, 632 Firmen
-fsds 2023q4: 64240 Werte, 638 Firmen
-fsds 2024q1: 60080 Werte, 632 Firmen
-fsds 2024q2: 50881 Werte, 643 Firmen
-fsds 2024q3: 62008 Werte, 634 Firmen
-fsds 2024q4: 64097 Werte, 636 Firmen
-fsds 2025q1: 59224 Werte, 631 Firmen
-fsds 2025q2: 49333 Werte, 635 Firmen
-fsds 2025q3: 61022 Werte, 625 Firmen
-fsds 2025q4: 62498 Werte, 631 Firmen
-fsds 2026q1: 56987 Werte, 619 Firmen
 fsds 2026q2: 47257 Werte, 617 Firmen
 fsds 2026q3: 59908 Werte, 614 Firmen
