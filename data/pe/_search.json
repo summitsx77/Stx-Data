@@ -1,15 +1,15 @@
 {
  "III": {
   "cands": [
-   "0P0000JPRM",
    "0P0000JL1O",
    "0P00008ZLL",
+   "0P0000JPRM",
    "0P0000JPRO",
    "0P0000JPRN",
    "0P0000JDDQ",
    "0P0000Q1WU",
-   "0P0001T5RX",
    "0P0005XYQR",
+   "0P0001T5RX",
    "0P0001LWGV",
    "0P00037JML",
    "0P0001TKN5"
@@ -18,24 +18,7 @@
    {
     "term": "GB00B1YW4409",
     "type": "security",
-    "score": 33.989014,
-    "value": {
-     "performanceID": "0P0000JPRM",
-     "securityID": "0P0000JPRM",
-     "isin": "GB00B1YW4409",
-     "exchange": "XSWX",
-     "exchangeName": "SIX Swiss Exchange",
-     "investmentType": "FC",
-     "name": "3i Group Plc",
-     "shortName": "3i Group Ord",
-     "hasReport": false,
-     "exchangeCountry": "CHE"
-    }
-   },
-   {
-    "term": "GB00B1YW4409",
-    "type": "security",
-    "score": 33.60613,
+    "score": 34.6384,
     "value": {
      "performanceID": "0P0000JL1O",
      "securityID": "0P0000JL1O",
@@ -54,7 +37,7 @@
    {
     "term": "GB00B1YW4409",
     "type": "security",
-    "score": 33.484173,
+    "score": 34.286747,
     "value": {
      "performanceID": "0P00008ZLL",
      "securityID": "E0GBR00IH4",
@@ -73,7 +56,24 @@
    {
     "term": "GB00B1YW4409",
     "type": "security",
-    "score": 31.35904,
+    "score": 33.074245,
+    "value": {
+     "performanceID": "0P0000JPRM",
+     "securityID": "0P0000JPRM",
+     "isin": "GB00B1YW4409",
+     "exchange": "XSWX",
+     "exchangeName": "SIX Swiss Exchange",
+     "investmentType": "FC",
+     "name": "3i Group Plc",
+     "shortName": "3i Group Ord",
+     "hasReport": false,
+     "exchangeCountry": "CHE"
+    }
+   },
+   {
+    "term": "GB00B1YW4409",
+    "type": "security",
+    "score": 32.109108,
     "value": {
      "performanceID": "0P0000JPRO",
      "securityID": "0P0000JPRO",
@@ -92,7 +92,7 @@
    {
     "term": "GB00B1YW4409",
     "type": "security",
-    "score": 30.836472,
+    "score": 31.773043,
     "value": {
      "performanceID": "0P0000JPRN",
      "securityID": "0P0000JPRN",
@@ -111,7 +111,7 @@
    {
     "term": "GB00B1YW4409",
     "type": "security",
-    "score": 30.417297,
+    "score": 31.35418,
     "value": {
      "performanceID": "0P0000JDDQ",
      "securityID": "0P0000JDDQ",
@@ -130,7 +130,7 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 35.48933,
+    "score": 34.79321,
     "value": {
      "performanceID": "0P0000Q1WU",
      "securityID": "0P0000Q1WU",
@@ -150,7 +150,7 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 33.90043,
+    "score": 34.4395,
     "value": {
      "performanceID": "0P0000JL1O",
      "securityID": "0P0000JL1O",
@@ -169,7 +169,7 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 32.50832,
+    "score": 32.888012,
     "value": {
      "performanceID": "0P00008ZLL",
      "securityID": "E0GBR00IH4",
@@ -188,27 +188,7 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 32.32122,
-    "value": {
-     "performanceID": "0P0001T5RX",
-     "securityID": "0P0001T5RX",
-     "companyID": "0C00000Q5R",
-     "isin": "US88579N1054",
-     "companyName": "3i Group PLC",
-     "exchange": "XDUS",
-     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
-     "ticker": "IGQ",
-     "investmentType": "EQ",
-     "name": "3i Group PLC ADR",
-     "shortName": "3i Group PLC ADR",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "3i Group",
-    "type": "security",
-    "score": 32.32122,
+    "score": 32.27318,
     "value": {
      "performanceID": "0P0005XYQR",
      "securityID": "0P0005XYQR",
@@ -228,7 +208,27 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 32.229725,
+    "score": 32.27318,
+    "value": {
+     "performanceID": "0P0001T5RX",
+     "securityID": "0P0001T5RX",
+     "companyID": "0C00000Q5R",
+     "isin": "US88579N1054",
+     "companyName": "3i Group PLC",
+     "exchange": "XDUS",
+     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
+     "ticker": "IGQ",
+     "investmentType": "EQ",
+     "name": "3i Group PLC ADR",
+     "shortName": "3i Group PLC ADR",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "3i Group",
+    "type": "security",
+    "score": 31.69716,
     "value": {
      "performanceID": "0P0000JPRM",
      "securityID": "0P0000JPRM",
@@ -245,7 +245,7 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 31.101606,
+    "score": 31.615961,
     "value": {
      "performanceID": "0P0000JPRN",
      "securityID": "0P0000JPRN",
@@ -264,7 +264,7 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 30.982471,
+    "score": 31.46859,
     "value": {
      "performanceID": "0P0001LWGV",
      "securityID": "0P0001LWGV",
@@ -284,7 +284,26 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 30.725317,
+    "score": 31.177153,
+    "value": {
+     "performanceID": "0P0000JDDQ",
+     "securityID": "0P0000JDDQ",
+     "isin": "GB00B1YW4409",
+     "exchange": "XFRA",
+     "exchangeName": "Frankfurt Stock Exchange",
+     "ticker": "IGQ5",
+     "investmentType": "FC",
+     "name": "3i Group Plc",
+     "shortName": "3i Group Ord",
+     "hasReport": false,
+     "exchangeCountry": "DEU",
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "3i Group",
+    "type": "security",
+    "score": 31.096523,
     "value": {
      "performanceID": "0P00037JML",
      "securityID": "0P00037JML",
@@ -304,7 +323,7 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 30.725317,
+    "score": 31.096523,
     "value": {
      "performanceID": "0P0001TKN5",
      "securityID": "0P0001TKN5",
@@ -324,26 +343,7 @@
    {
     "term": "3i Group",
     "type": "security",
-    "score": 30.682434,
-    "value": {
-     "performanceID": "0P0000JDDQ",
-     "securityID": "0P0000JDDQ",
-     "isin": "GB00B1YW4409",
-     "exchange": "XFRA",
-     "exchangeName": "Frankfurt Stock Exchange",
-     "ticker": "IGQ5",
-     "investmentType": "FC",
-     "name": "3i Group Plc",
-     "shortName": "3i Group Ord",
-     "hasReport": false,
-     "exchangeCountry": "DEU",
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "3i Group",
-    "type": "security",
-    "score": 30.447027,
+    "score": 30.801878,
     "value": {
      "performanceID": "0P0000JPRO",
      "securityID": "0P0000JPRO",
@@ -362,7 +362,7 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 39.56678,
+    "score": 39.749687,
     "value": {
      "performanceID": "0P0000Q1WU",
      "securityID": "0P0000Q1WU",
@@ -382,7 +382,7 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 36.548367,
+    "score": 37.046444,
     "value": {
      "performanceID": "0P0000JL1O",
      "securityID": "0P0000JL1O",
@@ -401,27 +401,7 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 36.096638,
-    "value": {
-     "performanceID": "0P0001T5RX",
-     "securityID": "0P0001T5RX",
-     "companyID": "0C00000Q5R",
-     "isin": "US88579N1054",
-     "companyName": "3i Group PLC",
-     "exchange": "XDUS",
-     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
-     "ticker": "IGQ",
-     "investmentType": "EQ",
-     "name": "3i Group PLC ADR",
-     "shortName": "3i Group PLC ADR",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "3i Group plc",
-    "type": "security",
-    "score": 36.096638,
+    "score": 36.041046,
     "value": {
      "performanceID": "0P0005XYQR",
      "securityID": "0P0005XYQR",
@@ -441,26 +421,27 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 35.053776,
+    "score": 36.041046,
     "value": {
-     "performanceID": "0P00008ZLL",
-     "securityID": "E0GBR00IH4",
-     "isin": "GB00B1YW4409",
-     "exchange": "XLON",
-     "exchangeName": "London Stock Exchange",
-     "ticker": "III",
-     "investmentType": "FC",
-     "name": "3i Group Plc",
-     "shortName": "3i Group Ord",
+     "performanceID": "0P0001T5RX",
+     "securityID": "0P0001T5RX",
+     "companyID": "0C00000Q5R",
+     "isin": "US88579N1054",
+     "companyName": "3i Group PLC",
+     "exchange": "XDUS",
+     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
+     "ticker": "IGQ",
+     "investmentType": "EQ",
+     "name": "3i Group PLC ADR",
+     "shortName": "3i Group PLC ADR",
      "hasReport": false,
-     "exchangeCountry": "GBR",
-     "baseCurrency": "GBP"
+     "exchangeCountry": "DEU"
     }
    },
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 34.683155,
+    "score": 35.151768,
     "value": {
      "performanceID": "0P0001LWGV",
      "securityID": "0P0001LWGV",
@@ -480,7 +461,26 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 34.595684,
+    "score": 35.130737,
+    "value": {
+     "performanceID": "0P00008ZLL",
+     "securityID": "E0GBR00IH4",
+     "isin": "GB00B1YW4409",
+     "exchange": "XLON",
+     "exchangeName": "London Stock Exchange",
+     "ticker": "III",
+     "investmentType": "FC",
+     "name": "3i Group Plc",
+     "shortName": "3i Group Ord",
+     "hasReport": false,
+     "exchangeCountry": "GBR",
+     "baseCurrency": "GBP"
+    }
+   },
+   {
+    "term": "3i Group plc",
+    "type": "security",
+    "score": 34.744267,
     "value": {
      "performanceID": "0P0000JPRM",
      "securityID": "0P0000JPRM",
@@ -497,7 +497,7 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 34.400356,
+    "score": 34.479294,
     "value": {
      "performanceID": "0P00037JML",
      "securityID": "0P00037JML",
@@ -517,7 +517,7 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 34.400356,
+    "score": 34.479294,
     "value": {
      "performanceID": "0P0001TKN5",
      "securityID": "0P0001TKN5",
@@ -537,7 +537,7 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 33.485764,
+    "score": 33.942448,
     "value": {
      "performanceID": "0P0000JPRN",
      "securityID": "0P0000JPRN",
@@ -556,7 +556,7 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 33.067844,
+    "score": 33.523582,
     "value": {
      "performanceID": "0P0000JDDQ",
      "securityID": "0P0000JDDQ",
@@ -575,7 +575,7 @@
    {
     "term": "3i Group plc",
     "type": "security",
-    "score": 32.82596,
+    "score": 32.89788,
     "value": {
      "performanceID": "0P0000JPRO",
      "securityID": "0P0000JPRO",
@@ -603,7 +603,7 @@
    {
     "term": "GB00BJ0LT190",
     "type": "security",
-    "score": 33.258198,
+    "score": 33.099533,
     "value": {
      "performanceID": "0P0001RB22",
      "securityID": "0P0001RB22",
@@ -621,7 +621,7 @@
    {
     "term": "GB00BJ0LT190",
     "type": "security",
-    "score": 31.167643,
+    "score": 31.397184,
     "value": {
      "performanceID": "0P0006AG3N",
      "securityID": "0P0006AG3N",
@@ -638,7 +638,7 @@
    {
     "term": "GB00BJ0LT190",
     "type": "security",
-    "score": 30.052214,
+    "score": 30.276602,
     "value": {
      "performanceID": "0P00008ZNN",
      "securityID": "E0GBR007EI",
@@ -657,7 +657,7 @@
    {
     "term": "HgCapital Trust",
     "type": "security",
-    "score": 56.04239,
+    "score": 55.83981,
     "value": {
      "performanceID": "0P0001RB22",
      "securityID": "0P0001RB22",
@@ -675,7 +675,7 @@
    {
     "term": "HgCapital Trust",
     "type": "security",
-    "score": 53.95439,
+    "score": 54.84048,
     "value": {
      "performanceID": "0P00008ZNN",
      "securityID": "E0GBR007EI",
@@ -694,7 +694,7 @@
    {
     "term": "HgCapital Trust",
     "type": "security",
-    "score": 53.506123,
+    "score": 54.298027,
     "value": {
      "performanceID": "0P0006AG3N",
      "securityID": "0P0006AG3N",
@@ -711,7 +711,7 @@
    {
     "term": "HgCapital Trust plc",
     "type": "security",
-    "score": 57.091614,
+    "score": 56.884415,
     "value": {
      "performanceID": "0P0001RB22",
      "securityID": "0P0001RB22",
@@ -729,7 +729,7 @@
    {
     "term": "HgCapital Trust plc",
     "type": "security",
-    "score": 55.194424,
+    "score": 56.068256,
     "value": {
      "performanceID": "0P00008ZNN",
      "securityID": "E0GBR007EI",
@@ -748,7 +748,7 @@
    {
     "term": "HgCapital Trust plc",
     "type": "security",
-    "score": 54.66503,
+    "score": 55.44548,
     "value": {
      "performanceID": "0P0006AG3N",
      "securityID": "0P0006AG3N",
@@ -765,7 +765,7 @@
    {
     "term": "Hg Capital Trust",
     "type": "security",
-    "score": 30.353476,
+    "score": 30.116093,
     "value": {
      "performanceID": "0P0001RB22",
      "securityID": "0P0001RB22",
@@ -783,7 +783,7 @@
    {
     "term": "Hg Capital Trust",
     "type": "security",
-    "score": 28.980501,
+    "score": 29.374859,
     "value": {
      "performanceID": "0P0006AG3N",
      "securityID": "0P0006AG3N",
@@ -800,7 +800,7 @@
    {
     "term": "Hg Capital Trust",
     "type": "security",
-    "score": 27.711971,
+    "score": 28.172686,
     "value": {
      "performanceID": "0P00008ZNN",
      "securityID": "E0GBR007EI",
@@ -829,7 +829,7 @@
    {
     "term": "Oakley Capital Investments",
     "type": "security",
-    "score": 30.554935,
+    "score": 30.521433,
     "value": {
      "performanceID": "0P0001R9YS",
      "securityID": "0P0001R9YS",
@@ -847,7 +847,7 @@
    {
     "term": "Oakley Capital Investments",
     "type": "security",
-    "score": 30.554935,
+    "score": 30.521433,
     "value": {
      "performanceID": "0P0000TA9P",
      "securityID": "0P0000TA9P",
@@ -866,7 +866,7 @@
    {
     "term": "Oakley Capital Investments",
     "type": "security",
-    "score": 28.720387,
+    "score": 28.749441,
     "value": {
      "performanceID": "0P0000I34Q",
      "securityID": "F0000026Q0",
@@ -937,7 +937,7 @@
    {
     "term": "Oakley Capital",
     "type": "security",
-    "score": 28.124868,
+    "score": 28.267017,
     "value": {
      "performanceID": "0P0001R9YS",
      "securityID": "0P0001R9YS",
@@ -955,7 +955,7 @@
    {
     "term": "Oakley Capital",
     "type": "security",
-    "score": 28.124868,
+    "score": 28.267017,
     "value": {
      "performanceID": "0P0000TA9P",
      "securityID": "0P0000TA9P",
@@ -974,7 +974,7 @@
    {
     "term": "Oakley Capital",
     "type": "security",
-    "score": 27.258932,
+    "score": 26.426186,
     "value": {
      "performanceID": "0P0000I34Q",
      "securityID": "F0000026Q0",
@@ -1053,7 +1053,7 @@
    {
     "term": "Pantheon International",
     "type": "security",
-    "score": 28.439394,
+    "score": 28.389492,
     "value": {
      "performanceID": "0P0001RB96",
      "securityID": "0P0001RB96",
@@ -1071,7 +1071,7 @@
    {
     "term": "Pantheon International",
     "type": "security",
-    "score": 27.081015,
+    "score": 27.0493,
     "value": {
      "performanceID": "0P00008ZP6",
      "securityID": "E0GBR00QBC",
@@ -1175,7 +1175,7 @@
    {
     "term": "Pantheon International plc",
     "type": "security",
-    "score": 28.783388,
+    "score": 28.731312,
     "value": {
      "performanceID": "0P0001RB96",
      "securityID": "0P0001RB96",
@@ -1193,7 +1193,7 @@
    {
     "term": "Pantheon International plc",
     "type": "security",
-    "score": 27.44909,
+    "score": 27.415047,
     "value": {
      "performanceID": "0P00008ZP6",
      "securityID": "E0GBR00QBC",
@@ -1220,42 +1220,42 @@
    "0P000195NT",
    "0P0001T90V",
    "F00001LWS0",
-   "F00001PW3I",
    "0P0001UN1O",
-   "F00001LW18",
+   "F00001PW3I",
    "0P0001T8RF",
-   "F00001LW17",
+   "F00001LW18",
    "0P0001T8RE",
-   "F00001LW19",
+   "F00001LW17",
    "0P0001T8RG",
-   "F000013NE7",
+   "F00001LW19",
    "0P0001HN8N",
-   "F00001QT82",
-   "0P0001VPHG",
-   "F00001QT80",
-   "0P0001VPHE",
-   "0P0001VPHF",
+   "F000013NE7",
    "F00001QT81",
+   "0P0001VPHF",
+   "0P0001VPHG",
+   "F00001QT82",
+   "0P0001VPHE",
+   "F00001QT80",
    "0P0001HN87",
    "F000013NDR",
-   "0P0001OCXO",
-   "F00001DE84",
-   "F00001NIHF",
-   "0P0001TSSU",
-   "0P0001LJ69",
-   "F000016CYE",
-   "0P00013PVZ",
-   "F00000TYL5",
+   "F000011F64",
+   "0P0001EWTY",
+   "F00001CU4G",
+   "0P0001NKH7",
+   "F000016UUE",
+   "0P0001M7G1",
+   "0P0001JLWD",
+   "F0000151FD",
    "F000014U4F",
    "0P0001JADE",
-   "F000011F64",
-   "0P0001EWTY"
+   "0P0001MK2E",
+   "F0000174BP"
   ],
   "items": [
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 57.660923,
+    "score": 57.358128,
     "value": {
      "performanceID": "0P0000TJH7",
      "securityID": "F00000LHM0",
@@ -1274,7 +1274,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 57.579,
+    "score": 56.927094,
     "value": {
      "performanceID": "0P0001RBSI",
      "securityID": "0P0001RBSI",
@@ -1292,7 +1292,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 56.96111,
+    "score": 56.681484,
     "value": {
      "performanceID": "0P000195TZ",
      "securityID": "0P000195TZ",
@@ -1308,7 +1308,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 55.538033,
+    "score": 56.115593,
     "value": {
      "performanceID": "0P000195NT",
      "securityID": "0P000195NT",
@@ -1323,7 +1323,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 39.817,
+    "score": 39.552902,
     "value": {
      "performanceID": "0P0001T90V",
      "securityID": "F00001LWS0",
@@ -1339,7 +1339,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 37.18609,
+    "score": 37.04705,
     "value": {
      "performanceID": "0P0001UN1O",
      "securityID": "F00001PW3I",
@@ -1355,7 +1355,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 33.748917,
+    "score": 33.739582,
     "value": {
      "performanceID": "0P0001T8RF",
      "securityID": "F00001LW18",
@@ -1369,7 +1369,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 32.603653,
+    "score": 32.3555,
     "value": {
      "performanceID": "0P0001T8RE",
      "securityID": "F00001LW17",
@@ -1383,7 +1383,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 31.283651,
+    "score": 31.487478,
     "value": {
      "performanceID": "0P0001T8RG",
      "securityID": "F00001LW19",
@@ -1397,7 +1397,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 15.542251,
+    "score": 15.563904,
     "value": {
      "performanceID": "0P0001HN8N",
      "securityID": "F000013NE7",
@@ -1414,41 +1414,7 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 15.173387,
-    "value": {
-     "performanceID": "0P0001VPHG",
-     "securityID": "F00001QT82",
-     "fundServCodes": [
-      "NBC488"
-     ],
-     "investmentType": "FO",
-     "name": "NBI Global Equity Markets Private Portfolio NR",
-     "shortName": "NBI Global Equity Markets Private Ptf NR",
-     "hasReport": true,
-     "baseCurrency": "CAD"
-    }
-   },
-   {
-    "term": "HarbourVest Global Private Equity",
-    "type": "security",
-    "score": 15.173387,
-    "value": {
-     "performanceID": "0P0001VPHE",
-     "securityID": "F00001QT80",
-     "fundServCodes": [
-      "NBC4088"
-     ],
-     "investmentType": "FO",
-     "name": "NBI Global Equity Markets Private Portfolio F",
-     "shortName": "NBI Global Equity Markets Private Ptf F",
-     "hasReport": true,
-     "baseCurrency": "CAD"
-    }
-   },
-   {
-    "term": "HarbourVest Global Private Equity",
-    "type": "security",
-    "score": 15.166822,
+    "score": 15.294792,
     "value": {
      "performanceID": "0P0001VPHF",
      "securityID": "F00001QT81",
@@ -1465,7 +1431,41 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 14.7690525,
+    "score": 15.192318,
+    "value": {
+     "performanceID": "0P0001VPHG",
+     "securityID": "F00001QT82",
+     "fundServCodes": [
+      "NBC488"
+     ],
+     "investmentType": "FO",
+     "name": "NBI Global Equity Markets Private Portfolio NR",
+     "shortName": "NBI Global Equity Markets Private Ptf NR",
+     "hasReport": true,
+     "baseCurrency": "CAD"
+    }
+   },
+   {
+    "term": "HarbourVest Global Private Equity",
+    "type": "security",
+    "score": 15.192318,
+    "value": {
+     "performanceID": "0P0001VPHE",
+     "securityID": "F00001QT80",
+     "fundServCodes": [
+      "NBC4088"
+     ],
+     "investmentType": "FO",
+     "name": "NBI Global Equity Markets Private Portfolio F",
+     "shortName": "NBI Global Equity Markets Private Ptf F",
+     "hasReport": true,
+     "baseCurrency": "CAD"
+    }
+   },
+   {
+    "term": "HarbourVest Global Private Equity",
+    "type": "security",
+    "score": 14.680109,
     "value": {
      "performanceID": "0P0001HN87",
      "securityID": "F000013NDR",
@@ -1482,73 +1482,69 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 13.953148,
+    "score": 13.940787,
     "value": {
-     "performanceID": "0P0001OCXO",
-     "securityID": "F00001DE84",
-     "isin": "LU2424943343",
+     "performanceID": "0P0001EWTY",
+     "securityID": "F000011F64",
+     "fundServCodes": [
+      "DYN3980"
+     ],
      "investmentType": "FO",
-     "name": "Schroders Capital Semi-Liquid Global Private Equity C Accumulation SEK",
-     "shortName": "SCSL Global Private Equity C Acc SEK",
+     "name": "Dynamic Global Equity Private Pool Class A",
+     "shortName": "Dynamic Global Equity Private Pool Cl A",
+     "hasReport": true,
+     "baseCurrency": "CAD"
+    }
+   },
+   {
+    "term": "HarbourVest Global Private Equity",
+    "type": "security",
+    "score": 13.937924,
+    "value": {
+     "performanceID": "0P0001NKH7",
+     "securityID": "F00001CU4G",
+     "isin": "LU2385788505",
+     "investmentType": "FO",
+     "name": "Schroders Capital Semi-Liquid Global Private Equity IC Accumulation EUR",
+     "shortName": "SCSL Global Private Equity IC Acc EUR",
      "hasReport": false,
-     "baseCurrency": "SEK"
+     "baseCurrency": "EUR"
     }
    },
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 13.950225,
+    "score": 13.937924,
     "value": {
-     "performanceID": "0P0001TSSU",
-     "securityID": "F00001NIHF",
-     "fundServCodes": [
-      "DYN3879"
-     ],
+     "performanceID": "0P0001M7G1",
+     "securityID": "F000016UUE",
+     "isin": "LU2332979330",
      "investmentType": "FO",
-     "name": "Dynamic Global Equity Private Pool Class T",
-     "shortName": "Dynamic Global Equity Private Pool Cl T",
-     "hasReport": true,
-     "baseCurrency": "CAD"
+     "name": "Schroders Capital Semi-Liquid Global Private Equity IB Accumulation EUR",
+     "shortName": "SCSL Global Private Equity IB Acc EUR",
+     "hasReport": false,
+     "baseCurrency": "EUR"
     }
    },
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 13.950225,
+    "score": 13.937924,
     "value": {
-     "performanceID": "0P0001LJ69",
-     "securityID": "F000016CYE",
-     "fundServCodes": [
-      "DYN2427"
-     ],
+     "performanceID": "0P0001JLWD",
+     "securityID": "F0000151FD",
+     "isin": "LU2139474600",
      "investmentType": "FO",
-     "name": "Dynamic Global Equity Private Pool Class FT",
-     "shortName": "Dynamic Global Equity Private Pool Cl FT",
-     "hasReport": true,
-     "baseCurrency": "CAD"
+     "name": "Schroders Capital Semi-Liquid Global Private Equity IA Accumulation EUR",
+     "shortName": "SCSL Global Private Equity IA Acc EUR",
+     "hasReport": false,
+     "baseCurrency": "EUR"
     }
    },
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 13.950225,
-    "value": {
-     "performanceID": "0P00013PVZ",
-     "securityID": "F00000TYL5",
-     "fundServCodes": [
-      "DYN3925"
-     ],
-     "investmentType": "FO",
-     "name": "Dynamic Global Equity Private Pool Class F",
-     "shortName": "Dynamic Global Equity Private Pool Cl F",
-     "hasReport": true,
-     "baseCurrency": "CAD"
-    }
-   },
-   {
-    "term": "HarbourVest Global Private Equity",
-    "type": "security",
-    "score": 13.935958,
+    "score": 13.929271,
     "value": {
      "performanceID": "0P0001JADE",
      "securityID": "F000014U4F",
@@ -1563,18 +1559,16 @@
    {
     "term": "HarbourVest Global Private Equity",
     "type": "security",
-    "score": 13.929505,
+    "score": 13.920037,
     "value": {
-     "performanceID": "0P0001EWTY",
-     "securityID": "F000011F64",
-     "fundServCodes": [
-      "DYN3980"
-     ],
+     "performanceID": "0P0001MK2E",
+     "securityID": "F0000174BP",
+     "isin": "LU2346938678",
      "investmentType": "FO",
-     "name": "Dynamic Global Equity Private Pool Class A",
-     "shortName": "Dynamic Global Equity Private Pool Cl A",
-     "hasReport": true,
-     "baseCurrency": "CAD"
+     "name": "Schroders Capital Semi-Liquid Global Private Equity C Accumulation GBP",
+     "shortName": "SCSL Global Private Equity C Acc GBP",
+     "hasReport": false,
+     "baseCurrency": "GBP"
     }
    }
   ]
@@ -1590,20 +1584,20 @@
    "0P0001RAFL",
    "0P0001O3JV",
    "F00001D7D8",
-   "0P0001OEQG",
    "0P0001OMRE",
    "0P0001O3K2",
+   "0P0001OEQG",
    "0P0001OMRD",
-   "0P00008ZHT",
    "F000000EW8",
-   "F00000XOQS",
-   "0P00018MB9",
-   "F000013KWU",
-   "0P0001HFD9",
+   "0P00008ZHT",
    "F00000XOQV",
    "0P00018MBC",
+   "0P00018MB9",
+   "F00000XOQS",
    "0P00018MBB",
    "F00000XOQU",
+   "0P0001HFD9",
+   "F000013KWU",
    "0P0001X8G8",
    "F00001S8OU",
    "0P0000059E",
@@ -1611,47 +1605,47 @@
    "F000016PPV",
    "F00000XOQW",
    "0P00018MBD",
-   "0P0001Y2YD",
-   "F00001SXEF",
    "F00001SWBX",
    "0P0001Y15G",
-   "0P0001YQ66",
-   "F00001TE68",
-   "F00001QKQO",
-   "0P0001VFTC",
-   "0P0001YQ67",
-   "F00001TE69",
+   "0P0001Y2YD",
+   "F00001SXEF",
    "0P0001SA5Y",
    "F00001J0QO",
+   "F00001QKQO",
+   "0P0001VFTC",
+   "F00001TE69",
+   "0P0001YQ67",
+   "0P0001YQ66",
+   "F00001TE68",
    "F00001J0QN",
    "0P0001SA5X",
    "F00001OAXZ",
    "0P0001U2FK",
-   "F00001J0QQ",
    "0P0001SA60",
+   "F00001J0QQ",
    "0P0001SA63",
    "F00001J0QT",
-   "F00002JJFJ",
    "0P00034BVZ",
+   "F00002JJFJ",
    "F00001SPK9",
    "0P0001XRV4",
-   "0P0001SDNI",
-   "F00001JENP",
    "F000027QBL",
    "0P0002F7LL",
-   "F00001SR96",
    "0P0001XTNA",
-   "0P00069BHT",
+   "F00001SR96",
+   "F00001JENP",
+   "0P0001SDNI",
    "0P00069BOS",
-   "0P0001RH05",
+   "0P00069BHT",
    "F00001GMI7",
-   "F00001TB4O",
+   "0P0001RH05",
    "0P0001YLUD",
+   "F00001TB4O",
    "0P0001YLUE",
    "F00001TB4P",
    "0P0001LJ8M",
-   "F00001F0SB",
    "0P0001QFQS",
+   "F00001F0SB",
    "0P0001XF8D",
    "0P0005Y1US",
    "0P0002ERMG",
@@ -1665,7 +1659,7 @@
    {
     "term": "GB0030474687",
     "type": "security",
-    "score": 32.157562,
+    "score": 32.146523,
     "value": {
      "performanceID": "0P0001UOOI",
      "securityID": "0P0001UOOI",
@@ -1682,7 +1676,7 @@
    {
     "term": "GB0030474687",
     "type": "security",
-    "score": 31.003153,
+    "score": 30.996964,
     "value": {
      "performanceID": "0P0001UOOH",
      "securityID": "0P0001UOOH",
@@ -1699,7 +1693,7 @@
    {
     "term": "GB0030474687",
     "type": "security",
-    "score": 31.003153,
+    "score": 30.996964,
     "value": {
      "performanceID": "0P0001P7GJ",
      "securityID": "0P0001P7GJ",
@@ -1717,7 +1711,7 @@
    {
     "term": "GB0030474687",
     "type": "security",
-    "score": 29.65017,
+    "score": 30.468712,
     "value": {
      "performanceID": "0P00008ZPW",
      "securityID": "E0GBR04AQV",
@@ -1736,7 +1730,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 30.429958,
+    "score": 30.22936,
     "value": {
      "performanceID": "0P0001UOOI",
      "securityID": "0P0001UOOI",
@@ -1753,7 +1747,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 29.424704,
+    "score": 29.653145,
     "value": {
      "performanceID": "0P0001UOOH",
      "securityID": "0P0001UOOH",
@@ -1770,7 +1764,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 29.424704,
+    "score": 29.653145,
     "value": {
      "performanceID": "0P0001P7GJ",
      "securityID": "0P0001P7GJ",
@@ -1788,7 +1782,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 27.816214,
+    "score": 27.691788,
     "value": {
      "performanceID": "0P00008ZPW",
      "securityID": "E0GBR04AQV",
@@ -1807,7 +1801,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 14.59389,
+    "score": 14.574927,
     "value": {
      "performanceID": "0P0001H7EE",
      "securityID": "F000013GGW",
@@ -1822,7 +1816,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 14.454006,
+    "score": 14.480362,
     "value": {
      "performanceID": "0P0001RAFL",
      "securityID": "0P0001RAFL",
@@ -1840,7 +1834,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 13.091231,
+    "score": 13.129837,
     "value": {
      "performanceID": "0P0001O3JV",
      "securityID": "F00001D7D8",
@@ -1855,26 +1849,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 12.343461,
-    "value": {
-     "performanceID": "0P0001OEQG",
-     "securityID": "0P0001OEQG",
-     "isin": "IE0008ZGI5C1",
-     "exchange": "XLON",
-     "exchangeName": "London Stock Exchange",
-     "ticker": "FLPE",
-     "investmentType": "FE",
-     "name": "Northern Trust Listed Private Equity UCITS ETF",
-     "shortName": "Northern Trust Listed Private Equity ETF",
-     "hasReport": true,
-     "exchangeCountry": "GBR",
-     "baseCurrency": "GBP"
-    }
-   },
-   {
-    "term": "Patria Private Equity Trust",
-    "type": "security",
-    "score": 12.30949,
+    "score": 12.348762,
     "value": {
      "performanceID": "0P0001OMRE",
      "securityID": "0P0001OMRE",
@@ -1893,7 +1868,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 12.30949,
+    "score": 12.348762,
     "value": {
      "performanceID": "0P0001O3K2",
      "securityID": "0P0001O3K2",
@@ -1912,7 +1887,26 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 12.294386,
+    "score": 12.326755,
+    "value": {
+     "performanceID": "0P0001OEQG",
+     "securityID": "0P0001OEQG",
+     "isin": "IE0008ZGI5C1",
+     "exchange": "XLON",
+     "exchangeName": "London Stock Exchange",
+     "ticker": "FLPE",
+     "investmentType": "FE",
+     "name": "Northern Trust Listed Private Equity UCITS ETF",
+     "shortName": "Northern Trust Listed Private Equity ETF",
+     "hasReport": true,
+     "exchangeCountry": "GBR",
+     "baseCurrency": "GBP"
+    }
+   },
+   {
+    "term": "Patria Private Equity Trust",
+    "type": "security",
+    "score": 12.278027,
     "value": {
      "performanceID": "0P0001OMRD",
      "securityID": "0P0001OMRD",
@@ -1931,7 +1925,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 12.034077,
+    "score": 12.105945,
     "value": {
      "performanceID": "0P00008ZHT",
      "securityID": "F000000EW8",
@@ -1950,7 +1944,24 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 12.003976,
+    "score": 11.996419,
+    "value": {
+     "performanceID": "0P00018MBC",
+     "securityID": "F00000XOQV",
+     "fundServCodes": [
+      "MMF3904"
+     ],
+     "investmentType": "FO",
+     "name": "Manulife International Equity Private Trust Series F",
+     "shortName": "Manulife Intl Eq Priv Tr Ser F",
+     "hasReport": true,
+     "baseCurrency": "CAD"
+    }
+   },
+   {
+    "term": "Patria Private Equity Trust",
+    "type": "security",
+    "score": 11.996286,
     "value": {
      "performanceID": "0P00018MB9",
      "securityID": "F00000XOQS",
@@ -1967,7 +1978,24 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 11.980973,
+    "score": 11.942931,
+    "value": {
+     "performanceID": "0P00018MBB",
+     "securityID": "F00000XOQU",
+     "fundServCodes": [
+      "MMF3804"
+     ],
+     "investmentType": "FO",
+     "name": "Manulife International Equity Private Trust Advisor Series",
+     "shortName": "Manulife Intl Eq Priv Tr Adv Ser",
+     "hasReport": true,
+     "baseCurrency": "CAD"
+    }
+   },
+   {
+    "term": "Patria Private Equity Trust",
+    "type": "security",
+    "score": 11.92579,
     "value": {
      "performanceID": "0P0001HFD9",
      "securityID": "F000013KWU",
@@ -1986,41 +2014,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 11.964472,
-    "value": {
-     "performanceID": "0P00018MBC",
-     "securityID": "F00000XOQV",
-     "fundServCodes": [
-      "MMF3904"
-     ],
-     "investmentType": "FO",
-     "name": "Manulife International Equity Private Trust Series F",
-     "shortName": "Manulife Intl Eq Priv Tr Ser F",
-     "hasReport": true,
-     "baseCurrency": "CAD"
-    }
-   },
-   {
-    "term": "Patria Private Equity Trust",
-    "type": "security",
-    "score": 11.963124,
-    "value": {
-     "performanceID": "0P00018MBB",
-     "securityID": "F00000XOQU",
-     "fundServCodes": [
-      "MMF3804"
-     ],
-     "investmentType": "FO",
-     "name": "Manulife International Equity Private Trust Advisor Series",
-     "shortName": "Manulife Intl Eq Priv Tr Adv Ser",
-     "hasReport": true,
-     "baseCurrency": "CAD"
-    }
-   },
-   {
-    "term": "Patria Private Equity Trust",
-    "type": "security",
-    "score": 11.878227,
+    "score": 11.92015,
     "value": {
      "performanceID": "0P0001X8G8",
      "securityID": "F00001S8OU",
@@ -2036,7 +2030,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 11.837447,
+    "score": 11.842463,
     "value": {
      "performanceID": "0P0000059E",
      "securityID": "0P0000059E",
@@ -2056,7 +2050,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 11.556955,
+    "score": 11.584007,
     "value": {
      "performanceID": "0P0001M0NW",
      "securityID": "F000016PPV",
@@ -2075,7 +2069,7 @@
    {
     "term": "Patria Private Equity Trust",
     "type": "security",
-    "score": 11.520276,
+    "score": 11.562793,
     "value": {
      "performanceID": "0P00018MBD",
      "securityID": "F00000XOQW",
@@ -2092,22 +2086,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 12.132135,
-    "value": {
-     "performanceID": "0P0001Y2YD",
-     "securityID": "F00001SXEF",
-     "isin": "FR00140125B4",
-     "investmentType": "FO",
-     "name": "Flexstone Private Equity Opportunities FCPR C",
-     "shortName": "Flexstone Private Equity Opport FCPR C",
-     "hasReport": false,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "abrdn Private Equity Opportunities",
-    "type": "security",
-    "score": 12.077311,
+    "score": 12.122374,
     "value": {
      "performanceID": "0P0001Y15G",
      "securityID": "F00001SWBX",
@@ -2122,14 +2101,14 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 11.729684,
+    "score": 12.091424,
     "value": {
-     "performanceID": "0P0001YQ66",
-     "securityID": "F00001TE68",
-     "isin": "FR001400JH71",
+     "performanceID": "0P0001Y2YD",
+     "securityID": "F00001SXEF",
+     "isin": "FR00140125B4",
      "investmentType": "FO",
-     "name": "EdR Private Equity Opportunities B",
-     "shortName": "EdR Private Equity Opportunities B",
+     "name": "Flexstone Private Equity Opportunities FCPR C",
+     "shortName": "Flexstone Private Equity Opport FCPR C",
      "hasReport": false,
      "baseCurrency": "EUR"
     }
@@ -2137,37 +2116,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 11.726533,
-    "value": {
-     "performanceID": "0P0001VFTC",
-     "securityID": "F00001QKQO",
-     "isin": "FR001400JH55",
-     "investmentType": "FO",
-     "name": "EdR Private Equity Opportunities A",
-     "shortName": "EdR Private Equity Opportunities A",
-     "hasReport": false,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "abrdn Private Equity Opportunities",
-    "type": "security",
-    "score": 11.708719,
-    "value": {
-     "performanceID": "0P0001YQ67",
-     "securityID": "F00001TE69",
-     "isin": "FR001400JH89",
-     "investmentType": "FO",
-     "name": "EdR Private Equity Opportunities F",
-     "shortName": "EdR Private Equity Opportunities F",
-     "hasReport": false,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "abrdn Private Equity Opportunities",
-    "type": "security",
-    "score": 11.496898,
+    "score": 11.816665,
     "value": {
      "performanceID": "0P0001SA5Y",
      "securityID": "F00001J0QO",
@@ -2182,7 +2131,52 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 11.229443,
+    "score": 11.677743,
+    "value": {
+     "performanceID": "0P0001VFTC",
+     "securityID": "F00001QKQO",
+     "isin": "FR001400JH55",
+     "investmentType": "FO",
+     "name": "EdR Private Equity Opportunities A",
+     "shortName": "EdR Private Equity Opportunities A",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "abrdn Private Equity Opportunities",
+    "type": "security",
+    "score": 11.645224,
+    "value": {
+     "performanceID": "0P0001YQ67",
+     "securityID": "F00001TE69",
+     "isin": "FR001400JH89",
+     "investmentType": "FO",
+     "name": "EdR Private Equity Opportunities F",
+     "shortName": "EdR Private Equity Opportunities F",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "abrdn Private Equity Opportunities",
+    "type": "security",
+    "score": 11.624956,
+    "value": {
+     "performanceID": "0P0001YQ66",
+     "securityID": "F00001TE68",
+     "isin": "FR001400JH71",
+     "investmentType": "FO",
+     "name": "EdR Private Equity Opportunities B",
+     "shortName": "EdR Private Equity Opportunities B",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "abrdn Private Equity Opportunities",
+    "type": "security",
+    "score": 11.556401,
     "value": {
      "performanceID": "0P0001SA5X",
      "securityID": "F00001J0QN",
@@ -2197,7 +2191,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 11.224122,
+    "score": 11.547083,
     "value": {
      "performanceID": "0P0001U2FK",
      "securityID": "F00001OAXZ",
@@ -2212,7 +2206,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 11.224122,
+    "score": 11.547083,
     "value": {
      "performanceID": "0P0001SA60",
      "securityID": "F00001J0QQ",
@@ -2227,7 +2221,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 11.217927,
+    "score": 11.52258,
     "value": {
      "performanceID": "0P0001SA63",
      "securityID": "F00001J0QT",
@@ -2242,7 +2236,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 10.979872,
+    "score": 11.313326,
     "value": {
      "performanceID": "0P00034BVZ",
      "securityID": "F00002JJFJ",
@@ -2257,7 +2251,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 10.976111,
+    "score": 11.303091,
     "value": {
      "performanceID": "0P0001XRV4",
      "securityID": "F00001SPK9",
@@ -2272,22 +2266,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 10.974614,
-    "value": {
-     "performanceID": "0P0001SDNI",
-     "securityID": "F00001JENP",
-     "isin": "LU2762282007",
-     "investmentType": "FO",
-     "name": "PG Private Markets Evergreen SICAV - PG Private Equity Opportunities EB-PR-H EUR Acc",
-     "shortName": "PG PME - PG Priv Eq Opps EB-PR-H \u20ac Acc",
-     "hasReport": false,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "abrdn Private Equity Opportunities",
-    "type": "security",
-    "score": 10.974614,
+    "score": 11.273254,
     "value": {
      "performanceID": "0P0002F7LL",
      "securityID": "F000027QBL",
@@ -2302,7 +2281,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 10.974614,
+    "score": 11.273254,
     "value": {
      "performanceID": "0P0001XTNA",
      "securityID": "F00001SR96",
@@ -2317,22 +2296,22 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 10.518039,
+    "score": 11.273254,
     "value": {
-     "performanceID": "0P00069BHT",
-     "securityID": "0P00069BHT",
-     "companyID": "0C0000FEGU",
-     "companyName": "COLLER SECONDARIES PRIVATE EQUITY OPPORTUNITIES FUN",
-     "investmentType": "EQ",
-     "name": "COLLER SECONDARIES PRIVATE EQUITY OPPORTUNITIES FUN",
-     "shortName": "COLLER SECONDARIES PRIVATE EQUITY OPPORTUNITIES FUN",
-     "hasReport": false
+     "performanceID": "0P0001SDNI",
+     "securityID": "F00001JENP",
+     "isin": "LU2762282007",
+     "investmentType": "FO",
+     "name": "PG Private Markets Evergreen SICAV - PG Private Equity Opportunities EB-PR-H EUR Acc",
+     "shortName": "PG PME - PG Priv Eq Opps EB-PR-H \u20ac Acc",
+     "hasReport": false,
+     "baseCurrency": "EUR"
     }
    },
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 10.518039,
+    "score": 10.431544,
     "value": {
      "performanceID": "0P00069BOS",
      "securityID": "0P00069BOS",
@@ -2347,7 +2326,22 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 10.3080225,
+    "score": 10.431544,
+    "value": {
+     "performanceID": "0P00069BHT",
+     "securityID": "0P00069BHT",
+     "companyID": "0C0000FEGU",
+     "companyName": "COLLER SECONDARIES PRIVATE EQUITY OPPORTUNITIES FUN",
+     "investmentType": "EQ",
+     "name": "COLLER SECONDARIES PRIVATE EQUITY OPPORTUNITIES FUN",
+     "shortName": "COLLER SECONDARIES PRIVATE EQUITY OPPORTUNITIES FUN",
+     "hasReport": false
+    }
+   },
+   {
+    "term": "abrdn Private Equity Opportunities",
+    "type": "security",
+    "score": 10.2176285,
     "value": {
      "performanceID": "0P0001RH05",
      "securityID": "F00001GMI7",
@@ -2363,7 +2357,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 10.073599,
+    "score": 10.029032,
     "value": {
      "performanceID": "0P0001YLUD",
      "securityID": "F00001TB4O",
@@ -2379,7 +2373,7 @@
    {
     "term": "abrdn Private Equity Opportunities",
     "type": "security",
-    "score": 10.069767,
+    "score": 9.9545965,
     "value": {
      "performanceID": "0P0001YLUE",
      "securityID": "F00001TB4P",
@@ -2395,7 +2389,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 29.124111,
+    "score": 28.908943,
     "value": {
      "performanceID": "0P0001UOOI",
      "securityID": "0P0001UOOI",
@@ -2412,7 +2406,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 28.068691,
+    "score": 28.340706,
     "value": {
      "performanceID": "0P0001UOOH",
      "securityID": "0P0001UOOH",
@@ -2429,7 +2423,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 28.068691,
+    "score": 28.340706,
     "value": {
      "performanceID": "0P0001P7GJ",
      "securityID": "0P0001P7GJ",
@@ -2447,7 +2441,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 26.426144,
+    "score": 26.301886,
     "value": {
      "performanceID": "0P00008ZPW",
      "securityID": "E0GBR04AQV",
@@ -2466,7 +2460,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 14.59389,
+    "score": 14.574927,
     "value": {
      "performanceID": "0P0001H7EE",
      "securityID": "F000013GGW",
@@ -2481,7 +2475,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 8.938919,
+    "score": 8.87772,
     "value": {
      "performanceID": "0P0001LJ8M",
      "securityID": "0P0001LJ8M",
@@ -2501,7 +2495,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 8.829794,
+    "score": 8.874542,
     "value": {
      "performanceID": "0P0001QFQS",
      "securityID": "F00001F0SB",
@@ -2516,7 +2510,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 7.935758,
+    "score": 8.052311,
     "value": {
      "performanceID": "0P0001XF8D",
      "securityID": "0P0001XF8D",
@@ -2536,7 +2530,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 7.764316,
+    "score": 7.7972193,
     "value": {
      "performanceID": "0P0005Y1US",
      "securityID": "0P0005Y1US",
@@ -2556,7 +2550,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 7.764316,
+    "score": 7.7972193,
     "value": {
      "performanceID": "0P0002ERMG",
      "securityID": "0P0002ERMG",
@@ -2576,7 +2570,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 7.7207017,
+    "score": 7.6638293,
     "value": {
      "performanceID": "0P0001YEOC",
      "securityID": "0P0001YEOC",
@@ -2596,7 +2590,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 7.7207017,
+    "score": 7.6638293,
     "value": {
      "performanceID": "0P0001YA28",
      "securityID": "0P0001YA28",
@@ -2616,7 +2610,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 7.7207017,
+    "score": 7.6638293,
     "value": {
      "performanceID": "0P0001U0XD",
      "securityID": "0P0001U0XD",
@@ -2636,7 +2630,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 7.7207017,
+    "score": 7.6638293,
     "value": {
      "performanceID": "0P0001RD07",
      "securityID": "0P0001RD07",
@@ -2656,7 +2650,7 @@
    {
     "term": "Patria Private Equity",
     "type": "security",
-    "score": 6.0248632,
+    "score": 5.9407024,
     "value": {
      "performanceID": "0P0001K6X9",
      "securityID": "0P0001K6X9",
@@ -2679,14 +2673,14 @@
   "cands": [
    "0P0001RA05",
    "0P00008ZNE",
-   "0P0001EDZG",
-   "F000010ZO0"
+   "F000010ZO0",
+   "0P0001EDZG"
   ],
   "items": [
    {
     "term": "ICG Enterprise Trust",
     "type": "security",
-    "score": 30.54653,
+    "score": 30.546833,
     "value": {
      "performanceID": "0P0001RA05",
      "securityID": "0P0001RA05",
@@ -2704,7 +2698,7 @@
    {
     "term": "ICG Enterprise Trust",
     "type": "security",
-    "score": 28.691442,
+    "score": 28.241808,
     "value": {
      "performanceID": "0P00008ZNE",
      "securityID": "E0GBR00VWK",
@@ -2723,7 +2717,7 @@
    {
     "term": "ICG Enterprise",
     "type": "security",
-    "score": 29.121742,
+    "score": 29.117424,
     "value": {
      "performanceID": "0P0001RA05",
      "securityID": "0P0001RA05",
@@ -2741,7 +2735,7 @@
    {
     "term": "ICG Enterprise",
     "type": "security",
-    "score": 26.514627,
+    "score": 26.46219,
     "value": {
      "performanceID": "0P00008ZNE",
      "securityID": "E0GBR00VWK",
@@ -2760,7 +2754,7 @@
    {
     "term": "ICG Enterprise",
     "type": "security",
-    "score": 11.61952,
+    "score": 11.645669,
     "value": {
      "performanceID": "0P0001EDZG",
      "securityID": "F000010ZO0",
@@ -2775,12 +2769,12 @@
  },
  "NBPE": {
   "cands": [
-   "F00001SDT9",
-   "0P0001XE8I",
    "F00001SDT8",
    "0P0001XE8H",
    "0P0001Y3HA",
    "F00001SXU5",
+   "F00001SDT9",
+   "0P0001XE8I",
    "0P0001RBLL",
    "F00002JSA4",
    "0P00035WE3",
@@ -2788,84 +2782,69 @@
    "0P00021H4Y",
    "F00001UIGL",
    "0P00021H4X",
-   "F00001UIGK",
    "0P00021H4W",
+   "F00001UIGK",
    "0P00021H4S",
    "F00001UIGG",
-   "F0000026GB",
    "0P0000I1VS",
-   "F00001JCFB",
-   "0P0001SCS4",
-   "0P0001SCS3",
-   "F00001JCFA",
-   "F00001OUHS",
+   "F0000026GB",
+   "0P00037H07",
+   "F00002KA9E",
    "0P0001UA9K",
-   "F00001JCF9",
+   "F00001OUHS",
+   "0P0001SCS4",
+   "F00001JCFB",
+   "F00001JCFA",
+   "0P0001SCS3",
    "0P0001SCS2",
-   "F00001TD9Y",
+   "F00001JCF9",
    "0P0001YOWQ",
+   "F00001TD9Y",
    "0P0001V7I3",
    "F00001QDW2",
-   "F0GBR06CRR",
    "0P0000295K",
+   "F0GBR06CRR",
    "0P0000A5J7",
-   "0P0001V7I5",
    "F00001QDW4",
-   "0P0001V7I4",
-   "F00001QDW3",
+   "0P0001V7I5",
+   "F00001Q0EO",
+   "0P0001URIT",
+   "F00001SCJU",
+   "0P0001XCU5",
+   "0P0001RM4B",
+   "F00001GT0T",
    "0P0001UJTN",
    "F00001PN3D",
    "0P0001RM4C",
    "F00001GT0U",
-   "0P0001RM4B",
-   "F00001GT0T",
+   "F000024WOX",
+   "0P0002C8W0",
+   "F00001QBGZ",
+   "0P0001V3OU",
    "F00001SCJV",
    "0P0001XCU6",
-   "0P0001V3OU",
-   "F00001QBGZ",
-   "0P0001XCU5",
-   "F00001SCJU",
-   "0P0001URIT",
-   "F00001Q0EO",
+   "F00001Q0EP",
+   "0P0001URIU",
    "0P0001X6LD",
    "F00001S74C",
    "F00001S746",
    "0P0001X6L7",
-   "0P0001URIU",
-   "F00001Q0EP",
-   "0P0001YODV",
+   "0P0001X6L8",
+   "F00001S747",
    "F00001TCVQ",
+   "0P0001YODV",
    "F00001S74A",
    "0P0001X6LB",
-   "0P0001X6LC",
    "F00001S74B",
-   "F00001SN3A",
+   "0P0001X6LC",
    "0P0001XOXX",
-   "0P0001XOXW",
-   "F00001SN39",
-   "0P0001XOXN",
-   "F00001SN30"
+   "F00001SN3A"
   ],
   "items": [
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 19.075577,
-    "value": {
-     "performanceID": "0P0001XE8I",
-     "securityID": "F00001SDT9",
-     "isin": "US70214G1094",
-     "investmentType": "FC",
-     "name": "Partners Group Private Equity Fund LLC Class A",
-     "shortName": "Partners Group Private Equity A",
-     "hasReport": true,
-     "baseCurrency": "USD"
-    }
-   },
-   {
-    "term": "NB Private Equity Partners",
-    "type": "security",
-    "score": 19.070856,
+    "score": 18.986734,
     "value": {
      "performanceID": "0P0001XE8H",
      "securityID": "F00001SDT8",
@@ -2880,7 +2859,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 18.997252,
+    "score": 18.985521,
     "value": {
      "performanceID": "0P0001Y3HA",
      "securityID": "F00001SXU5",
@@ -2895,7 +2874,22 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 16.051228,
+    "score": 18.941542,
+    "value": {
+     "performanceID": "0P0001XE8I",
+     "securityID": "F00001SDT9",
+     "isin": "US70214G1094",
+     "investmentType": "FC",
+     "name": "Partners Group Private Equity Fund LLC Class A",
+     "shortName": "Partners Group Private Equity A",
+     "hasReport": true,
+     "baseCurrency": "USD"
+    }
+   },
+   {
+    "term": "NB Private Equity Partners",
+    "type": "security",
+    "score": 16.03627,
     "value": {
      "performanceID": "0P0001RBLL",
      "securityID": "0P0001RBLL",
@@ -2913,7 +2907,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 13.540252,
+    "score": 13.757207,
     "value": {
      "performanceID": "0P00035WE3",
      "securityID": "F00002JSA4",
@@ -2927,7 +2921,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 13.540252,
+    "score": 13.757207,
     "value": {
      "performanceID": "0P00021H4Y",
      "securityID": "F00001UIGM",
@@ -2941,7 +2935,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 13.4507885,
+    "score": 13.671298,
     "value": {
      "performanceID": "0P00021H4X",
      "securityID": "F00001UIGL",
@@ -2955,7 +2949,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 13.4507885,
+    "score": 13.671298,
     "value": {
      "performanceID": "0P00021H4W",
      "securityID": "F00001UIGK",
@@ -2969,7 +2963,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 13.4507885,
+    "score": 13.671298,
     "value": {
      "performanceID": "0P00021H4S",
      "securityID": "F00001UIGG",
@@ -2983,7 +2977,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 13.354128,
+    "score": 13.25792,
     "value": {
      "performanceID": "0P0000I1VS",
      "securityID": "F0000026GB",
@@ -3002,37 +2996,23 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 13.223693,
+    "score": 13.257286,
     "value": {
-     "performanceID": "0P0001SCS4",
-     "securityID": "F00001JCFB",
-     "isin": "LU2404863180",
+     "performanceID": "0P00037H07",
+     "securityID": "F00002KA9E",
+     "isin": "AU60ETL47379",
+     "ticker": "53982",
      "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2022 ELTIF A EUR Acc",
-     "shortName": "NB Direct Priv Eq 2022 ELTIF A EUR Acc",
+     "name": "Flexstone Partners Private Equity Fund",
+     "shortName": "Flexstone Partners Private Equity",
      "hasReport": false,
-     "baseCurrency": "EUR"
+     "baseCurrency": "AUD"
     }
    },
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 13.213912,
-    "value": {
-     "performanceID": "0P0001SCS3",
-     "securityID": "F00001JCFA",
-     "isin": "LU2404862968",
-     "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2022 ELTIF I EUR Acc",
-     "shortName": "NB Direct Priv Eq 2022 ELTIF I EUR Acc",
-     "hasReport": false,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "NB Private Equity Partners",
-    "type": "security",
-    "score": 13.163482,
+    "score": 13.244736,
     "value": {
      "performanceID": "0P0001UA9K",
      "securityID": "F00001OUHS",
@@ -3047,7 +3027,37 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 12.900778,
+    "score": 13.214757,
+    "value": {
+     "performanceID": "0P0001SCS4",
+     "securityID": "F00001JCFB",
+     "isin": "LU2404863180",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2022 ELTIF A EUR Acc",
+     "shortName": "NB Direct Priv Eq 2022 ELTIF A EUR Acc",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "NB Private Equity Partners",
+    "type": "security",
+    "score": 13.2058935,
+    "value": {
+     "performanceID": "0P0001SCS3",
+     "securityID": "F00001JCFA",
+     "isin": "LU2404862968",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2022 ELTIF I EUR Acc",
+     "shortName": "NB Direct Priv Eq 2022 ELTIF I EUR Acc",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "NB Private Equity Partners",
+    "type": "security",
+    "score": 12.984357,
     "value": {
      "performanceID": "0P0001SCS2",
      "securityID": "F00001JCF9",
@@ -3062,7 +3072,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 12.402611,
+    "score": 12.399276,
     "value": {
      "performanceID": "0P0001YOWQ",
      "securityID": "F00001TD9Y",
@@ -3076,7 +3086,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 12.238383,
+    "score": 12.235552,
     "value": {
      "performanceID": "0P0001V7I3",
      "securityID": "F00001QDW2",
@@ -3091,7 +3101,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 12.238383,
+    "score": 12.235552,
     "value": {
      "performanceID": "0P0000295K",
      "securityID": "F0GBR06CRR",
@@ -3106,7 +3116,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 12.238144,
+    "score": 12.227916,
     "value": {
      "performanceID": "0P0000A5J7",
      "securityID": "0P0000A5J7",
@@ -3126,7 +3136,7 @@
    {
     "term": "NB Private Equity Partners",
     "type": "security",
-    "score": 12.230158,
+    "score": 12.216936,
     "value": {
      "performanceID": "0P0001V7I5",
      "securityID": "F00001QDW4",
@@ -3139,24 +3149,9 @@
     }
    },
    {
-    "term": "NB Private Equity Partners",
-    "type": "security",
-    "score": 12.230158,
-    "value": {
-     "performanceID": "0P0001V7I4",
-     "securityID": "F00001QDW3",
-     "isin": "LU3036617945",
-     "investmentType": "FO",
-     "name": "Partners Group Listed Investments SICAV - Listed Private Equity EUR PG Acc",
-     "shortName": "Partners Group Listed Priv Eq EUR PG Acc",
-     "hasReport": true,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 13.213912,
+    "score": 13.2058935,
     "value": {
      "performanceID": "0P0001SCS3",
      "securityID": "F00001JCFA",
@@ -3171,7 +3166,7 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 13.078345,
+    "score": 13.10043,
     "value": {
      "performanceID": "0P0001UA9K",
      "securityID": "F00001OUHS",
@@ -3186,7 +3181,7 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 13.053158,
+    "score": 13.020427,
     "value": {
      "performanceID": "0P0001SCS4",
      "securityID": "F00001JCFB",
@@ -3201,7 +3196,7 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 12.815388,
+    "score": 12.836648,
     "value": {
      "performanceID": "0P0001SCS2",
      "securityID": "F00001JCF9",
@@ -3216,97 +3211,7 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 11.147136,
-    "value": {
-     "performanceID": "0P0001UJTN",
-     "securityID": "F00001PN3D",
-     "isin": "LU2581627655",
-     "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2024 A SEK Acc",
-     "shortName": "NB Direct Private Equity 2024 A SEK Acc",
-     "hasReport": false,
-     "baseCurrency": "SEK"
-    }
-   },
-   {
-    "term": "NB Private Equity",
-    "type": "security",
-    "score": 11.147136,
-    "value": {
-     "performanceID": "0P0001RM4C",
-     "securityID": "F00001GT0U",
-     "isin": "LU2500378133",
-     "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2024 A EUR Acc",
-     "shortName": "NB Direct Private Equity 2024 A EUR Acc",
-     "hasReport": false,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "NB Private Equity",
-    "type": "security",
-    "score": 11.142395,
-    "value": {
-     "performanceID": "0P0001RM4B",
-     "securityID": "F00001GT0T",
-     "isin": "LU2500378646",
-     "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2024 I EUR Acc",
-     "shortName": "NB Direct Private Equity 2024 I EUR Acc",
-     "hasReport": false,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "NB Private Equity",
-    "type": "security",
-    "score": 11.059696,
-    "value": {
-     "performanceID": "0P0001XCU6",
-     "securityID": "F00001SCJV",
-     "isin": "LU3074468987",
-     "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund USD S Acc",
-     "shortName": "Neuberger Priv Eq Open Access $ S Acc",
-     "hasReport": false,
-     "baseCurrency": "USD"
-    }
-   },
-   {
-    "term": "NB Private Equity",
-    "type": "security",
-    "score": 11.059696,
-    "value": {
-     "performanceID": "0P0001V3OU",
-     "securityID": "F00001QBGZ",
-     "isin": "LU3017958748",
-     "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund I USD Acc",
-     "shortName": "Neuberger Priv Eq Open Access I $ Acc",
-     "hasReport": false,
-     "baseCurrency": "USD"
-    }
-   },
-   {
-    "term": "NB Private Equity",
-    "type": "security",
-    "score": 11.055531,
-    "value": {
-     "performanceID": "0P0001XCU5",
-     "securityID": "F00001SCJU",
-     "isin": "LU3053686955",
-     "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund USD Z Acc",
-     "shortName": "Neuberger Priv Eq Open Access $ Z Acc",
-     "hasReport": false,
-     "baseCurrency": "USD"
-    }
-   },
-   {
-    "term": "NB Private Equity",
-    "type": "security",
-    "score": 11.055531,
+    "score": 11.183923,
     "value": {
      "performanceID": "0P0001URIT",
      "securityID": "F00001Q0EO",
@@ -3321,14 +3226,29 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 11.04871,
+    "score": 11.183923,
     "value": {
-     "performanceID": "0P0001X6LD",
-     "securityID": "F00001S74C",
-     "isin": "LU2966423639",
+     "performanceID": "0P0001XCU5",
+     "securityID": "F00001SCJU",
+     "isin": "LU3053686955",
      "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund EUR IA Acc",
-     "shortName": "Neuberger Priv Eq Open Access \u20ac IA Acc",
+     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund USD Z Acc",
+     "shortName": "Neuberger Priv Eq Open Access $ Z Acc",
+     "hasReport": false,
+     "baseCurrency": "USD"
+    }
+   },
+   {
+    "term": "NB Private Equity",
+    "type": "security",
+    "score": 11.171916,
+    "value": {
+     "performanceID": "0P0001RM4B",
+     "securityID": "F00001GT0T",
+     "isin": "LU2500378646",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2024 I EUR Acc",
+     "shortName": "NB Direct Private Equity 2024 I EUR Acc",
      "hasReport": false,
      "baseCurrency": "EUR"
     }
@@ -3336,14 +3256,29 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 11.04871,
+    "score": 11.138107,
     "value": {
-     "performanceID": "0P0001X6L7",
-     "securityID": "F00001S746",
-     "isin": "LU2931941145",
+     "performanceID": "0P0001UJTN",
+     "securityID": "F00001PN3D",
+     "isin": "LU2581627655",
      "investmentType": "FO",
-     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund EUR M Acc",
-     "shortName": "Neuberger Priv Eq Open Access \u20ac M Acc",
+     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2024 A SEK Acc",
+     "shortName": "NB Direct Private Equity 2024 A SEK Acc",
+     "hasReport": false,
+     "baseCurrency": "SEK"
+    }
+   },
+   {
+    "term": "NB Private Equity",
+    "type": "security",
+    "score": 11.138107,
+    "value": {
+     "performanceID": "0P0001RM4C",
+     "securityID": "F00001GT0U",
+     "isin": "LU2500378133",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - NB Direct Private Equity Fund 2024 A EUR Acc",
+     "shortName": "NB Direct Private Equity 2024 A EUR Acc",
      "hasReport": false,
      "baseCurrency": "EUR"
     }
@@ -3351,7 +3286,52 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 11.04871,
+    "score": 11.07547,
+    "value": {
+     "performanceID": "0P0002C8W0",
+     "securityID": "F000024WOX",
+     "isin": "LU3249969158",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund EUR S11",
+     "shortName": "Neuberger Priv Eq Open Access \u20ac S11",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "NB Private Equity",
+    "type": "security",
+    "score": 11.07547,
+    "value": {
+     "performanceID": "0P0001V3OU",
+     "securityID": "F00001QBGZ",
+     "isin": "LU3017958748",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund I USD Acc",
+     "shortName": "Neuberger Priv Eq Open Access I $ Acc",
+     "hasReport": false,
+     "baseCurrency": "USD"
+    }
+   },
+   {
+    "term": "NB Private Equity",
+    "type": "security",
+    "score": 11.07547,
+    "value": {
+     "performanceID": "0P0001XCU6",
+     "securityID": "F00001SCJV",
+     "isin": "LU3074468987",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund USD S Acc",
+     "shortName": "Neuberger Priv Eq Open Access $ S Acc",
+     "hasReport": false,
+     "baseCurrency": "USD"
+    }
+   },
+   {
+    "term": "NB Private Equity",
+    "type": "security",
+    "score": 11.021891,
     "value": {
      "performanceID": "0P0001URIU",
      "securityID": "F00001Q0EP",
@@ -3366,7 +3346,52 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 10.925299,
+    "score": 11.021891,
+    "value": {
+     "performanceID": "0P0001X6LD",
+     "securityID": "F00001S74C",
+     "isin": "LU2966423639",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund EUR IA Acc",
+     "shortName": "Neuberger Priv Eq Open Access \u20ac IA Acc",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "NB Private Equity",
+    "type": "security",
+    "score": 11.021891,
+    "value": {
+     "performanceID": "0P0001X6L7",
+     "securityID": "F00001S746",
+     "isin": "LU2931941145",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund EUR M Acc",
+     "shortName": "Neuberger Priv Eq Open Access \u20ac M Acc",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "NB Private Equity",
+    "type": "security",
+    "score": 10.926905,
+    "value": {
+     "performanceID": "0P0001X6L8",
+     "securityID": "F00001S747",
+     "isin": "LU2958546421",
+     "investmentType": "FO",
+     "name": "NB Alternative Funds SICAV S.A. - Neuberger Private Equity Open Access Fund EUR M1 Acc",
+     "shortName": "Neuberger Priv Eq Open Access \u20ac M1 Acc",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "NB Private Equity",
+    "type": "security",
+    "score": 10.919504,
     "value": {
      "performanceID": "0P0001YODV",
      "securityID": "F00001TCVQ",
@@ -3381,7 +3406,7 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 10.800174,
+    "score": 10.815164,
     "value": {
      "performanceID": "0P0001X6LB",
      "securityID": "F00001S74A",
@@ -3396,7 +3421,7 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 10.68603,
+    "score": 10.6804285,
     "value": {
      "performanceID": "0P0001X6LC",
      "securityID": "F00001S74B",
@@ -3411,7 +3436,7 @@
    {
     "term": "NB Private Equity",
     "type": "security",
-    "score": 10.58167,
+    "score": 10.550299,
     "value": {
      "performanceID": "0P0001XOXX",
      "securityID": "F00001SN3A",
@@ -3421,75 +3446,47 @@
      "hasReport": false,
      "baseCurrency": "KRW"
     }
-   },
-   {
-    "term": "NB Private Equity",
-    "type": "security",
-    "score": 10.51771,
-    "value": {
-     "performanceID": "0P0001XOXW",
-     "securityID": "F00001SN39",
-     "investmentType": "FO",
-     "name": "KB Global NB Private Equity Private 1-1 Fund of Funds A Hedged",
-     "shortName": "KB Global NB Private Eq PF 1-1 FoF A H",
-     "hasReport": false,
-     "baseCurrency": "KRW"
-    }
-   },
-   {
-    "term": "NB Private Equity",
-    "type": "security",
-    "score": 10.51771,
-    "value": {
-     "performanceID": "0P0001XOXN",
-     "securityID": "F00001SN30",
-     "investmentType": "FO",
-     "name": "KB Global NB Private Equity Private Fund of Funds 1-2 A USD",
-     "shortName": "KB Global NB Private Eq PF FoF 1-2 A USD",
-     "hasReport": false,
-     "baseCurrency": "USD"
-    }
    }
   ]
  },
  "PEY": {
   "cands": [
    "0P0000A5HO",
+   "0P0001V7SK",
    "0P0001QXVV",
    "0P0001HFSZ",
    "0P0000EVW1",
    "0P000004PZ",
-   "0P0001V7SK",
    "0P00006SX1",
    "0P0000BZXZ",
-   "0P0001YG7U",
    "0P0000B79J",
+   "0P0001YG7U",
    "0P0001J6DX",
    "0P0001NDLP",
    "0P0000EFDD",
-   "0P0001V6EK",
-   "0P0001MXZF",
-   "0P0000BJMT",
+   "0P0003RWJ2",
    "0P00036UDZ",
    "0P0001HEG1",
    "0P0000NL3S",
-   "0P0001HBSQ",
+   "0P0001V6EK",
+   "0P0001MXZF",
+   "0P0000BJMT",
    "0P0000013F",
+   "0P0000PQ8P",
    "0P0001KSBW",
    "0P0001N7JX",
-   "0P0000PQ8P",
    "0P0001IY3W",
    "0P0001HGIU",
    "0P0001K35V",
-   "0P0000NKYU",
    "0P0000EIOG",
+   "0P0000NKYU",
    "0P0000BWLG",
    "0P0000ANU0",
    "0P0001NAQE",
    "0P0002DYCI",
    "0P0001PY6G",
-   "0P0000CXA5",
    "0P0000BG4L",
+   "0P0000CXA5",
    "0P00005SCD",
    "0P0000BHA8",
    "0P0000BI53"
@@ -3737,7 +3734,7 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 14.839816,
+    "score": 14.744477,
     "value": {
      "performanceID": "0P0000A5HO",
      "securityID": "0P0000A5HO",
@@ -3757,87 +3754,7 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 13.338212,
-    "value": {
-     "performanceID": "0P0001QXVV",
-     "securityID": "0P0001QXVV",
-     "companyID": "0C00000X14",
-     "isin": "CH0006089921",
-     "companyName": "Private Equity Holding AG",
-     "exchange": "CHIX",
-     "exchangeName": "CBOE Europe (CXE)",
-     "ticker": "PEHNz",
-     "investmentType": "EQ",
-     "name": "Private Equity Holding AG",
-     "shortName": "Private Equity Holding AG",
-     "hasReport": false,
-     "exchangeCountry": "GBR"
-    }
-   },
-   {
-    "term": "Princess Private Equity Holding",
-    "type": "security",
-    "score": 13.338212,
-    "value": {
-     "performanceID": "0P0001HFSZ",
-     "securityID": "0P0001HFSZ",
-     "companyID": "0C00000X14",
-     "isin": "CH0006089921",
-     "companyName": "Private Equity Holding AG",
-     "exchange": "LTS",
-     "exchangeName": "London Stock Exchange",
-     "ticker": "0QLS",
-     "investmentType": "EQ",
-     "name": "Private Equity Holding AG",
-     "shortName": "Private Equity Holding AG",
-     "hasReport": false,
-     "exchangeCountry": "GBR"
-    }
-   },
-   {
-    "term": "Princess Private Equity Holding",
-    "type": "security",
-    "score": 13.338212,
-    "value": {
-     "performanceID": "0P0000EVW1",
-     "securityID": "0P0000EVW1",
-     "companyID": "0C00000X14",
-     "isin": "CH0006089921",
-     "companyName": "Private Equity Holding AG",
-     "exchange": "XMUN",
-     "exchangeName": "B\u00f6rse M\u00fcnchen",
-     "ticker": "PEQ",
-     "investmentType": "EQ",
-     "name": "Private Equity Holding AG",
-     "shortName": "Private Equity Holding AG",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Princess Private Equity Holding",
-    "type": "security",
-    "score": 13.320053,
-    "value": {
-     "performanceID": "0P000004PZ",
-     "securityID": "0P000004PZ",
-     "companyID": "0C000008UD",
-     "isin": "US7766961061",
-     "companyName": "Roper Technologies Inc",
-     "exchange": "XNAS",
-     "exchangeName": "Nasdaq",
-     "ticker": "ROP",
-     "investmentType": "EQ",
-     "name": "Roper Technologies Inc",
-     "shortName": "Roper Technologies Inc",
-     "hasReport": true,
-     "exchangeCountry": "USA"
-    }
-   },
-   {
-    "term": "Princess Private Equity Holding",
-    "type": "security",
-    "score": 13.298448,
+    "score": 13.384075,
     "value": {
      "performanceID": "0P0001V7SK",
      "securityID": "0P0001V7SK",
@@ -3857,7 +3774,87 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 11.309581,
+    "score": 13.308872,
+    "value": {
+     "performanceID": "0P0001QXVV",
+     "securityID": "0P0001QXVV",
+     "companyID": "0C00000X14",
+     "isin": "CH0006089921",
+     "companyName": "Private Equity Holding AG",
+     "exchange": "CHIX",
+     "exchangeName": "CBOE Europe (CXE)",
+     "ticker": "PEHNz",
+     "investmentType": "EQ",
+     "name": "Private Equity Holding AG",
+     "shortName": "Private Equity Holding AG",
+     "hasReport": false,
+     "exchangeCountry": "GBR"
+    }
+   },
+   {
+    "term": "Princess Private Equity Holding",
+    "type": "security",
+    "score": 13.308872,
+    "value": {
+     "performanceID": "0P0001HFSZ",
+     "securityID": "0P0001HFSZ",
+     "companyID": "0C00000X14",
+     "isin": "CH0006089921",
+     "companyName": "Private Equity Holding AG",
+     "exchange": "LTS",
+     "exchangeName": "London Stock Exchange",
+     "ticker": "0QLS",
+     "investmentType": "EQ",
+     "name": "Private Equity Holding AG",
+     "shortName": "Private Equity Holding AG",
+     "hasReport": false,
+     "exchangeCountry": "GBR"
+    }
+   },
+   {
+    "term": "Princess Private Equity Holding",
+    "type": "security",
+    "score": 13.308872,
+    "value": {
+     "performanceID": "0P0000EVW1",
+     "securityID": "0P0000EVW1",
+     "companyID": "0C00000X14",
+     "isin": "CH0006089921",
+     "companyName": "Private Equity Holding AG",
+     "exchange": "XMUN",
+     "exchangeName": "B\u00f6rse M\u00fcnchen",
+     "ticker": "PEQ",
+     "investmentType": "EQ",
+     "name": "Private Equity Holding AG",
+     "shortName": "Private Equity Holding AG",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Princess Private Equity Holding",
+    "type": "security",
+    "score": 13.273432,
+    "value": {
+     "performanceID": "0P000004PZ",
+     "securityID": "0P000004PZ",
+     "companyID": "0C000008UD",
+     "isin": "US7766961061",
+     "companyName": "Roper Technologies Inc",
+     "exchange": "XNAS",
+     "exchangeName": "Nasdaq",
+     "ticker": "ROP",
+     "investmentType": "EQ",
+     "name": "Roper Technologies Inc",
+     "shortName": "Roper Technologies Inc",
+     "hasReport": true,
+     "exchangeCountry": "USA"
+    }
+   },
+   {
+    "term": "Princess Private Equity Holding",
+    "type": "security",
+    "score": 11.28509,
     "value": {
      "performanceID": "0P00006SX1",
      "securityID": "0P00006SX1",
@@ -3877,7 +3874,7 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.683661,
+    "score": 10.819895,
     "value": {
      "performanceID": "0P0000BZXZ",
      "securityID": "0P0000BZXZ",
@@ -3897,27 +3894,7 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.659343,
-    "value": {
-     "performanceID": "0P0001YG7U",
-     "securityID": "0P0001YG7U",
-     "companyID": "0C00000L2U",
-     "isin": "US21037X2099",
-     "companyName": "Constellation Software Inc",
-     "exchange": "OTCM",
-     "exchangeName": "OTC Markets",
-     "ticker": "CNSWY",
-     "investmentType": "EQ",
-     "name": "Constellation Software Inc ADR",
-     "shortName": "Constellation Software Inc ADR",
-     "hasReport": false,
-     "exchangeCountry": "USA"
-    }
-   },
-   {
-    "term": "Princess Private Equity Holding",
-    "type": "security",
-    "score": 10.616438,
+    "score": 10.652903,
     "value": {
      "performanceID": "0P0000B79J",
      "securityID": "0P0000B79J",
@@ -3937,7 +3914,27 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.45475,
+    "score": 10.637912,
+    "value": {
+     "performanceID": "0P0001YG7U",
+     "securityID": "0P0001YG7U",
+     "companyID": "0C00000L2U",
+     "isin": "US21037X2099",
+     "companyName": "Constellation Software Inc",
+     "exchange": "OTCM",
+     "exchangeName": "OTC Markets",
+     "ticker": "CNSWY",
+     "investmentType": "EQ",
+     "name": "Constellation Software Inc ADR",
+     "shortName": "Constellation Software Inc ADR",
+     "hasReport": false,
+     "exchangeCountry": "USA"
+    }
+   },
+   {
+    "term": "Princess Private Equity Holding",
+    "type": "security",
+    "score": 10.420315,
     "value": {
      "performanceID": "0P0001J6DX",
      "securityID": "0P0001J6DX",
@@ -3957,7 +3954,7 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.44134,
+    "score": 10.415565,
     "value": {
      "performanceID": "0P0001NDLP",
      "securityID": "0P0001NDLP",
@@ -3977,7 +3974,7 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.44134,
+    "score": 10.415565,
     "value": {
      "performanceID": "0P0000EFDD",
      "securityID": "0P0000EFDD",
@@ -3997,67 +3994,27 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.430253,
+    "score": 10.412535,
     "value": {
-     "performanceID": "0P0001V6EK",
-     "securityID": "0P0001V6EK",
+     "performanceID": "0P0003RWJ2",
+     "securityID": "0P0003RWJ2",
      "companyID": "0C000008UD",
      "isin": "US7766961061",
      "companyName": "Roper Technologies Inc",
-     "exchange": "XMIL",
-     "exchangeName": "Borsa Italiana",
-     "ticker": "1ROP",
-     "investmentType": "EQ",
-     "name": "Roper Technologies Inc",
-     "shortName": "Roper Technologies Inc",
-     "hasReport": false,
-     "exchangeCountry": "ITA"
-    }
-   },
-   {
-    "term": "Princess Private Equity Holding",
-    "type": "security",
-    "score": 10.430253,
-    "value": {
-     "performanceID": "0P0001MXZF",
-     "securityID": "0P0001MXZF",
-     "companyID": "0C000008UD",
-     "isin": "US7766961061",
-     "companyName": "Roper Technologies Inc",
-     "exchange": "XDUS",
-     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
+     "exchange": "XWBO",
+     "exchangeName": "Wiener B\u00f6rse",
      "ticker": "ROP",
      "investmentType": "EQ",
      "name": "Roper Technologies Inc",
      "shortName": "Roper Technologies Inc",
      "hasReport": false,
-     "exchangeCountry": "DEU"
+     "exchangeCountry": "AUT"
     }
    },
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.430253,
-    "value": {
-     "performanceID": "0P0000BJMT",
-     "securityID": "0P0000BJMT",
-     "companyID": "0C000008UD",
-     "isin": "US7766961061",
-     "companyName": "Roper Technologies Inc",
-     "exchange": "TBSX",
-     "exchangeName": "Tradegate Berlin Stock Exchange",
-     "ticker": "ROP",
-     "investmentType": "EQ",
-     "name": "Roper Technologies Inc",
-     "shortName": "Roper Technologies Inc",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Princess Private Equity Holding",
-    "type": "security",
-    "score": 10.398512,
+    "score": 10.411699,
     "value": {
      "performanceID": "0P00036UDZ",
      "securityID": "0P00036UDZ",
@@ -4077,7 +4034,7 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.398512,
+    "score": 10.411699,
     "value": {
      "performanceID": "0P0001HEG1",
      "securityID": "0P0001HEG1",
@@ -4097,7 +4054,7 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.398512,
+    "score": 10.411699,
     "value": {
      "performanceID": "0P0000NL3S",
      "securityID": "0P0000NL3S",
@@ -4117,27 +4074,67 @@
    {
     "term": "Princess Private Equity Holding",
     "type": "security",
-    "score": 10.397355,
+    "score": 10.405889,
     "value": {
-     "performanceID": "0P0001HBSQ",
-     "securityID": "0P0001HBSQ",
+     "performanceID": "0P0001V6EK",
+     "securityID": "0P0001V6EK",
      "companyID": "0C000008UD",
      "isin": "US7766961061",
      "companyName": "Roper Technologies Inc",
-     "exchange": "LTS",
-     "exchangeName": "London Stock Exchange",
-     "ticker": "0KXM",
+     "exchange": "XMIL",
+     "exchangeName": "Borsa Italiana",
+     "ticker": "1ROP",
      "investmentType": "EQ",
      "name": "Roper Technologies Inc",
      "shortName": "Roper Technologies Inc",
      "hasReport": false,
-     "exchangeCountry": "GBR"
+     "exchangeCountry": "ITA"
+    }
+   },
+   {
+    "term": "Princess Private Equity Holding",
+    "type": "security",
+    "score": 10.405889,
+    "value": {
+     "performanceID": "0P0001MXZF",
+     "securityID": "0P0001MXZF",
+     "companyID": "0C000008UD",
+     "isin": "US7766961061",
+     "companyName": "Roper Technologies Inc",
+     "exchange": "XDUS",
+     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
+     "ticker": "ROP",
+     "investmentType": "EQ",
+     "name": "Roper Technologies Inc",
+     "shortName": "Roper Technologies Inc",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Princess Private Equity Holding",
+    "type": "security",
+    "score": 10.405889,
+    "value": {
+     "performanceID": "0P0000BJMT",
+     "securityID": "0P0000BJMT",
+     "companyID": "0C000008UD",
+     "isin": "US7766961061",
+     "companyName": "Roper Technologies Inc",
+     "exchange": "TBSX",
+     "exchangeName": "Tradegate Berlin Stock Exchange",
+     "ticker": "ROP",
+     "investmentType": "EQ",
+     "name": "Roper Technologies Inc",
+     "shortName": "Roper Technologies Inc",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
     }
    },
    {
     "term": "Princess",
     "type": "security",
-    "score": 13.229957,
+    "score": 13.267971,
     "value": {
      "performanceID": "0P0000013F",
      "securityID": "0P0000013F",
@@ -4157,47 +4154,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 10.658129,
-    "value": {
-     "performanceID": "0P0001KSBW",
-     "securityID": "0P0001KSBW",
-     "companyID": "0C00000767",
-     "isin": "BMG2004J1036",
-     "companyName": "Carnival Corporation Ltd",
-     "exchange": "XHAN",
-     "exchangeName": "B\u00f6rse Hannover",
-     "ticker": "3B5",
-     "investmentType": "EQ",
-     "name": "Carnival Corporation Ltd",
-     "shortName": "Carnival Corporation Ltd",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Princess",
-    "type": "security",
-    "score": 10.617172,
-    "value": {
-     "performanceID": "0P0001N7JX",
-     "securityID": "0P0001N7JX",
-     "companyID": "0C00000767",
-     "isin": "BMG2004J1036",
-     "companyName": "Carnival Corporation Ltd",
-     "exchange": "XLIM",
-     "exchangeName": "Bolsa de Valores de Lima",
-     "ticker": "CCL",
-     "investmentType": "EQ",
-     "name": "Carnival Corporation Ltd",
-     "shortName": "Carnival Corporation Ltd",
-     "hasReport": false,
-     "exchangeCountry": "PER"
-    }
-   },
-   {
-    "term": "Princess",
-    "type": "security",
-    "score": 10.60771,
+    "score": 10.621229,
     "value": {
      "performanceID": "0P0000PQ8P",
      "securityID": "0P0000PQ8P",
@@ -4217,7 +4174,47 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 10.393609,
+    "score": 10.618512,
+    "value": {
+     "performanceID": "0P0001KSBW",
+     "securityID": "0P0001KSBW",
+     "companyID": "0C00000767",
+     "isin": "BMG2004J1036",
+     "companyName": "Carnival Corporation Ltd",
+     "exchange": "XHAN",
+     "exchangeName": "B\u00f6rse Hannover",
+     "ticker": "3B5",
+     "investmentType": "EQ",
+     "name": "Carnival Corporation Ltd",
+     "shortName": "Carnival Corporation Ltd",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Princess",
+    "type": "security",
+    "score": 10.576856,
+    "value": {
+     "performanceID": "0P0001N7JX",
+     "securityID": "0P0001N7JX",
+     "companyID": "0C00000767",
+     "isin": "BMG2004J1036",
+     "companyName": "Carnival Corporation Ltd",
+     "exchange": "XLIM",
+     "exchangeName": "Bolsa de Valores de Lima",
+     "ticker": "CCL",
+     "investmentType": "EQ",
+     "name": "Carnival Corporation Ltd",
+     "shortName": "Carnival Corporation Ltd",
+     "hasReport": false,
+     "exchangeCountry": "PER"
+    }
+   },
+   {
+    "term": "Princess",
+    "type": "security",
+    "score": 10.416352,
     "value": {
      "performanceID": "0P0001IY3W",
      "securityID": "0P0001IY3W",
@@ -4237,7 +4234,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 10.339843,
+    "score": 10.368875,
     "value": {
      "performanceID": "0P0001HGIU",
      "securityID": "0P0001HGIU",
@@ -4257,7 +4254,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 10.2314625,
+    "score": 10.365335,
     "value": {
      "performanceID": "0P0001K35V",
      "securityID": "0P0001K35V",
@@ -4277,27 +4274,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 10.199033,
-    "value": {
-     "performanceID": "0P0000NKYU",
-     "securityID": "0P0000NKYU",
-     "companyID": "0C00000767",
-     "isin": "BMG2004J1036",
-     "companyName": "Carnival Corporation Ltd",
-     "exchange": "XSTU",
-     "exchangeName": "B\u00f6rse Stuttgart",
-     "ticker": "3B5",
-     "investmentType": "EQ",
-     "name": "Carnival Corporation Ltd",
-     "shortName": "Carnival Corporation Ltd",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Princess",
-    "type": "security",
-    "score": 10.199033,
+    "score": 10.342075,
     "value": {
      "performanceID": "0P0000EIOG",
      "securityID": "0P0000EIOG",
@@ -4317,7 +4294,27 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 10.199033,
+    "score": 10.342075,
+    "value": {
+     "performanceID": "0P0000NKYU",
+     "securityID": "0P0000NKYU",
+     "companyID": "0C00000767",
+     "isin": "BMG2004J1036",
+     "companyName": "Carnival Corporation Ltd",
+     "exchange": "XSTU",
+     "exchangeName": "B\u00f6rse Stuttgart",
+     "ticker": "3B5",
+     "investmentType": "EQ",
+     "name": "Carnival Corporation Ltd",
+     "shortName": "Carnival Corporation Ltd",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Princess",
+    "type": "security",
+    "score": 10.342075,
     "value": {
      "performanceID": "0P0000BWLG",
      "securityID": "0P0000BWLG",
@@ -4337,7 +4334,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 10.199033,
+    "score": 10.342075,
     "value": {
      "performanceID": "0P0000ANU0",
      "securityID": "0P0000ANU0",
@@ -4357,7 +4354,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 4.8880005,
+    "score": 4.7770395,
     "value": {
      "performanceID": "0P0001NAQE",
      "securityID": "0P0001NAQE",
@@ -4377,7 +4374,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 3.9021065,
+    "score": 3.895735,
     "value": {
      "performanceID": "0P0002DYCI",
      "securityID": "0P0002DYCI",
@@ -4397,7 +4394,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 3.9021065,
+    "score": 3.895735,
     "value": {
      "performanceID": "0P0001PY6G",
      "securityID": "0P0001PY6G",
@@ -4417,27 +4414,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 3.6084833,
-    "value": {
-     "performanceID": "0P0000CXA5",
-     "securityID": "0P0000CXA5",
-     "companyID": "0C00000IE7",
-     "isin": "CA73965Q8882",
-     "companyName": "Prairie Provident Resources Inc",
-     "exchange": "OTCM",
-     "exchangeName": "OTC Markets",
-     "ticker": "PRPRF",
-     "investmentType": "EQ",
-     "name": "Prairie Provident Resources Inc",
-     "shortName": "Prairie Provident Resources Inc",
-     "hasReport": false,
-     "exchangeCountry": "USA"
-    }
-   },
-   {
-    "term": "Princess",
-    "type": "security",
-    "score": 3.5647063,
+    "score": 3.676708,
     "value": {
      "performanceID": "0P0000BG4L",
      "securityID": "0P0000BG4L",
@@ -4457,7 +4434,27 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 3.4624019,
+    "score": 3.6203835,
+    "value": {
+     "performanceID": "0P0000CXA5",
+     "securityID": "0P0000CXA5",
+     "companyID": "0C00000IE7",
+     "isin": "CA73965Q8882",
+     "companyName": "Prairie Provident Resources Inc",
+     "exchange": "OTCM",
+     "exchangeName": "OTC Markets",
+     "ticker": "PRPRF",
+     "investmentType": "EQ",
+     "name": "Prairie Provident Resources Inc",
+     "shortName": "Prairie Provident Resources Inc",
+     "hasReport": false,
+     "exchangeCountry": "USA"
+    }
+   },
+   {
+    "term": "Princess",
+    "type": "security",
+    "score": 3.5572507,
     "value": {
      "performanceID": "0P00005SCD",
      "securityID": "0P00005SCD",
@@ -4477,7 +4474,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 3.3984666,
+    "score": 3.4038348,
     "value": {
      "performanceID": "0P0000BHA8",
      "securityID": "0P0000BHA8",
@@ -4497,7 +4494,7 @@
    {
     "term": "Princess",
     "type": "security",
-    "score": 2.9523728,
+    "score": 3.0272171,
     "value": {
      "performanceID": "0P0000BI53",
      "securityID": "0P0000BI53",
@@ -4572,12 +4569,12 @@
   "cands": [
    "0P0001LJZM",
    "0P0001DJ8B",
-   "0P0001LJLR",
    "0P0001P7L7",
    "0P00018874",
-   "0P0001VJ9U",
-   "0P00066XZB",
+   "0P0001LJLR",
    "0P00036WVN",
+   "0P00066XZB",
+   "0P0001VJ9U",
    "0P000186OA",
    "F00000XCNK",
    "0P00008Y4X",
@@ -4587,7 +4584,7 @@
    {
     "term": "Molten Ventures",
     "type": "security",
-    "score": 31.36392,
+    "score": 31.266329,
     "value": {
      "performanceID": "0P0001LJZM",
      "securityID": "0P0001LJZM",
@@ -4605,7 +4602,7 @@
    {
     "term": "Molten Ventures",
     "type": "security",
-    "score": 30.57785,
+    "score": 31.240675,
     "value": {
      "performanceID": "0P0001DJ8B",
      "securityID": "0P0001DJ8B",
@@ -4622,25 +4619,7 @@
    {
     "term": "Molten Ventures",
     "type": "security",
-    "score": 29.777191,
-    "value": {
-     "performanceID": "0P0001LJLR",
-     "securityID": "0P0001LJLR",
-     "isin": "GB00BY7QYJ50",
-     "exchange": "XFRA",
-     "exchangeName": "Frankfurt Stock Exchange",
-     "investmentType": "FC",
-     "name": "Molten Ventures PLC",
-     "shortName": "Molten Ventures Ord",
-     "hasReport": false,
-     "exchangeCountry": "DEU",
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "Molten Ventures",
-    "type": "security",
-    "score": 29.54287,
+    "score": 29.779646,
     "value": {
      "performanceID": "0P0001P7L7",
      "securityID": "0P0001P7L7",
@@ -4658,7 +4637,7 @@
    {
     "term": "Molten Ventures",
     "type": "security",
-    "score": 29.54287,
+    "score": 29.779646,
     "value": {
      "performanceID": "0P00018874",
      "securityID": "0P00018874",
@@ -4676,41 +4655,25 @@
    {
     "term": "Molten Ventures",
     "type": "security",
-    "score": 28.999657,
+    "score": 29.716946,
     "value": {
-     "performanceID": "0P0001VJ9U",
-     "securityID": "0P0001VJ9U",
+     "performanceID": "0P0001LJLR",
+     "securityID": "0P0001LJLR",
      "isin": "GB00BY7QYJ50",
-     "exchange": "XMUN",
-     "exchangeName": "B\u00f6rse M\u00fcnchen",
+     "exchange": "XFRA",
+     "exchangeName": "Frankfurt Stock Exchange",
      "investmentType": "FC",
      "name": "Molten Ventures PLC",
      "shortName": "Molten Ventures Ord",
      "hasReport": false,
-     "exchangeCountry": "DEU"
+     "exchangeCountry": "DEU",
+     "baseCurrency": "EUR"
     }
    },
    {
     "term": "Molten Ventures",
     "type": "security",
-    "score": 28.999657,
-    "value": {
-     "performanceID": "0P00066XZB",
-     "securityID": "0P00066XZB",
-     "isin": "GB00BY7QYJ50",
-     "exchange": "XHAN",
-     "exchangeName": "B\u00f6rse Hannover",
-     "investmentType": "FC",
-     "name": "Molten Ventures PLC",
-     "shortName": "Molten Ventures Ord",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Molten Ventures",
-    "type": "security",
-    "score": 28.776398,
+    "score": 29.018333,
     "value": {
      "performanceID": "0P00036WVN",
      "securityID": "0P00036WVN",
@@ -4727,7 +4690,41 @@
    {
     "term": "Molten Ventures",
     "type": "security",
-    "score": 28.12507,
+    "score": 28.94423,
+    "value": {
+     "performanceID": "0P00066XZB",
+     "securityID": "0P00066XZB",
+     "isin": "GB00BY7QYJ50",
+     "exchange": "XHAN",
+     "exchangeName": "B\u00f6rse Hannover",
+     "investmentType": "FC",
+     "name": "Molten Ventures PLC",
+     "shortName": "Molten Ventures Ord",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Molten Ventures",
+    "type": "security",
+    "score": 28.94423,
+    "value": {
+     "performanceID": "0P0001VJ9U",
+     "securityID": "0P0001VJ9U",
+     "isin": "GB00BY7QYJ50",
+     "exchange": "XMUN",
+     "exchangeName": "B\u00f6rse M\u00fcnchen",
+     "investmentType": "FC",
+     "name": "Molten Ventures PLC",
+     "shortName": "Molten Ventures Ord",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Molten Ventures",
+    "type": "security",
+    "score": 28.075113,
     "value": {
      "performanceID": "0P000186OA",
      "securityID": "F00000XCNK",
@@ -4746,7 +4743,7 @@
    {
     "term": "Molten Ventures",
     "type": "security",
-    "score": 24.044456,
+    "score": 24.166464,
     "value": {
      "performanceID": "0P00008Y4X",
      "securityID": "F000000ELB",
@@ -4765,7 +4762,7 @@
    {
     "term": "Molten Ventures plc",
     "type": "security",
-    "score": 33.70712,
+    "score": 34.144096,
     "value": {
      "performanceID": "0P0001DJ8B",
      "securityID": "0P0001DJ8B",
@@ -4782,7 +4779,7 @@
    {
     "term": "Molten Ventures plc",
     "type": "security",
-    "score": 33.49335,
+    "score": 33.446796,
     "value": {
      "performanceID": "0P0001LJZM",
      "securityID": "0P0001LJZM",
@@ -4800,7 +4797,7 @@
    {
     "term": "Molten Ventures plc",
     "type": "security",
-    "score": 32.634445,
+    "score": 32.594887,
     "value": {
      "performanceID": "0P0001LJLR",
      "securityID": "0P0001LJLR",
@@ -4818,7 +4815,7 @@
    {
     "term": "Molten Ventures plc",
     "type": "security",
-    "score": 32.5731,
+    "score": 32.522926,
     "value": {
      "performanceID": "0P0001P7L7",
      "securityID": "0P0001P7L7",
@@ -4836,7 +4833,7 @@
    {
     "term": "Molten Ventures plc",
     "type": "security",
-    "score": 32.5731,
+    "score": 32.522926,
     "value": {
      "performanceID": "0P00018874",
      "securityID": "0P00018874",
@@ -4854,24 +4851,7 @@
    {
     "term": "Molten Ventures plc",
     "type": "security",
-    "score": 31.682476,
-    "value": {
-     "performanceID": "0P0001VJ9U",
-     "securityID": "0P0001VJ9U",
-     "isin": "GB00BY7QYJ50",
-     "exchange": "XMUN",
-     "exchangeName": "B\u00f6rse M\u00fcnchen",
-     "investmentType": "FC",
-     "name": "Molten Ventures PLC",
-     "shortName": "Molten Ventures Ord",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Molten Ventures plc",
-    "type": "security",
-    "score": 31.682476,
+    "score": 31.648182,
     "value": {
      "performanceID": "0P00066XZB",
      "securityID": "0P00066XZB",
@@ -4888,7 +4868,24 @@
    {
     "term": "Molten Ventures plc",
     "type": "security",
-    "score": 31.632385,
+    "score": 31.648182,
+    "value": {
+     "performanceID": "0P0001VJ9U",
+     "securityID": "0P0001VJ9U",
+     "isin": "GB00BY7QYJ50",
+     "exchange": "XMUN",
+     "exchangeName": "B\u00f6rse M\u00fcnchen",
+     "investmentType": "FC",
+     "name": "Molten Ventures PLC",
+     "shortName": "Molten Ventures Ord",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Molten Ventures plc",
+    "type": "security",
+    "score": 31.585014,
     "value": {
      "performanceID": "0P00036WVN",
      "securityID": "0P00036WVN",
@@ -4905,7 +4902,7 @@
    {
     "term": "Molten Ventures plc",
     "type": "security",
-    "score": 31.182335,
+    "score": 31.15451,
     "value": {
      "performanceID": "0P000186OA",
      "securityID": "F00000XCNK",
@@ -4924,7 +4921,7 @@
    {
     "term": "Molten Ventures plc",
     "type": "security",
-    "score": 21.159075,
+    "score": 21.129768,
     "value": {
      "performanceID": "0P00008Y4X",
      "securityID": "F000000ELB",
@@ -4953,7 +4950,7 @@
    {
     "term": "Chrysalis Investments",
     "type": "security",
-    "score": 28.843786,
+    "score": 28.794445,
     "value": {
      "performanceID": "0P0001RBLX",
      "securityID": "0P0001RBLX",
@@ -4971,7 +4968,7 @@
    {
     "term": "Chrysalis Investments",
     "type": "security",
-    "score": 27.027378,
+    "score": 26.782722,
     "value": {
      "performanceID": "0P0001EXYD",
      "securityID": "F000011G4H",
@@ -4990,7 +4987,7 @@
    {
     "term": "Chrysalis",
     "type": "security",
-    "score": 27.087326,
+    "score": 27.043911,
     "value": {
      "performanceID": "0P0001WECA",
      "securityID": "0P0001WECA",
@@ -5010,7 +5007,7 @@
    {
     "term": "Chrysalis",
     "type": "security",
-    "score": 27.042439,
+    "score": 26.989132,
     "value": {
      "performanceID": "0P0001RBLX",
      "securityID": "0P0001RBLX",
@@ -5028,7 +5025,7 @@
    {
     "term": "Chrysalis",
     "type": "security",
-    "score": 25.020233,
+    "score": 24.84239,
     "value": {
      "performanceID": "0P0001EXYD",
      "securityID": "F000011G4H",
@@ -5053,66 +5050,66 @@
    "0P0001RB9E",
    "F00001CU4G",
    "0P0001NKH7",
+   "F000016UUE",
+   "0P0001M7G1",
    "0P0001JLWD",
    "F0000151FD",
-   "0P0001M7G1",
-   "F000016UUE",
-   "F0000174BP",
    "0P0001MK2E",
-   "0P0001OCXO",
-   "F00001DE84",
+   "F0000174BP",
    "F000014U4F",
    "0P0001JADE",
-   "F0000147W2",
    "0P0001IH12",
+   "F0000147W2",
    "0P0001IH11",
    "F0000147W1",
+   "0P0001OCXO",
+   "F00001DE84",
    "F00001DE83",
    "0P0001OCXN",
    "0P0001JADG",
    "F000014U4H",
-   "F00001IPNK",
    "0P0001S524",
-   "0P0001J9KU",
-   "F000014TI1",
-   "F0000147W4",
-   "0P0001IH14",
+   "F00001IPNK",
    "0P0001IH10",
    "F0000147W0",
-   "0P0001IH0Z",
    "F0000147VZ",
+   "0P0001IH0Z",
+   "F0000147W4",
+   "0P0001IH14",
+   "F000014TI1",
+   "0P0001J9KU",
    "0P0001PUDE",
    "F00001EJ74",
-   "F00001S8ZU",
+   "F00002K6IZ",
+   "0P000375DG",
    "0P0001X8UP",
-   "0P0001OTSO",
-   "F00001DQD5",
+   "F00001S8ZU",
    "0P00006WUP",
-   "0P0001YMY2",
    "0P00015MHK",
+   "0P0001YMY2",
+   "0P0001SOZE",
+   "0P0001JK4H",
    "0P0005XXO0",
    "0P0000ZQY2",
    "0P0001NBPF",
-   "0P0000T4F9",
    "0P00018I4A",
-   "0P0001SOZE",
-   "0P0001JK4H",
+   "0P0000T4F9",
    "0P0001JIVQ",
    "0P0000BT3A",
    "0P0001YMY3",
-   "0P0001Y43E",
    "0P0001Y2PD",
+   "0P0001Y43E",
    "0P0001P7L7",
    "0P00018874",
    "0P0001LJZM",
    "0P0001LJLR",
-   "0P0000ZR3M"
+   "0P0001DJ8B"
   ],
   "items": [
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 24.541245,
+    "score": 24.774094,
     "value": {
      "performanceID": "0P00015IBA",
      "securityID": "F00000VFUD",
@@ -5131,7 +5128,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 24.29596,
+    "score": 24.442822,
     "value": {
      "performanceID": "0P0001RB9E",
      "securityID": "0P0001RB9E",
@@ -5149,7 +5146,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.427193,
+    "score": 16.400532,
     "value": {
      "performanceID": "0P0001NKH7",
      "securityID": "F00001CU4G",
@@ -5164,22 +5161,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.427193,
-    "value": {
-     "performanceID": "0P0001JLWD",
-     "securityID": "F0000151FD",
-     "isin": "LU2139474600",
-     "investmentType": "FO",
-     "name": "Schroders Capital Semi-Liquid Global Private Equity IA Accumulation EUR",
-     "shortName": "SCSL Global Private Equity IA Acc EUR",
-     "hasReport": false,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
-    "term": "Schroders Capital Global Innovation",
-    "type": "security",
-    "score": 16.427193,
+    "score": 16.400532,
     "value": {
      "performanceID": "0P0001M7G1",
      "securityID": "F000016UUE",
@@ -5194,7 +5176,22 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.393555,
+    "score": 16.400532,
+    "value": {
+     "performanceID": "0P0001JLWD",
+     "securityID": "F0000151FD",
+     "isin": "LU2139474600",
+     "investmentType": "FO",
+     "name": "Schroders Capital Semi-Liquid Global Private Equity IA Accumulation EUR",
+     "shortName": "SCSL Global Private Equity IA Acc EUR",
+     "hasReport": false,
+     "baseCurrency": "EUR"
+    }
+   },
+   {
+    "term": "Schroders Capital Global Innovation",
+    "type": "security",
+    "score": 16.382645,
     "value": {
      "performanceID": "0P0001MK2E",
      "securityID": "F0000174BP",
@@ -5209,22 +5206,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.378046,
-    "value": {
-     "performanceID": "0P0001OCXO",
-     "securityID": "F00001DE84",
-     "isin": "LU2424943343",
-     "investmentType": "FO",
-     "name": "Schroders Capital Semi-Liquid Global Private Equity C Accumulation SEK",
-     "shortName": "SCSL Global Private Equity C Acc SEK",
-     "hasReport": false,
-     "baseCurrency": "SEK"
-    }
-   },
-   {
-    "term": "Schroders Capital Global Innovation",
-    "type": "security",
-    "score": 16.367388,
+    "score": 16.343277,
     "value": {
      "performanceID": "0P0001JADE",
      "securityID": "F000014U4F",
@@ -5239,7 +5221,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.35767,
+    "score": 16.325375,
     "value": {
      "performanceID": "0P0001IH12",
      "securityID": "F0000147W2",
@@ -5254,7 +5236,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.35767,
+    "score": 16.325375,
     "value": {
      "performanceID": "0P0001IH11",
      "securityID": "F0000147W1",
@@ -5269,7 +5251,22 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.347792,
+    "score": 16.324802,
+    "value": {
+     "performanceID": "0P0001OCXO",
+     "securityID": "F00001DE84",
+     "isin": "LU2424943343",
+     "investmentType": "FO",
+     "name": "Schroders Capital Semi-Liquid Global Private Equity C Accumulation SEK",
+     "shortName": "SCSL Global Private Equity C Acc SEK",
+     "hasReport": false,
+     "baseCurrency": "SEK"
+    }
+   },
+   {
+    "term": "Schroders Capital Global Innovation",
+    "type": "security",
+    "score": 16.285736,
     "value": {
      "performanceID": "0P0001OCXN",
      "securityID": "F00001DE83",
@@ -5284,7 +5281,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.347792,
+    "score": 16.268444,
     "value": {
      "performanceID": "0P0001JADG",
      "securityID": "F000014U4H",
@@ -5299,7 +5296,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.314323,
+    "score": 16.250599,
     "value": {
      "performanceID": "0P0001S524",
      "securityID": "F00001IPNK",
@@ -5314,37 +5311,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.278618,
-    "value": {
-     "performanceID": "0P0001J9KU",
-     "securityID": "F000014TI1",
-     "isin": "LU2113027630",
-     "investmentType": "FO",
-     "name": "Schroders Capital Semi-Liquid Global Private Equity IB Accumulation USD",
-     "shortName": "SCSL Global Private EquityIB Acc USD",
-     "hasReport": false,
-     "baseCurrency": "USD"
-    }
-   },
-   {
-    "term": "Schroders Capital Global Innovation",
-    "type": "security",
-    "score": 16.278618,
-    "value": {
-     "performanceID": "0P0001IH14",
-     "securityID": "F0000147W4",
-     "isin": "LU2005486043",
-     "investmentType": "FO",
-     "name": "Schroders Capital Semi-Liquid Global Private Equity S Accumulation USD",
-     "shortName": "SCSL Global Private EquityS Acc USD",
-     "hasReport": false,
-     "baseCurrency": "USD"
-    }
-   },
-   {
-    "term": "Schroders Capital Global Innovation",
-    "type": "security",
-    "score": 16.278618,
+    "score": 16.193457,
     "value": {
      "performanceID": "0P0001IH10",
      "securityID": "F0000147W0",
@@ -5359,7 +5326,7 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.278618,
+    "score": 16.193457,
     "value": {
      "performanceID": "0P0001IH0Z",
      "securityID": "F0000147VZ",
@@ -5374,7 +5341,37 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 16.039484,
+    "score": 16.193457,
+    "value": {
+     "performanceID": "0P0001IH14",
+     "securityID": "F0000147W4",
+     "isin": "LU2005486043",
+     "investmentType": "FO",
+     "name": "Schroders Capital Semi-Liquid Global Private Equity S Accumulation USD",
+     "shortName": "SCSL Global Private EquityS Acc USD",
+     "hasReport": false,
+     "baseCurrency": "USD"
+    }
+   },
+   {
+    "term": "Schroders Capital Global Innovation",
+    "type": "security",
+    "score": 16.193457,
+    "value": {
+     "performanceID": "0P0001J9KU",
+     "securityID": "F000014TI1",
+     "isin": "LU2113027630",
+     "investmentType": "FO",
+     "name": "Schroders Capital Semi-Liquid Global Private Equity IB Accumulation USD",
+     "shortName": "SCSL Global Private EquityIB Acc USD",
+     "hasReport": false,
+     "baseCurrency": "USD"
+    }
+   },
+   {
+    "term": "Schroders Capital Global Innovation",
+    "type": "security",
+    "score": 16.005264,
     "value": {
      "performanceID": "0P0001PUDE",
      "securityID": "F00001EJ74",
@@ -5389,7 +5386,22 @@
    {
     "term": "Schroders Capital Global Innovation",
     "type": "security",
-    "score": 15.977068,
+    "score": 15.949876,
+    "value": {
+     "performanceID": "0P000375DG",
+     "securityID": "F00002K6IZ",
+     "isin": "LU3473907478",
+     "investmentType": "FO",
+     "name": "Schroders Capital Semi-Liquid Global Private Equity IA Accumulation CHF Hedged",
+     "shortName": "SCSL Global Private Equity IA Acc CHF H",
+     "hasReport": false,
+     "baseCurrency": "CHF"
+    }
+   },
+   {
+    "term": "Schroders Capital Global Innovation",
+    "type": "security",
+    "score": 15.949876,
     "value": {
      "performanceID": "0P0001X8UP",
      "securityID": "F00001S8ZU",
@@ -5402,24 +5414,9 @@
     }
    },
    {
-    "term": "Schroders Capital Global Innovation",
-    "type": "security",
-    "score": 15.977068,
-    "value": {
-     "performanceID": "0P0001OTSO",
-     "securityID": "F00001DQD5",
-     "isin": "LU2466569832",
-     "investmentType": "FO",
-     "name": "Schroders Capital Semi-Liquid Global Private Equity A2 Accumulation EUR",
-     "shortName": "SCSL Global Private Equity A2 Acc EUR",
-     "hasReport": false,
-     "baseCurrency": "EUR"
-    }
-   },
-   {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 10.082711,
+    "score": 10.343476,
     "value": {
      "performanceID": "0P00006WUP",
      "securityID": "0P00006WUP",
@@ -5439,27 +5436,7 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 9.538227,
-    "value": {
-     "performanceID": "0P0001YMY2",
-     "securityID": "0P0001YMY2",
-     "companyID": "0C0000B83W",
-     "isin": "GB00BF345X11",
-     "companyName": "JTC(UK) Limited",
-     "exchange": "OTCM",
-     "exchangeName": "OTC Markets",
-     "ticker": "SUPIF",
-     "investmentType": "EQ",
-     "name": "JTC(UK) Limited REIT",
-     "shortName": "JTC(UK) Limited REIT",
-     "hasReport": false,
-     "exchangeCountry": "USA"
-    }
-   },
-   {
-    "term": "Schroder UK Public Private",
-    "type": "security",
-    "score": 9.477011,
+    "score": 9.726291,
     "value": {
      "performanceID": "0P00015MHK",
      "securityID": "0P00015MHK",
@@ -5479,107 +5456,27 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.859341,
+    "score": 9.533593,
     "value": {
-     "performanceID": "0P0005XXO0",
-     "securityID": "0P0005XXO0",
-     "companyID": "0C00000M6A",
-     "isin": "AU000000RHC8",
-     "companyName": "Ramsay Health Care Ltd",
-     "exchange": "XHAN",
-     "exchangeName": "B\u00f6rse Hannover",
-     "ticker": "RMY",
+     "performanceID": "0P0001YMY2",
+     "securityID": "0P0001YMY2",
+     "companyID": "0C0000B83W",
+     "isin": "GB00BF345X11",
+     "companyName": "JTC(UK) Limited",
+     "exchange": "OTCM",
+     "exchangeName": "OTC Markets",
+     "ticker": "SUPIF",
      "investmentType": "EQ",
-     "name": "Ramsay Health Care Ltd",
-     "shortName": "Ramsay Health Care Ltd",
+     "name": "JTC(UK) Limited REIT",
+     "shortName": "JTC(UK) Limited REIT",
      "hasReport": false,
-     "exchangeCountry": "DEU"
+     "exchangeCountry": "USA"
     }
    },
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.859341,
-    "value": {
-     "performanceID": "0P0000ZQY2",
-     "securityID": "0P0000ZQY2",
-     "companyID": "0C00000M6A",
-     "isin": "AU000000RHC8",
-     "companyName": "Ramsay Health Care Ltd",
-     "exchange": "XSTU",
-     "exchangeName": "B\u00f6rse Stuttgart",
-     "ticker": "RMY",
-     "investmentType": "EQ",
-     "name": "Ramsay Health Care Ltd",
-     "shortName": "Ramsay Health Care Ltd",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Schroder UK Public Private",
-    "type": "security",
-    "score": 8.784433,
-    "value": {
-     "performanceID": "0P0001NBPF",
-     "securityID": "0P0001NBPF",
-     "companyID": "0C00000M6A",
-     "isin": "US75158L1052",
-     "companyName": "Ramsay Health Care Ltd",
-     "exchange": "XFRA",
-     "exchangeName": "Frankfurt Stock Exchange",
-     "ticker": "RMY0",
-     "investmentType": "EQ",
-     "name": "Ramsay Health Care Ltd ADR",
-     "shortName": "Ramsay Health Care Ltd ADR",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Schroder UK Public Private",
-    "type": "security",
-    "score": 8.784433,
-    "value": {
-     "performanceID": "0P0000T4F9",
-     "securityID": "0P0000T4F9",
-     "companyID": "0C00000M6A",
-     "isin": "AU000000RHC8",
-     "companyName": "Ramsay Health Care Ltd",
-     "exchange": "XFRA",
-     "exchangeName": "Frankfurt Stock Exchange",
-     "ticker": "RMY",
-     "investmentType": "EQ",
-     "name": "Ramsay Health Care Ltd",
-     "shortName": "Ramsay Health Care Ltd",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Schroder UK Public Private",
-    "type": "security",
-    "score": 8.784433,
-    "value": {
-     "performanceID": "0P00018I4A",
-     "securityID": "0P00018I4A",
-     "companyID": "0C00000M6A",
-     "isin": "AU000000RHC8",
-     "companyName": "Ramsay Health Care Ltd",
-     "exchange": "XHAM",
-     "exchangeName": "B\u00f6rse Hamburg",
-     "ticker": "RMY",
-     "investmentType": "EQ",
-     "name": "Ramsay Health Care Ltd",
-     "shortName": "Ramsay Health Care Ltd",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Schroder UK Public Private",
-    "type": "security",
-    "score": 8.78374,
+    "score": 9.074198,
     "value": {
      "performanceID": "0P0001SOZE",
      "securityID": "0P0001SOZE",
@@ -5599,7 +5496,7 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.78374,
+    "score": 9.074198,
     "value": {
      "performanceID": "0P0001JK4H",
      "securityID": "0P0001JK4H",
@@ -5619,7 +5516,107 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.758108,
+    "score": 9.070502,
+    "value": {
+     "performanceID": "0P0005XXO0",
+     "securityID": "0P0005XXO0",
+     "companyID": "0C00000M6A",
+     "isin": "AU000000RHC8",
+     "companyName": "Ramsay Health Care Ltd",
+     "exchange": "XHAN",
+     "exchangeName": "B\u00f6rse Hannover",
+     "ticker": "RMY",
+     "investmentType": "EQ",
+     "name": "Ramsay Health Care Ltd",
+     "shortName": "Ramsay Health Care Ltd",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Schroder UK Public Private",
+    "type": "security",
+    "score": 9.070502,
+    "value": {
+     "performanceID": "0P0000ZQY2",
+     "securityID": "0P0000ZQY2",
+     "companyID": "0C00000M6A",
+     "isin": "AU000000RHC8",
+     "companyName": "Ramsay Health Care Ltd",
+     "exchange": "XSTU",
+     "exchangeName": "B\u00f6rse Stuttgart",
+     "ticker": "RMY",
+     "investmentType": "EQ",
+     "name": "Ramsay Health Care Ltd",
+     "shortName": "Ramsay Health Care Ltd",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Schroder UK Public Private",
+    "type": "security",
+    "score": 9.015046,
+    "value": {
+     "performanceID": "0P0001NBPF",
+     "securityID": "0P0001NBPF",
+     "companyID": "0C00000M6A",
+     "isin": "US75158L1052",
+     "companyName": "Ramsay Health Care Ltd",
+     "exchange": "XFRA",
+     "exchangeName": "Frankfurt Stock Exchange",
+     "ticker": "RMY0",
+     "investmentType": "EQ",
+     "name": "Ramsay Health Care Ltd ADR",
+     "shortName": "Ramsay Health Care Ltd ADR",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Schroder UK Public Private",
+    "type": "security",
+    "score": 9.015046,
+    "value": {
+     "performanceID": "0P00018I4A",
+     "securityID": "0P00018I4A",
+     "companyID": "0C00000M6A",
+     "isin": "AU000000RHC8",
+     "companyName": "Ramsay Health Care Ltd",
+     "exchange": "XHAM",
+     "exchangeName": "B\u00f6rse Hamburg",
+     "ticker": "RMY",
+     "investmentType": "EQ",
+     "name": "Ramsay Health Care Ltd",
+     "shortName": "Ramsay Health Care Ltd",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Schroder UK Public Private",
+    "type": "security",
+    "score": 9.015046,
+    "value": {
+     "performanceID": "0P0000T4F9",
+     "securityID": "0P0000T4F9",
+     "companyID": "0C00000M6A",
+     "isin": "AU000000RHC8",
+     "companyName": "Ramsay Health Care Ltd",
+     "exchange": "XFRA",
+     "exchangeName": "Frankfurt Stock Exchange",
+     "ticker": "RMY",
+     "investmentType": "EQ",
+     "name": "Ramsay Health Care Ltd",
+     "shortName": "Ramsay Health Care Ltd",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Schroder UK Public Private",
+    "type": "security",
+    "score": 8.975931,
     "value": {
      "performanceID": "0P0001JIVQ",
      "securityID": "0P0001JIVQ",
@@ -5639,7 +5636,7 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.758108,
+    "score": 8.975931,
     "value": {
      "performanceID": "0P0000BT3A",
      "securityID": "0P0000BT3A",
@@ -5659,7 +5656,7 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.617956,
+    "score": 8.694334,
     "value": {
      "performanceID": "0P0001YMY3",
      "securityID": "0P0001YMY3",
@@ -5679,27 +5676,7 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.612896,
-    "value": {
-     "performanceID": "0P0001Y43E",
-     "securityID": "0P0001Y43E",
-     "companyID": "0C0000B83W",
-     "isin": "GB00BF345X11",
-     "companyName": "JTC(UK) Limited",
-     "exchange": "XDUS",
-     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
-     "ticker": "DU9",
-     "investmentType": "EQ",
-     "name": "JTC(UK) Limited REIT",
-     "shortName": "JTC(UK) Limited REIT",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Schroder UK Public Private",
-    "type": "security",
-    "score": 8.612896,
+    "score": 8.62699,
     "value": {
      "performanceID": "0P0001Y2PD",
      "securityID": "0P0001Y2PD",
@@ -5719,7 +5696,27 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.462699,
+    "score": 8.62699,
+    "value": {
+     "performanceID": "0P0001Y43E",
+     "securityID": "0P0001Y43E",
+     "companyID": "0C0000B83W",
+     "isin": "GB00BF345X11",
+     "companyName": "JTC(UK) Limited",
+     "exchange": "XDUS",
+     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
+     "ticker": "DU9",
+     "investmentType": "EQ",
+     "name": "JTC(UK) Limited REIT",
+     "shortName": "JTC(UK) Limited REIT",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Schroder UK Public Private",
+    "type": "security",
+    "score": 8.523782,
     "value": {
      "performanceID": "0P0001P7L7",
      "securityID": "0P0001P7L7",
@@ -5737,7 +5734,7 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.462699,
+    "score": 8.523782,
     "value": {
      "performanceID": "0P00018874",
      "securityID": "0P00018874",
@@ -5755,7 +5752,7 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.459107,
+    "score": 8.469896,
     "value": {
      "performanceID": "0P0001LJZM",
      "securityID": "0P0001LJZM",
@@ -5773,7 +5770,7 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 8.44187,
+    "score": 8.441081,
     "value": {
      "performanceID": "0P0001LJLR",
      "securityID": "0P0001LJLR",
@@ -5791,21 +5788,18 @@
    {
     "term": "Schroder UK Public Private",
     "type": "security",
-    "score": 5.322765,
+    "score": 5.5619397,
     "value": {
-     "performanceID": "0P0000ZR3M",
-     "securityID": "0P0000ZR3M",
-     "companyID": "0C0000AGM2",
-     "isin": "AU0000186678",
-     "companyName": "Kelsian Group Ltd",
-     "exchange": "XASX",
-     "exchangeName": "ASX",
-     "ticker": "KLS",
-     "investmentType": "EQ",
-     "name": "Kelsian Group Ltd",
-     "shortName": "Kelsian Group Ltd",
-     "hasReport": true,
-     "exchangeCountry": "AUS"
+     "performanceID": "0P0001DJ8B",
+     "securityID": "0P0001DJ8B",
+     "isin": "GB00BY7QYJ50",
+     "exchange": "OTCM",
+     "exchangeName": "OTC Markets",
+     "investmentType": "FC",
+     "name": "Molten Ventures PLC",
+     "shortName": "Molten Ventures Ord",
+     "hasReport": false,
+     "exchangeCountry": "USA"
     }
    }
   ]
@@ -5817,10 +5811,10 @@
  "SSIT": {
   "cands": [
    "0P0001RB3I",
-   "F00001A8YM",
    "0P0001MVIF",
-   "0P00000023",
+   "F00001A8YM",
    "0P0000021X",
+   "0P00000023",
    "0P000001K3",
    "0P000004R6",
    "0P000000UH",
@@ -5829,19 +5823,19 @@
    "0P0000008R",
    "0P0000A6DZ",
    "0P000001UP",
+   "0P0001KN15",
    "0P0001SQOB",
    "0P0000JDIV",
-   "0P0001KN15",
    "0P0001J6BW",
+   "0P0005Y0J9",
+   "0P0001LK6S",
+   "0P0000HSD1",
    "0P0001Y6T8",
-   "0P0000HSD2",
-   "0P0000T7JB",
-   "0P0001TD3O",
    "0P0002PRAZ",
    "F000028AMT",
    "0P0006PQIK",
-   "0P00037FJ5",
    "F00002K90J",
+   "0P00037FJ5",
    "0P00037IR3",
    "0P00037IR1",
    "0P00037IR2",
@@ -5851,7 +5845,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 33.6156,
+    "score": 33.58366,
     "value": {
      "performanceID": "0P0001RB3I",
      "securityID": "0P0001RB3I",
@@ -5869,7 +5863,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 32.727253,
+    "score": 32.664883,
     "value": {
      "performanceID": "0P0001MVIF",
      "securityID": "F00001A8YM",
@@ -5888,27 +5882,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 13.057309,
-    "value": {
-     "performanceID": "0P00000023",
-     "securityID": "0P00000023",
-     "companyID": "0C000009ED",
-     "isin": "US74340W1036",
-     "companyName": "Prologis Inc",
-     "exchange": "XNYS",
-     "exchangeName": "NYSE",
-     "ticker": "PLD",
-     "investmentType": "EQ",
-     "name": "Prologis Inc",
-     "shortName": "Prologis Inc",
-     "hasReport": true,
-     "exchangeCountry": "USA"
-    }
-   },
-   {
-    "term": "Seraphim Space Investment Trust",
-    "type": "security",
-    "score": 13.047309,
+    "score": 13.0616665,
     "value": {
      "performanceID": "0P0000021X",
      "securityID": "0P0000021X",
@@ -5928,7 +5902,27 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 12.505592,
+    "score": 13.05514,
+    "value": {
+     "performanceID": "0P00000023",
+     "securityID": "0P00000023",
+     "companyID": "0C000009ED",
+     "isin": "US74340W1036",
+     "companyName": "Prologis Inc",
+     "exchange": "XNYS",
+     "exchangeName": "NYSE",
+     "ticker": "PLD",
+     "investmentType": "EQ",
+     "name": "Prologis Inc",
+     "shortName": "Prologis Inc",
+     "hasReport": true,
+     "exchangeCountry": "USA"
+    }
+   },
+   {
+    "term": "Seraphim Space Investment Trust",
+    "type": "security",
+    "score": 12.513785,
     "value": {
      "performanceID": "0P000001K3",
      "securityID": "0P000001K3",
@@ -5948,7 +5942,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 11.659077,
+    "score": 11.612908,
     "value": {
      "performanceID": "0P000004R6",
      "securityID": "0P000004R6",
@@ -5968,7 +5962,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 11.548639,
+    "score": 11.488137,
     "value": {
      "performanceID": "0P000000UH",
      "securityID": "0P000000UH",
@@ -5988,7 +5982,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 11.327561,
+    "score": 11.359473,
     "value": {
      "performanceID": "0P0000B50Y",
      "securityID": "0P0000B50Y",
@@ -6008,7 +6002,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 11.319296,
+    "score": 11.265656,
     "value": {
      "performanceID": "0P00000241",
      "securityID": "0P00000241",
@@ -6028,7 +6022,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 10.879646,
+    "score": 10.70621,
     "value": {
      "performanceID": "0P0000008R",
      "securityID": "0P0000008R",
@@ -6048,7 +6042,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 10.629707,
+    "score": 10.624508,
     "value": {
      "performanceID": "0P0000A6DZ",
      "securityID": "0P0000A6DZ",
@@ -6068,7 +6062,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 10.488289,
+    "score": 10.501992,
     "value": {
      "performanceID": "0P000001UP",
      "securityID": "0P000001UP",
@@ -6088,47 +6082,7 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 10.292055,
-    "value": {
-     "performanceID": "0P0001SQOB",
-     "securityID": "0P0001SQOB",
-     "companyID": "0C000007JU",
-     "isin": "US30225T1025",
-     "companyName": "Extra Space Storage Inc",
-     "exchange": "XDUS",
-     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
-     "ticker": "FG8",
-     "investmentType": "EQ",
-     "name": "Extra Space Storage Inc",
-     "shortName": "Extra Space Storage Inc",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Seraphim Space Investment Trust",
-    "type": "security",
-    "score": 10.292055,
-    "value": {
-     "performanceID": "0P0000JDIV",
-     "securityID": "0P0000JDIV",
-     "companyID": "0C000007JU",
-     "isin": "US30225T1025",
-     "companyName": "Extra Space Storage Inc",
-     "exchange": "XSTU",
-     "exchangeName": "B\u00f6rse Stuttgart",
-     "ticker": "FG8",
-     "investmentType": "EQ",
-     "name": "Extra Space Storage Inc",
-     "shortName": "Extra Space Storage Inc",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Seraphim Space Investment Trust",
-    "type": "security",
-    "score": 10.2851515,
+    "score": 10.296073,
     "value": {
      "performanceID": "0P0001KN15",
      "securityID": "0P0001KN15",
@@ -6148,7 +6102,47 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 10.26408,
+    "score": 10.289149,
+    "value": {
+     "performanceID": "0P0001SQOB",
+     "securityID": "0P0001SQOB",
+     "companyID": "0C000007JU",
+     "isin": "US30225T1025",
+     "companyName": "Extra Space Storage Inc",
+     "exchange": "XDUS",
+     "exchangeName": "B\u00f6rse D\u00fcsseldorf",
+     "ticker": "FG8",
+     "investmentType": "EQ",
+     "name": "Extra Space Storage Inc",
+     "shortName": "Extra Space Storage Inc",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Seraphim Space Investment Trust",
+    "type": "security",
+    "score": 10.289149,
+    "value": {
+     "performanceID": "0P0000JDIV",
+     "securityID": "0P0000JDIV",
+     "companyID": "0C000007JU",
+     "isin": "US30225T1025",
+     "companyName": "Extra Space Storage Inc",
+     "exchange": "XSTU",
+     "exchangeName": "B\u00f6rse Stuttgart",
+     "ticker": "FG8",
+     "investmentType": "EQ",
+     "name": "Extra Space Storage Inc",
+     "shortName": "Extra Space Storage Inc",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Seraphim Space Investment Trust",
+    "type": "security",
+    "score": 10.270648,
     "value": {
      "performanceID": "0P0001J6BW",
      "securityID": "0P0001J6BW",
@@ -6168,7 +6162,67 @@
    {
     "term": "Seraphim Space Investment Trust",
     "type": "security",
-    "score": 10.259677,
+    "score": 10.266162,
+    "value": {
+     "performanceID": "0P0005Y0J9",
+     "securityID": "0P0005Y0J9",
+     "companyID": "0C000007JU",
+     "isin": "US30225T1025",
+     "companyName": "Extra Space Storage Inc",
+     "exchange": "XHAN",
+     "exchangeName": "B\u00f6rse Hannover",
+     "ticker": "FG8",
+     "investmentType": "EQ",
+     "name": "Extra Space Storage Inc",
+     "shortName": "Extra Space Storage Inc",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Seraphim Space Investment Trust",
+    "type": "security",
+    "score": 10.266162,
+    "value": {
+     "performanceID": "0P0001LK6S",
+     "securityID": "0P0001LK6S",
+     "companyID": "0C000007JU",
+     "isin": "US30225T1025",
+     "companyName": "Extra Space Storage Inc",
+     "exchange": "XMUN",
+     "exchangeName": "B\u00f6rse M\u00fcnchen",
+     "ticker": "FG8",
+     "investmentType": "EQ",
+     "name": "Extra Space Storage Inc",
+     "shortName": "Extra Space Storage Inc",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Seraphim Space Investment Trust",
+    "type": "security",
+    "score": 10.266162,
+    "value": {
+     "performanceID": "0P0000HSD1",
+     "securityID": "0P0000HSD1",
+     "companyID": "0C000007JU",
+     "isin": "US30225T1025",
+     "companyName": "Extra Space Storage Inc",
+     "exchange": "XFRA",
+     "exchangeName": "Frankfurt Stock Exchange",
+     "ticker": "FG8",
+     "investmentType": "EQ",
+     "name": "Extra Space Storage Inc",
+     "shortName": "Extra Space Storage Inc",
+     "hasReport": false,
+     "exchangeCountry": "DEU"
+    }
+   },
+   {
+    "term": "Seraphim Space Investment Trust",
+    "type": "security",
+    "score": 10.256738,
     "value": {
      "performanceID": "0P0001Y6T8",
      "securityID": "0P0001Y6T8",
@@ -6186,69 +6240,9 @@
     }
    },
    {
-    "term": "Seraphim Space Investment Trust",
-    "type": "security",
-    "score": 10.259677,
-    "value": {
-     "performanceID": "0P0000HSD2",
-     "securityID": "0P0000HSD2",
-     "companyID": "0C000007JU",
-     "isin": "US30225T1025",
-     "companyName": "Extra Space Storage Inc",
-     "exchange": "TBSX",
-     "exchangeName": "Tradegate Berlin Stock Exchange",
-     "ticker": "FG8",
-     "investmentType": "EQ",
-     "name": "Extra Space Storage Inc",
-     "shortName": "Extra Space Storage Inc",
-     "hasReport": false,
-     "exchangeCountry": "DEU"
-    }
-   },
-   {
-    "term": "Seraphim Space Investment Trust",
-    "type": "security",
-    "score": 10.258075,
-    "value": {
-     "performanceID": "0P0000T7JB",
-     "securityID": "0P0000T7JB",
-     "companyID": "0C000009ED",
-     "isin": "US74340W1036",
-     "companyName": "Prologis Inc",
-     "exchange": "XMEX",
-     "exchangeName": "Bolsa Mexicana de Valores (Mexican Stock Exchange)",
-     "ticker": "PLD",
-     "investmentType": "EQ",
-     "name": "Prologis Inc",
-     "shortName": "Prologis Inc",
-     "hasReport": false,
-     "exchangeCountry": "MEX"
-    }
-   },
-   {
-    "term": "Seraphim Space Investment Trust",
-    "type": "security",
-    "score": 10.256454,
-    "value": {
-     "performanceID": "0P0001TD3O",
-     "securityID": "0P0001TD3O",
-     "companyID": "0C0000DNVY",
-     "isin": "US53566V1061",
-     "companyName": "Lineage Inc",
-     "exchange": "XNAS",
-     "exchangeName": "Nasdaq",
-     "ticker": "LINE",
-     "investmentType": "EQ",
-     "name": "Lineage Inc REIT",
-     "shortName": "Lineage Inc REIT",
-     "hasReport": true,
-     "exchangeCountry": "USA"
-    }
-   },
-   {
     "term": "Seraphim Space",
     "type": "security",
-    "score": 27.870054,
+    "score": 27.951054,
     "value": {
      "performanceID": "0P0001RB3I",
      "securityID": "0P0001RB3I",
@@ -6266,26 +6260,7 @@
    {
     "term": "Seraphim Space",
     "type": "security",
-    "score": 26.731,
-    "value": {
-     "performanceID": "0P0002PRAZ",
-     "securityID": "F000028AMT",
-     "isin": "GB00BW6HS596",
-     "exchange": "XLON",
-     "exchangeName": "London Stock Exchange",
-     "ticker": "SSIC",
-     "investmentType": "FC",
-     "name": "Seraphim Space Inv Tr plc C Share",
-     "shortName": "Seraphim Space Inv Tr plc C Share",
-     "hasReport": false,
-     "exchangeCountry": "GBR",
-     "baseCurrency": "GBP"
-    }
-   },
-   {
-    "term": "Seraphim Space",
-    "type": "security",
-    "score": 26.593836,
+    "score": 26.682905,
     "value": {
      "performanceID": "0P0001MVIF",
      "securityID": "F00001A8YM",
@@ -6304,7 +6279,26 @@
    {
     "term": "Seraphim Space",
     "type": "security",
-    "score": 25.239475,
+    "score": 26.510307,
+    "value": {
+     "performanceID": "0P0002PRAZ",
+     "securityID": "F000028AMT",
+     "isin": "GB00BW6HS596",
+     "exchange": "XLON",
+     "exchangeName": "London Stock Exchange",
+     "ticker": "SSIC",
+     "investmentType": "FC",
+     "name": "Seraphim Space Inv Tr plc C Share",
+     "shortName": "Seraphim Space Inv Tr plc C Share",
+     "hasReport": false,
+     "exchangeCountry": "GBR",
+     "baseCurrency": "GBP"
+    }
+   },
+   {
+    "term": "Seraphim Space",
+    "type": "security",
+    "score": 24.46499,
     "value": {
      "performanceID": "0P0006PQIK",
      "securityID": "0P0006PQIK",
@@ -6322,7 +6316,7 @@
    {
     "term": "Seraphim Space",
     "type": "security",
-    "score": 14.063816,
+    "score": 14.131328,
     "value": {
      "performanceID": "0P00037FJ5",
      "securityID": "F00002K90J",
@@ -6341,7 +6335,7 @@
    {
     "term": "Seraphim Space",
     "type": "security",
-    "score": 13.469003,
+    "score": 13.4317,
     "value": {
      "performanceID": "0P00037IR3",
      "securityID": "0P00037IR3",
@@ -6360,7 +6354,7 @@
    {
     "term": "Seraphim Space",
     "type": "security",
-    "score": 13.469003,
+    "score": 13.4317,
     "value": {
      "performanceID": "0P00037IR1",
      "securityID": "0P00037IR1",
@@ -6379,7 +6373,7 @@
    {
     "term": "Seraphim Space",
     "type": "security",
-    "score": 13.209173,
+    "score": 13.272268,
     "value": {
      "performanceID": "0P00037IR2",
      "securityID": "0P00037IR2",
@@ -6398,7 +6392,7 @@
    {
     "term": "Seraphim Space",
     "type": "security",
-    "score": 13.209173,
+    "score": 13.272268,
     "value": {
      "performanceID": "0P00037IQZ",
      "securityID": "0P00037IQZ",
