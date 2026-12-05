@@ -1,604 +1,603 @@
 Ticker,Name,Sector,Asset Class,Market Value,Weight (%),Notional Value,Shares,Price,Location,Exchange,Market Currency,yahoo
-ASML,ASML HOLDING,Information Technology,Equity,368’328’868.40,3.43,368’328’868.40,305’009.00,1’207.60,Netherlands,Euronext Amsterdam,EUR,ASML.AS
-ROP,ROCHE PS PAR AG,Health Care,Equity,246’279’662.19,2.29,246’279’662.19,552’094.00,446.08,Switzerland,SIX Swiss Exchange,CHF,ROP.SW
-NOVN,NOVARTIS AG,Health Care,Equity,211’487’560.67,1.97,211’487’560.67,1’490’306.00,141.91,Switzerland,SIX Swiss Exchange,CHF,NOVN.SW
-AZN,ASTRAZENECA PLC,Health Care,Equity,210’599’781.99,1.96,210’599’781.99,1’219’360.00,172.71,United Kingdom,London Stock Exchange,GBP,AZN.L
-HSBA,HSBC HOLDINGS PLC,Financials,Equity,209’328’243.79,1.95,209’328’243.79,13’492’264.00,15.51,United Kingdom,London Stock Exchange,GBP,HSBA.L
-SHELL,SHELL,Energy,Equity,199’292’366.38,1.85,199’292’366.38,4’343’301.00,45.88,United Kingdom,Euronext Amsterdam,EUR,SHELL.AS
-NESN,NESTLE SA,Consumer Staples,Equity,192’363’790.75,1.79,192’363’790.75,2’024’648.00,95.01,Switzerland,SIX Swiss Exchange,CHF,NESN.SW
-SIE,SIEMENS N AG,Industrials,Equity,150’255’531.90,1.4,150’255’531.90,575’802.00,260.95,Germany,Xetra,EUR,SIE.DE
-SAP,SAP,Information Technology,Equity,149’269’016.92,1.39,149’269’016.92,789’449.00,189.08,Germany,Xetra,EUR,SAP.DE
-TTE,TOTALENERGIES,Energy,Equity,147’707’264.25,1.37,147’707’264.25,1’795’833.00,82.25,France,Nyse Euronext - Euronext Paris,EUR,TTE.PA
-ALV,ALLIANZ,Financials,Equity,140’208’050.00,1.3,140’208’050.00,298’315.00,470.00,Germany,Xetra,EUR,ALV.DE
-SAN,BANCO SANTANDER,Financials,Equity,130’281’301.79,1.21,130’281’301.79,11’837’298.00,11.01,Spain,Bolsa De Madrid,EUR,SAN.MC
-IBE,IBERDROLA,Utilities,Equity,114’998’457.60,1.07,114’998’457.60,4’872’816.00,23.60,Spain,Bolsa De Madrid,EUR,IBE.MC
-RR.,ROLLS-ROYCE HOLDINGS PLC,Industrials,Equity,107’907’884.32,1.0,107’907’884.32,6’541’377.00,16.50,United Kingdom,London Stock Exchange,GBP,RR.L
-SU,SCHNEIDER ELECTRIC,Industrials,Equity,105’696’170.55,0.98,105’696’170.55,453’729.00,232.95,France,Nyse Euronext - Euronext Paris,EUR,SU.PA
-ULVR,UNILEVER PLC,Consumer Staples,Equity,103’963’383.46,0.97,103’963’383.46,1’719’458.00,60.46,United Kingdom,London Stock Exchange,GBP,ULVR.L
-UBSG,UBS GROUP AG,Financials,Equity,100’431’125.28,0.93,100’431’125.28,2’395’938.00,41.92,Switzerland,SIX Swiss Exchange,CHF,UBSG.SW
-BBVA,BANCO BILBAO VIZCAYA ARGENTARIA,Financials,Equity,98’387’176.30,0.92,98’387’176.30,4’386’410.00,22.43,Spain,Bolsa De Madrid,EUR,BBVA.MC
-AI,LAIR LIQUIDE SOCIETE ANONYME POUR,Materials,Equity,96’758’206.56,0.9,96’758’206.56,500’508.00,193.32,France,Nyse Euronext - Euronext Paris,EUR,AI.PA
-NOVO B,NOVO NORDISK CLASS B,Health Care,Equity,95’605’698.36,0.89,95’605’698.36,2’520’584.00,37.93,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,NOVO-B.CO
-BATS,BRITISH AMERICAN TOBACCO,Consumer Staples,Equity,95’109’028.75,0.89,95’109’028.75,1’698’762.00,55.99,United Kingdom,London Stock Exchange,GBP,BATS.L
-UCG,UNICREDIT,Financials,Equity,95’102’373.76,0.89,95’102’373.76,1’185’224.00,80.24,Italy,Borsa Italiana,EUR,UCG.MI
-AIR,AIRBUS GROUP,Industrials,Equity,93’973’781.40,0.87,93’973’781.40,463’839.00,202.60,France,Nyse Euronext - Euronext Paris,EUR,AIR.PA
-ABBN,ABB LTD,Industrials,Equity,93’416’230.96,0.87,93’416’230.96,1’224’265.00,76.30,Switzerland,SIX Swiss Exchange,CHF,ABBN.SW
-BP.,BP PLC,Energy,Equity,89’878’858.72,0.84,89’878’858.72,12’975’124.00,6.93,United Kingdom,London Stock Exchange,GBP,BP.L
-SAF,SAFRAN SA,Industrials,Equity,89’385’396.80,0.83,89’385’396.80,290’024.00,308.20,France,Nyse Euronext - Euronext Paris,EUR,SAF.PA
-SAN,SANOFI SA,Health Care,Equity,88’667’208.00,0.83,88’667’208.00,879’635.00,100.80,France,Nyse Euronext - Euronext Paris,EUR,SAN.PA
-OR,LOREAL SA,Consumer Staples,Equity,85’926’884.40,0.8,85’926’884.40,188’271.00,456.40,France,Nyse Euronext - Euronext Paris,EUR,OR.PA
-ZURN,ZURICH INSURANCE GROUP AG,Financials,Equity,84’806’000.00,0.79,84’806’000.00,118’238.00,717.25,Switzerland,SIX Swiss Exchange,CHF,ZURN.SW
-CFR,COMPAGNIE FINANCIERE RICHEMONT SA,Consumer Discretionary,Equity,82’624’452.08,0.77,82’624’452.08,422’206.00,195.70,Switzerland,SIX Swiss Exchange,CHF,CFR.SW
-ENR,SIEMENS ENERGY N AG,Industrials,Equity,82’472’301.58,0.77,82’472’301.58,641’209.00,128.62,Germany,Xetra,EUR,ENR.DE
-BNP,BNP PARIBAS SA,Financials,Equity,77’020’433.28,0.72,77’020’433.28,815’808.00,94.41,France,Nyse Euronext - Euronext Paris,EUR,BNP.PA
-MC,LVMH,Consumer Discretionary,Equity,76’475’284.60,0.71,76’475’284.60,193’388.00,395.45,France,Nyse Euronext - Euronext Paris,EUR,MC.PA
-DTE,DEUTSCHE TELEKOM N AG,Communication,Equity,74’572’755.04,0.69,74’572’755.04,2’717’666.00,27.44,Germany,Xetra,EUR,DTE.DE
-GSK,GLAXOSMITHKLINE,Health Care,Equity,74’233’870.64,0.69,74’233’870.64,3’178’361.00,23.36,United Kingdom,London Stock Exchange,GBP,GSK.L
-ISP,INTESA SANPAOLO,Financials,Equity,71’776’983.69,0.67,71’776’983.69,12’263’281.00,5.85,Italy,Borsa Italiana,EUR,ISP.MI
-CS,AXA SA,Financials,Equity,64’963’118.00,0.6,64’963’118.00,1’382’194.00,47.00,France,Nyse Euronext - Euronext Paris,EUR,CS.PA
-INGA,ING GROEP,Financials,Equity,63’588’204.99,0.59,63’588’204.99,2’257’703.00,28.16,Netherlands,Euronext Amsterdam,EUR,INGA.AS
-NG.,NATIONAL GRID PLC,Utilities,Equity,62’698’041.42,0.58,62’698’041.42,4’138’835.00,15.15,United Kingdom,London Stock Exchange,GBP,NG.L
-RIO,RIO TINTO,Materials,Equity,60’989’452.44,0.57,60’989’452.44,842’374.00,72.40,United Kingdom,London Stock Exchange,GBP,RIO.L
-ENEL,ENEL,Utilities,Equity,60’486’244.37,0.56,60’486’244.37,6’115’281.00,9.89,Italy,Borsa Italiana,EUR,ENEL.MI
-ABI,ANHEUSER-BUSCH INBEV SA,Consumer Staples,Equity,59’260’492.72,0.55,59’260’492.72,811’343.00,73.04,Belgium,Nyse Euronext - Euronext Brussels,EUR,ABI.BR
-BA.,BAE SYSTEMS PLC,Industrials,Equity,59’175’115.09,0.55,59’175’115.09,2’476’985.00,23.89,United Kingdom,London Stock Exchange,GBP,BA.L
-MUV2,MUENCHENER RUECKVERSICHERUNGS-GESE,Financials,Equity,58’388’771.20,0.54,58’388’771.20,99’844.00,584.80,Germany,Xetra,EUR,MUV2.DE
-REL,RELX PLC,Industrials,Equity,54’024’691.81,0.5,54’024’691.81,1’435’269.00,37.64,United Kingdom,London Stock Exchange,GBP,REL.L
-INVE B,INVESTOR CLASS B,Financials,Equity,53’137’807.60,0.49,53’137’807.60,1’425’513.00,37.28,Sweden,Nasdaq Omx Nordic,SEK,INVE-B.ST
-ARGX,ARGENX,Health Care,Equity,53’034’964.00,0.49,53’034’964.00,49’496.00,1’071.50,Belgium,Nyse Euronext - Euronext Brussels,EUR,ARGX.BR
-BARC,BARCLAYS PLC,Financials,Equity,52’640’710.23,0.49,52’640’710.23,10’520’617.00,5.00,United Kingdom,London Stock Exchange,GBP,BARC.L
-DG,VINCI SA,Industrials,Equity,52’218’923.80,0.49,52’218’923.80,432’634.00,120.70,France,Nyse Euronext - Euronext Paris,EUR,DG.PA
-LLOY,LLOYDS BANKING GROUP PLC,Financials,Equity,51’900’063.71,0.48,51’900’063.71,45’329’821.00,1.14,United Kingdom,London Stock Exchange,GBP,LLOY.L
-ITX,INDUSTRIA DE DISENO TEXTIL SA,Consumer Discretionary,Equity,51’661’418.82,0.48,51’661’418.82,879’493.00,58.74,Spain,Bolsa De Madrid,EUR,ITX.MC
-LSEG,LONDON STOCK EXCHANGE GROUP PLC,Financials,Equity,47’424’243.25,0.44,47’424’243.25,370’765.00,127.91,United Kingdom,London Stock Exchange,GBP,LSEG.L
-DBK,DEUTSCHE BANK AG,Financials,Equity,47’398’641.75,0.44,47’398’641.75,1’508’310.00,31.43,Germany,Xetra,EUR,DBK.DE
-DB1,DEUTSCHE BOERSE AG,Financials,Equity,47’075’969.50,0.44,47’075’969.50,146’335.00,321.70,Germany,Xetra,EUR,DB1.DE
-CPG,COMPASS GROUP PLC,Consumer Discretionary,Equity,46’753’968.81,0.44,46’753’968.81,1’406’701.00,33.24,United Kingdom,London Stock Exchange,USD,CPG.L
-IFX,INFINEON TECHNOLOGIES AG,Information Technology,Equity,46’734’139.34,0.43,46’734’139.34,1’021’958.00,45.73,Germany,Xetra,EUR,IFX.DE
-NWG,NATWEST GROUP PLC,Financials,Equity,45’547’419.63,0.42,45’547’419.63,6’362’621.00,7.16,United Kingdom,London Stock Exchange,GBP,NWG.L
-DHL,DHL AG,Industrials,Equity,44’377’371.94,0.41,44’377’371.94,744’337.00,59.62,Germany,Xetra,EUR,DHL.DE
-NDA FI,NORDEA BANK,Financials,Equity,43’840’398.06,0.41,43’840’398.06,2’671’566.00,16.41,Finland,Nasdaq Omx Helsinki Ltd.,EUR,NDA-FI.HE
-GLEN,GLENCORE PLC,Materials,Equity,43’272’936.22,0.4,43’272’936.22,7’424’361.00,5.83,United Kingdom,London Stock Exchange,GBP,GLEN.L
-BAYN,BAYER AG,Health Care,Equity,42’443’918.68,0.4,42’443’918.68,777’646.00,54.58,Germany,Xetra,EUR,BAYN.DE
-DGE,DIAGEO PLC,Consumer Staples,Equity,42’031’383.64,0.39,42’031’383.64,1’753’648.00,23.97,United Kingdom,London Stock Exchange,GBP,DGE.L
-EL,ESSILORLUXOTTICA SA,Health Care,Equity,41’931’774.00,0.39,41’931’774.00,245’790.00,170.60,France,Nyse Euronext - Euronext Paris,EUR,EL.PA
-LONN,LONZA GROUP AG,Health Care,Equity,41’056’295.10,0.38,41’056’295.10,55’011.00,746.33,Switzerland,SIX Swiss Exchange,CHF,LONN.SW
-ENGI,ENGIE SA,Utilities,Equity,40’816’176.36,0.38,40’816’176.36,1’551’356.00,26.31,France,Nyse Euronext - Euronext Paris,EUR,ENGI.PA
-GLE,SOCIETE GENERALE SA,Financials,Equity,40’479’323.04,0.38,40’479’323.04,594’672.00,68.07,France,Nyse Euronext - Euronext Paris,EUR,GLE.PA
-ENI,ENI,Energy,Equity,40’239’021.44,0.37,40’239’021.44,1’594’256.00,25.24,Italy,Borsa Italiana,EUR,ENI.MI
-SREN,SWISS RE AG,Financials,Equity,39’015’846.08,0.36,39’015’846.08,230’858.00,169.00,Switzerland,SIX Swiss Exchange,CHF,SREN.SW
-G,ASSICURAZIONI GENERALI,Financials,Equity,38’280’520.53,0.36,38’280’520.53,852’383.00,44.91,Italy,Borsa Italiana,EUR,G.MI
-VOLV B,VOLVO CLASS B,Industrials,Equity,37’551’178.94,0.35,37’551’178.94,1’252’173.00,29.99,Sweden,Nasdaq Omx Nordic,SEK,VOLV-B.ST
-AAL,ANGLO AMERICAN PLC,Materials,Equity,36’923’001.57,0.34,36’923’001.57,876’439.00,42.13,United Kingdom,London Stock Exchange,GBP,AAL.L
-BAS,BASF N,Materials,Equity,36’158’460.80,0.34,36’158’460.80,703’472.00,51.40,Germany,Xetra,EUR,BAS.DE
-RMS,HERMES INTERNATIONAL,Consumer Discretionary,Equity,35’670’297.00,0.33,35’670’297.00,27’534.00,1’295.50,France,Nyse Euronext - Euronext Paris,EUR,RMS.PA
-ATCO A,ATLAS COPCO CLASS A,Industrials,Equity,35’132’179.92,0.33,35’132’179.92,2’027’961.00,17.32,Sweden,Nasdaq Omx Nordic,SEK,ATCO-A.ST
-RACE,FERRARI,Consumer Discretionary,Equity,34’985’298.80,0.33,34’985’298.80,94’606.00,369.80,Italy,Borsa Italiana,EUR,RACE.MI
-HOLN,HOLCIM LTD AG,Materials,Equity,34’737’017.98,0.32,34’737’017.98,419’236.00,82.86,Switzerland,SIX Swiss Exchange,CHF,HOLN.SW
-BN,DANONE SA,Consumer Staples,Equity,34’702’054.86,0.32,34’702’054.86,504’537.00,68.78,France,Nyse Euronext - Euronext Paris,EUR,BN.PA
-RKT,RECKITT BENCKISER GROUP PLC,Consumer Staples,Equity,34’500’765.89,0.32,34’500’765.89,496’256.00,69.52,United Kingdom,London Stock Exchange,GBP,RKT.L
-STAN,STANDARD CHARTERED PLC,Financials,Equity,33’839’578.06,0.31,33’839’578.06,1’391’319.00,24.32,United Kingdom,London Stock Exchange,GBP,STAN.L
-EOAN,E.ON N,Utilities,Equity,33’690’120.12,0.31,33’690’120.12,1’758’357.00,19.16,Germany,Xetra,EUR,EOAN.DE
-RWE,RWE AG,Utilities,Equity,33’209’792.58,0.31,33’209’792.58,549’649.00,60.42,Germany,Xetra,EUR,RWE.DE
-CABK,CAIXABANK SA,Financials,Equity,32’522’224.00,0.3,32’522’224.00,2’803’640.00,11.60,Spain,Bolsa De Madrid,EUR,CABK.MC
-TSCO,TESCO PLC,Consumer Staples,Equity,31’962’684.20,0.3,31’962’684.20,4’898’460.00,6.53,United Kingdom,London Stock Exchange,GBP,TSCO.L
-GALD,GALDERMA GROUP N AG,Health Care,Equity,31’556’189.90,0.29,31’556’189.90,150’955.00,209.04,Switzerland,SIX Swiss Exchange,CHF,GALD.SW
-SDZ,SANDOZ GROUP AG,Health Care,Equity,31’400’628.85,0.29,31’400’628.85,347’313.00,90.41,Switzerland,SIX Swiss Exchange,CHF,SDZ.SW
-DSV,DSV,Industrials,Equity,31’377’445.05,0.29,31’377’445.05,156’740.00,200.19,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,DSV.CO
-NOKIA,NOKIA,Information Technology,Equity,31’212’957.84,0.29,31’212’957.84,4’258’248.00,7.33,Finland,Nasdaq Omx Helsinki Ltd.,EUR,NOKIA.HE
-SSE,SSE PLC,Utilities,Equity,31’134’166.30,0.29,31’134’166.30,954’297.00,32.63,United Kingdom,London Stock Exchange,GBP,SSE.L
-PRX,PROSUS NV CLASS N,Consumer Discretionary,Equity,30’688’675.28,0.29,30’688’675.28,995’416.00,30.83,Netherlands,Euronext Amsterdam,EUR,PRX.AS
-HLN,HALEON PLC,Health Care,Equity,30’068’498.18,0.28,30’068’498.18,6’880’616.00,4.37,United Kingdom,London Stock Exchange,GBP,HLN.L
-UCB,UCB SA,Health Care,Equity,29’063’158.00,0.27,29’063’158.00,96’716.00,300.50,Belgium,Nyse Euronext - Euronext Brussels,EUR,UCB.BR
-SGO,COMPAGNIE DE SAINT GOBAIN SA,Industrials,Equity,28’832’444.00,0.27,28’832’444.00,387’950.00,74.32,France,Nyse Euronext - Euronext Paris,EUR,SGO.PA
-RHM,RHEINMETALL AG,Industrials,Equity,28’176’747.60,0.26,28’176’747.60,36’636.00,769.10,Germany,Xetra,EUR,RHM.DE
-ASSA B,ASSA ABLOY B,Industrials,Equity,28’088’720.94,0.26,28’088’720.94,783’253.00,35.86,Sweden,Nasdaq Omx Nordic,SEK,ASSA-B.ST
-ALC,ALCON AG,Health Care,Equity,27’928’127.49,0.26,27’928’127.49,394’996.00,70.70,Switzerland,SIX Swiss Exchange,CHF,ALC.SW
-GIVN,GIVAUDAN SA,Materials,Equity,27’176’493.24,0.25,27’176’493.24,6’035.00,4’503.14,Switzerland,SIX Swiss Exchange,CHF,GIVN.SW
-LR,LEGRAND SA,Industrials,Equity,27’060’287.10,0.25,27’060’287.10,207’438.00,130.45,France,Nyse Euronext - Euronext Paris,EUR,LR.PA
-SWED A,SWEDBANK,Financials,Equity,26’762’348.53,0.25,26’762’348.53,730’629.00,36.63,Sweden,Nasdaq Omx Nordic,SEK,SWED-A.ST
-EBS,ERSTE GROUP BANK AG,Financials,Equity,26’747’296.50,0.25,26’747’296.50,235’659.00,113.50,Austria,Wiener Boerse Ag,EUR,EBS.VI
-EXPN,EXPERIAN PLC,Industrials,Equity,26’705’122.88,0.25,26’705’122.88,703’196.00,37.98,United Kingdom,London Stock Exchange,GBP,EXPN.L
-SIKA,SIKA AG,Materials,Equity,26’583’648.49,0.25,26’583’648.49,127’267.00,208.88,Switzerland,SIX Swiss Exchange,CHF,SIKA.SW
-GMAB,GENMAB,Health Care,Equity,26’574’693.83,0.25,26’574’693.83,49’023.00,542.09,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,GMAB.CO
-IMB,IMPERIAL BRANDS PLC,Consumer Staples,Equity,25’981’736.05,0.24,25’981’736.05,601’480.00,43.20,United Kingdom,London Stock Exchange,GBP,IMB.L
-SAND,SANDVIK,Industrials,Equity,25’423’336.60,0.24,25’423’336.60,833’619.00,30.50,Sweden,Nasdaq Omx Nordic,SEK,SAND.ST
-PRY,PRYSMIAN,Industrials,Equity,25’357’662.75,0.24,25’357’662.75,235’995.00,107.45,Italy,Borsa Italiana,EUR,PRY.MI
-DANSKE,DANSKE BANK,Financials,Equity,25’114’218.37,0.23,25’114’218.37,502’754.00,49.95,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,DANSKE.CO
-REP,REPSOL,Energy,Equity,25’003’881.35,0.23,25’003’881.35,851’921.00,29.35,Spain,Bolsa De Madrid,EUR,REP.MC
-ASM,ASM INTERNATIONAL NV,Information Technology,Equity,24’768’697.80,0.23,24’768’697.80,38’689.00,640.20,Netherlands,Euronext Amsterdam,EUR,ASM.AS
-ADS,ADIDAS N AG,Consumer Discretionary,Equity,24’596’999.10,0.23,24’596’999.10,143’089.00,171.90,Germany,Xetra,EUR,ADS.DE
-ORA,ORANGE SA,Communication,Equity,24’505’710.79,0.23,24’505’710.79,1’608’514.00,15.23,France,Nyse Euronext - Euronext Paris,EUR,ORA.PA
-AD,KONINKLIJKE AHOLD DELHAIZE,Consumer Staples,Equity,24’488’386.60,0.23,24’488’386.60,693’722.00,35.30,Netherlands,Euronext Amsterdam,EUR,AD.AS
-III,3I GROUP FUND PLC,Financials,Equity,24’334’231.58,0.23,24’334’231.58,750’009.00,32.45,United Kingdom,London Stock Exchange,GBP,III.L
-SLHN,SWISS LIFE HOLDING AG,Financials,Equity,23’788’563.59,0.22,23’788’563.59,22’082.00,1’077.28,Switzerland,SIX Swiss Exchange,CHF,SLHN.SW
-VOD,VODAFONE GROUP PLC,Communication,Equity,23’447’836.92,0.22,23’447’836.92,18’068’903.00,1.30,United Kingdom,London Stock Exchange,GBP,VOD.L
-PRU,PRUDENTIAL PLC,Financials,Equity,23’309’986.85,0.22,23’309’986.85,1’990’026.00,11.71,United Kingdom,London Stock Exchange,GBP,PRU.L
-SEB A,SKANDINAVISKA ENSKILDA BANKEN,Financials,Equity,22’509’179.68,0.21,22’509’179.68,1’194’114.00,18.85,Sweden,Nasdaq Omx Nordic,SEK,SEB-A.ST
-MBG,MERCEDES-BENZ GROUP N AG,Consumer Discretionary,Equity,21’863’199.95,0.2,21’863’199.95,572’410.00,38.20,Germany,Xetra,EUR,MBG.DE
-FER,FERROVIAL NV,Industrials,Equity,21’766’855.00,0.2,21’766’855.00,378’554.00,57.50,Spain,Bolsa De Madrid,EUR,FER.MC
-AV.,AVIVA PLC,Financials,Equity,21’604’814.47,0.2,21’604’814.47,2’359’216.00,9.16,United Kingdom,London Stock Exchange,GBP,AV.L
-ADYEN,ADYEN,Financials,Equity,21’597’992.70,0.2,21’597’992.70,24’989.00,864.30,Netherlands,Euronext Amsterdam,EUR,ADYEN.AS
-AMS,AMADEUS IT GROUP,Consumer Discretionary,Equity,21’507’208.30,0.2,21’507’208.30,341’927.00,62.90,Spain,Bolsa De Madrid,EUR,AMS.MC
-ERIC B,ERICSSON B,Information Technology,Equity,21’489’603.84,0.2,21’489’603.84,2’269’306.00,9.47,Sweden,Nasdaq Omx Nordic,SEK,ERIC-B.ST
-STMMI,STMICROELECTRONICS,Information Technology,Equity,20’345’705.82,0.19,20’345’705.82,520’284.00,39.10,France,Borsa Italiana,EUR,STMMI.MI
-SAMPO,SAMPO CLASS A,Financials,Equity,20’299’394.44,0.19,20’299’394.44,1’976’572.00,10.27,Finland,Nasdaq Omx Helsinki Ltd.,EUR,SAMPO.HE
-ABN,ABN AMRO BANK NV,Financials,Equity,20’200’088.70,0.19,20’200’088.70,507’285.00,39.82,Netherlands,Euronext Amsterdam,EUR,ABN.AS
-EQNR,EQUINOR,Energy,Equity,19’980’983.54,0.19,19’980’983.54,529’928.00,37.71,Norway,Oslo Bors Asa,NOK,EQNR.OL
-DNB,DNB BANK,Financials,Equity,19’741’467.59,0.18,19’741’467.59,641’823.00,30.76,Norway,Oslo Bors Asa,NOK,DNB.OL
-KBC,KBC GROEP,Financials,Equity,19’714’688.00,0.18,19’714’688.00,176’024.00,112.00,Belgium,Nyse Euronext - Euronext Brussels,EUR,KBC.BR
-PUB,PUBLICIS GROUPE,Communication,Equity,19’525’064.30,0.18,19’525’064.30,187’201.00,104.30,France,Nyse Euronext - Euronext Paris,EUR,PUB.PA
-BMPS,BANCA MONTE DEI PASCHI DI SIENA SP,Financials,Equity,19’226’557.44,0.18,19’226’557.44,1’741’536.00,11.04,Italy,Borsa Italiana,EUR,BMPS.MI
-MT,ARCELORMITTAL SA,Materials,Equity,19’198’238.72,0.18,19’198’238.72,343’808.00,55.84,France,Euronext Amsterdam,EUR,MT.AS
-HEIA,HEINEKEN NV,Consumer Staples,Equity,19’101’362.00,0.18,19’101’362.00,220’570.00,86.60,Netherlands,Euronext Amsterdam,EUR,HEIA.AS
-VIE,VEOLIA ENVIRON. SA,Utilities,Equity,19’099’362.81,0.18,19’099’362.81,527’461.00,36.21,France,Nyse Euronext - Euronext Paris,EUR,VIE.PA
-VWS,VESTAS WIND SYSTEMS,Industrials,Equity,19’051’582.44,0.18,19’051’582.44,780’977.00,24.39,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,VWS.CO
-KNEBV,KONE,Industrials,Equity,18’691’928.88,0.17,18’691’928.88,310’188.00,60.26,Finland,Nasdaq Omx Helsinki Ltd.,EUR,KNEBV.HE
-HO,THALES SA,Industrials,Equity,18’674’771.40,0.17,18’674’771.40,75’729.00,246.60,France,Nyse Euronext - Euronext Paris,EUR,HO.PA
-IHG,INTERCONTINENTAL HOTELS GROUP PLC,Consumer Discretionary,Equity,18’508’254.35,0.17,18’508’254.35,113’320.00,163.33,United Kingdom,London Stock Exchange,USD,IHG.L
-EQT,EQT,Financials,Equity,18’372’476.91,0.17,18’372’476.91,667’689.00,27.52,Sweden,Nasdaq Omx Nordic,SEK,EQT.ST
-A5G,AIB GROUP PLC,Financials,Equity,17’975’389.68,0.17,17’975’389.68,1’610’698.00,11.16,Ireland,Irish Stock Exchange - All Market,EUR,A5G.IR
-HEI,HEIDELBERG MATERIALS AG,Materials,Equity,17’916’389.50,0.17,17’916’389.50,97’637.00,183.50,Germany,Xetra,EUR,HEI.DE
-DTG,DAIMLER TRUCK HOLDING E AG,Industrials,Equity,17’875’164.33,0.17,17’875’164.33,404’507.00,44.19,Germany,Xetra,EUR,DTG.DE
-PKO,POWSZECHNA KASA OSZCZEDNOSCI BANK,Financials,Equity,17’554’534.14,0.16,17’554’534.14,678’462.00,25.87,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,PKO.WA
-NXT,NEXT PLC,Consumer Discretionary,Equity,17’286’618.83,0.16,17’286’618.83,90’523.00,190.96,United Kingdom,London Stock Exchange,GBP,NXT.L
-SHB A,SVENSKA HANDELSBANKEN-A SHS,Financials,Equity,17’218’930.93,0.16,17’218’930.93,1’207’284.00,14.26,Sweden,Nasdaq Omx Nordic,SEK,SHB-A.ST
-GEBN,GEBERIT AG,Industrials,Equity,17’127’608.54,0.16,17’127’608.54,27’121.00,631.52,Switzerland,SIX Swiss Exchange,CHF,GEBN.SW
-ML,MICHELIN,Consumer Discretionary,Equity,17’121’191.20,0.16,17’121’191.20,543’185.00,31.52,France,Nyse Euronext - Euronext Paris,EUR,ML.PA
-PHIA,KONINKLIJKE PHILIPS,Health Care,Equity,17’033’908.20,0.16,17’033’908.20,622’812.00,27.35,Netherlands,Euronext Amsterdam,EUR,PHIA.AS
-FRE,FRESENIUS N,Health Care,Equity,16’862’131.62,0.16,16’862’131.62,320’451.00,52.62,Germany,Xetra,EUR,FRE.DE
-NSIS B,NOVOZYMES B,Materials,Equity,16’814’203.83,0.16,16’814’203.83,273’157.00,61.56,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,NSIS-B.CO
-AENA,AENA SME SA,Industrials,Equity,16’806’806.44,0.16,16’806’806.44,588’886.00,28.54,Spain,Bolsa De Madrid,EUR,AENA.MC
-NN,NN GROUP,Financials,Equity,16’606’401.60,0.15,16’606’401.60,201’534.00,82.40,Netherlands,Euronext Amsterdam,EUR,NN.AS
-WKL,WOLTERS KLUWER,Industrials,Equity,16’561’883.00,0.15,16’561’883.00,184’925.00,89.56,Netherlands,Euronext Amsterdam,EUR,WKL.AS
-LDO,LEONARDO FINMECCANICA SPA,Industrials,Equity,16’470’096.50,0.15,16’470’096.50,307’450.00,53.57,Italy,Borsa Italiana,EUR,LDO.MI
-CAP,CAPGEMINI,Information Technology,Equity,16’312’518.00,0.15,16’312’518.00,134’370.00,121.40,France,Nyse Euronext - Euronext Paris,EUR,CAP.PA
-HEXA B,HEXAGON CLASS B,Information Technology,Equity,16’303’363.29,0.15,16’303’363.29,1’673’530.00,9.74,Sweden,Nasdaq Omx Nordic,SEK,HEXA-B.ST
-RYA,RYANAIR HOLDINGS PLC,Industrials,Equity,16’169’920.20,0.15,16’169’920.20,639’380.00,25.29,Ireland,Irish Stock Exchange - All Market,EUR,RYA.IR
-MRK,MERCK,Health Care,Equity,15’980’217.70,0.15,15’980’217.70,102’503.00,155.90,Germany,Xetra,EUR,MRK.DE
-SAAB B,SAAB CLASS B,Industrials,Equity,15’762’887.56,0.15,15’762’887.56,266’501.00,59.15,Sweden,Nasdaq Omx Nordic,SEK,SAAB-B.ST
-DSFIR,DSM FIRMENICH AG,Materials,Equity,15’425’419.20,0.14,15’425’419.20,139’723.00,110.40,Netherlands,Euronext Amsterdam,EUR,DSFIR.AS
-SGSN,SGS SA,Industrials,Equity,15’279’432.46,0.14,15’279’432.46,135’201.00,113.01,Switzerland,SIX Swiss Exchange,CHF,SGSN.SW
-SCMN,SWISSCOM AG,Communication,Equity,15’238’849.72,0.14,15’238’849.72,20’236.00,753.05,Switzerland,SIX Swiss Exchange,CHF,SCMN.SW
-HBAN,HELVETIA BALOISE HOLDING N AG,Financials,Equity,15’171’916.68,0.14,15’171’916.68,61’325.00,247.40,Switzerland,SIX Swiss Exchange,CHF,HBAN.SW
-UMG,UNIVERSAL MUSIC GROUP,Communication,Equity,15’156’231.79,0.14,15’156’231.79,867’806.00,17.47,Netherlands,Euronext Amsterdam,EUR,UMG.AS
-BMW,BMW,Consumer Discretionary,Equity,14’922’977.40,0.14,14’922’977.40,258’183.00,57.80,Germany,Xetra,EUR,BMW.DE
-LGEN,LEGAL AND GENERAL GROUP PLC,Financials,Equity,14’809’000.38,0.14,14’809’000.38,4’074’572.00,3.63,United Kingdom,London Stock Exchange,GBP,LGEN.L
-BPE,BPER BANCA,Financials,Equity,14’801’239.45,0.14,14’801’239.45,1’186’377.00,12.48,Italy,Borsa Italiana,EUR,BPE.MI
-PST,POSTE ITALIANE,Financials,Equity,14’728’713.78,0.14,14’728’713.78,604’131.00,24.38,Italy,Borsa Italiana,EUR,PST.MI
-MTX,MTU AERO ENGINES HOLDING AG,Industrials,Equity,14’317’032.80,0.13,14’317’032.80,41’692.00,343.40,Germany,Xetra,EUR,MTX.DE
-HNR1,HANNOVER RUECK,Financials,Equity,14’163’991.20,0.13,14’163’991.20,47’981.00,295.20,Germany,Xetra,EUR,HNR1.DE
-ACS,ACS ACTIVIDADES DE CONSTRUCCION Y,Industrials,Equity,14’056’727.20,0.13,14’056’727.20,161’201.00,87.20,Spain,Bolsa De Madrid,EUR,ACS.MC
-BIRG,BANK OF IRELAND GROUP PLC,Financials,Equity,14’030’030.08,0.13,14’030’030.08,743’116.00,18.88,Ireland,Irish Stock Exchange - All Market,EUR,BIRG.IR
-ACA,CREDIT AGRICOLE SA,Financials,Equity,13’810’376.77,0.13,13’810’376.77,865’583.00,15.96,France,Nyse Euronext - Euronext Paris,EUR,ACA.PA
-SAB,BANCO DE SABADELL,Financials,Equity,13’536’396.42,0.13,13’536’396.42,3’744’508.00,3.62,Spain,Bolsa De Madrid,EUR,SAB.MC
-DSY,DASSAULT SYSTEMES,Information Technology,Equity,13’442’771.90,0.13,13’442’771.90,576’943.00,23.30,France,Nyse Euronext - Euronext Paris,EUR,DSY.PA
-KRZ,KERRY GROUP PLC,Consumer Staples,Equity,13’280’199.10,0.12,13’280’199.10,123’767.00,107.30,Ireland,Irish Stock Exchange - All Market,EUR,KRZ.IR
-KPN,KONINKLIJKE KPN NV,Communication,Equity,12’962’067.65,0.12,12’962’067.65,2’952’635.00,4.39,Netherlands,Euronext Amsterdam,EUR,KPN.AS
-PKN,ORLEN,Energy,Equity,12’950’678.45,0.12,12’950’678.45,453’975.00,28.53,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,PKN.WA
-HLMA,HALMA PLC,Information Technology,Equity,12’775’648.87,0.12,12’775’648.87,297’078.00,43.00,United Kingdom,London Stock Exchange,GBP,HLMA.L
-SOON,SONOVA HOLDING AG,Health Care,Equity,12’754’367.06,0.12,12’754’367.06,39’523.00,322.71,Switzerland,SIX Swiss Exchange,CHF,SOON.SW
-SHL,SIEMENS HEALTHINEERS AG,Health Care,Equity,12’614’338.25,0.12,12’614’338.25,291’661.00,43.25,Germany,Xetra,EUR,SHL.DE
-ALE,ALLEGRO SA,Consumer Discretionary,Equity,12’589’233.01,0.12,12’589’233.01,798’263.00,15.77,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,ALE.WA
-PGHN,PARTNERS GROUP HOLDING AG,Financials,Equity,12’546’126.56,0.12,12’546’126.56,17’799.00,704.88,Switzerland,SIX Swiss Exchange,CHF,PGHN.SW
-BT.A,BT GROUP PLC,Communication,Equity,12’288’994.00,0.11,12’288’994.00,4’995’949.00,2.46,United Kingdom,London Stock Exchange,GBP,BT.A.L
-KOG,KONGSBERG GRUPPEN,Industrials,Equity,12’283’496.35,0.11,12’283’496.35,346’360.00,35.46,Norway,Oslo Bors Asa,NOK,KOG.OL
-NTGY,NATURGY ENERGY GROUP SA,Utilities,Equity,12’137’889.80,0.11,12’137’889.80,386’557.00,31.40,Spain,Bolsa De Madrid,EUR,NTGY.MC
-EDP,EDP ENERGIAS DE PORTUGAL,Utilities,Equity,12’076’915.28,0.11,12’076’915.28,2’330’551.00,5.18,Portugal,Nyse Euronext - Euronext Lisbon,EUR,EDP.LS
-ESSITY B,ESSITY CLASS B,Consumer Staples,Equity,11’509’363.64,0.11,11’509’363.64,442’833.00,25.99,Sweden,Nasdaq Omx Nordic,SEK,ESSITY-B.ST
-STMN,STRAUMANN HOLDING AG,Health Care,Equity,11’419’417.00,0.11,11’419’417.00,94’300.00,121.10,Switzerland,SIX Swiss Exchange,CHF,STMN.SW
-VACN,VAT GROUP AG,Industrials,Equity,11’397’255.01,0.11,11’397’255.01,21’440.00,531.59,Switzerland,SIX Swiss Exchange,CHF,VACN.SW
-KRX,KINGSPAN GROUP PLC,Industrials,Equity,11’376’903.20,0.11,11’376’903.20,124’202.00,91.60,Ireland,Irish Stock Exchange - All Market,EUR,KRX.IR
-ETE,NATIONAL BANK OF GREECE,Financials,Equity,11’236’285.55,0.1,11’236’285.55,655’177.00,17.15,Greece,Athens Exchange S.A. Cash Market,EUR,ETE.AT
-UU.,UNITED UTILITIES GROUP PLC,Utilities,Equity,11’193’400.30,0.1,11’193’400.30,581’585.00,19.25,United Kingdom,London Stock Exchange,GBP,UU.L
-ALFA,ALFA LAVAL,Industrials,Equity,11’165’124.65,0.1,11’165’124.65,224’912.00,49.64,Sweden,Nasdaq Omx Nordic,SEK,ALFA.ST
-SGRO,SEGRO REIT PLC,Real Estate,Equity,10’886’176.71,0.1,10’886’176.71,974’708.00,11.17,United Kingdom,London Stock Exchange,GBP,SGRO.L
-BAER,JULIUS BAER GRUPPE AG,Financials,Equity,10’857’708.27,0.1,10’857’708.27,159’946.00,67.88,Switzerland,SIX Swiss Exchange,CHF,BAER.SW
-ENX,EURONEXT NV,Financials,Equity,10’794’172.80,0.1,10’794’172.80,60’778.00,177.60,France,Nyse Euronext - Euronext Paris,EUR,ENX.PA
-TRN,TERNA RETE ELETTRICA NAZIONALE,Utilities,Equity,10’791’698.51,0.1,10’791’698.51,1’120’168.00,9.63,Italy,Borsa Italiana,EUR,TRN.MI
-HEN3,HENKEL & KGAA PREF AG,Consumer Staples,Equity,10’782’567.90,0.1,10’782’567.90,120’207.00,89.70,Germany,Xetra,EUR,HEN3.DE
-RI,PERNOD RICARD SA,Consumer Staples,Equity,10’777’416.50,0.1,10’777’416.50,152’525.00,70.66,France,Nyse Euronext - Euronext Paris,EUR,RI.PA
-INF,INFORMA PLC,Communication,Equity,10’775’506.11,0.1,10’775’506.11,1’022’353.00,10.54,United Kingdom,London Stock Exchange,GBP,INF.L
-BAMI,BANCO BPM,Financials,Equity,10’725’274.26,0.1,10’725’274.26,767’187.00,13.98,Italy,Borsa Italiana,EUR,BAMI.MI
-TEF,TELEFONICA SA,Communication,Equity,10’681’440.80,0.1,10’681’440.80,3’105’070.00,3.44,Spain,Bolsa De Madrid,EUR,TEF.MC
-EPI A,EPIROC CLASS A,Industrials,Equity,10’679’047.52,0.1,10’679’047.52,500’837.00,21.32,Sweden,Nasdaq Omx Nordic,SEK,EPI-A.ST
-VOW3,VOLKSWAGEN NON-VOTING PREF AG,Consumer Discretionary,Equity,10’504’881.12,0.1,10’504’881.12,158’876.00,66.12,Germany,Xetra,EUR,VOW3.DE
-ANTO,ANTOFAGASTA PLC,Materials,Equity,10’426’056.94,0.1,10’426’056.94,299’109.00,34.86,United Kingdom,London Stock Exchange,GBP,ANTO.L
-ELE,ENDESA SA,Utilities,Equity,10’354’184.64,0.1,10’354’184.64,234’576.00,44.14,Spain,Bolsa De Madrid,EUR,ELE.MC
-FBK,FINECOBANK BANCA FINECO,Financials,Equity,10’297’606.00,0.1,10’297’606.00,476’300.00,21.62,Italy,Borsa Italiana,EUR,FBK.MI
-CBK,COMMERZBANK AG,Financials,Equity,10’247’185.52,0.1,10’247’185.52,314’717.00,32.56,Germany,Xetra,EUR,CBK.DE
-KNIN,KUEHNE UND NAGEL INTERNATIONAL AG,Industrials,Equity,10’235’485.35,0.1,10’235’485.35,41’775.00,245.01,Switzerland,SIX Swiss Exchange,CHF,KNIN.SW
-ADM,ADMIRAL GROUP PLC,Financials,Equity,10’207’499.80,0.1,10’207’499.80,213’958.00,47.71,United Kingdom,London Stock Exchange,GBP,ADM.L
-LOGN,LOGITECH INTERNATIONAL,Information Technology,Equity,10’164’282.81,0.09,10’164’282.81,111’302.00,91.32,Switzerland,SIX Swiss Exchange,CHF,LOGN.SW
-SY1,SYMRISE AG,Materials,Equity,10’148’806.68,0.09,10’148’806.68,103’517.00,98.04,Germany,Xetra,EUR,SY1.DE
-SCHP,SCHINDLER HOLDING PAR AG,Industrials,Equity,10’146’911.16,0.09,10’146’911.16,31’067.00,326.61,Switzerland,SIX Swiss Exchange,CHF,SCHP.SW
-EN,BOUYGUES SA,Industrials,Equity,10’114’443.54,0.09,10’114’443.54,222’687.00,45.42,France,Nyse Euronext - Euronext Paris,EUR,EN.PA
-BOL,BOLIDEN,Materials,Equity,9’924’685.48,0.09,9’924’685.48,221’952.00,44.72,Sweden,Nasdaq Omx Nordic,SEK,BOL.ST
-VNA,VONOVIA SE,Real Estate,Equity,9’896’720.24,0.09,9’896’720.24,557’876.00,17.74,Germany,Xetra,EUR,VNA.DE
-SRG,SNAM,Utilities,Equity,9’822’386.49,0.09,9’822’386.49,1’583’745.00,6.20,Italy,Borsa Italiana,EUR,SRG.MI
-IAG,INTERNATIONAL AIRLINES GROUP,Industrials,Equity,9’745’398.62,0.09,9’745’398.62,1’791’717.00,5.44,Spain,London Stock Exchange,GBP,IAG.L
-CLNX,CELLNEX TELECOM,Communication,Equity,9’737’837.49,0.09,9’737’837.49,379’347.00,25.67,Spain,Bolsa De Madrid,EUR,CLNX.MC
-SN.,SMITH AND NEPHEW PLC,Health Care,Equity,9’666’174.87,0.09,9’666’174.87,676’676.00,14.28,United Kingdom,London Stock Exchange,GBP,SN.L
-CARL B,CARLSBERG AS CL B,Consumer Staples,Equity,9’646’393.49,0.09,9’646’393.49,72’435.00,133.17,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,CARL-B.CO
-KER,KERING SA,Consumer Discretionary,Equity,9’622’550.00,0.09,9’622’550.00,54’986.00,175.00,France,Nyse Euronext - Euronext Paris,EUR,KER.PA
-UNI,UNIPOL ASSICURAZIONI SPA,Financials,Equity,9’607’464.84,0.09,9’607’464.84,365’164.00,26.31,Italy,Borsa Italiana,EUR,UNI.MI
-WRT1V,WARTSILA,Industrials,Equity,9’593’545.50,0.09,9’593’545.50,377’550.00,25.41,Finland,Nasdaq Omx Helsinki Ltd.,EUR,WRT1V.HE
-BG,BAWAG GROUP AG,Financials,Equity,9’553’262.40,0.09,9’553’262.40,60’311.00,158.40,Austria,Wiener Boerse Ag,EUR,BG.VI
-SGE,THE SAGE GROUP,Information Technology,Equity,9’470’321.28,0.09,9’470’321.28,696’611.00,13.59,United Kingdom,London Stock Exchange,GBP,SGE.L
-AGS,AGEAS,Financials,Equity,9’467’476.25,0.09,9’467’476.25,121’925.00,77.65,Belgium,Nyse Euronext - Euronext Brussels,EUR,AGS.BR
-ASRNL,ASR NEDERLAND,Financials,Equity,9’458’631.70,0.09,9’458’631.70,113’549.00,83.30,Netherlands,Euronext Amsterdam,EUR,ASRNL.AS
-EUROB,EUROBANK SA,Financials,Equity,9’423’001.51,0.09,9’423’001.51,1’889’892.00,4.99,Greece,Athens Exchange S.A. Cash Market,EUR,EUROB.AT
-ORNBV,ORION CLASS B,Health Care,Equity,9’286’484.90,0.09,9’286’484.90,87’857.00,105.70,Finland,Nasdaq Omx Helsinki Ltd.,EUR,ORNBV.HE
-BVI,BUREAU VERITAS SA,Industrials,Equity,9’185’277.87,0.09,9’185’277.87,282’537.00,32.51,France,Nyse Euronext - Euronext Paris,EUR,BVI.PA
-SPSN,SWISS PRIME SITE AG,Real Estate,Equity,9’141’598.53,0.09,9’141’598.53,63’201.00,144.64,Switzerland,SIX Swiss Exchange,CHF,SPSN.SW
-BNZL,BUNZL,Industrials,Equity,8’986’654.10,0.08,8’986’654.10,253’538.00,35.45,United Kingdom,London Stock Exchange,GBP,BNZL.L
-SOBI,SWEDISH ORPHAN BIOVITRUM,Health Care,Equity,8’892’518.42,0.08,8’892’518.42,188’165.00,47.26,Sweden,Nasdaq Omx Nordic,SEK,SOBI.ST
-RTO,RENTOKIL INITIAL PLC,Industrials,Equity,8’889’943.10,0.08,8’889’943.10,1’931’920.00,4.60,United Kingdom,London Stock Exchange,GBP,RTO.L
-ITRK,INTERTEK GROUP PLC,Industrials,Equity,8’868’806.17,0.08,8’868’806.17,124’853.00,71.03,United Kingdom,London Stock Exchange,GBP,ITRK.L
-DPLM,DIPLOMA PLC,Industrials,Equity,8’804’599.61,0.08,8’804’599.61,104’676.00,84.11,United Kingdom,London Stock Exchange,GBP,DPLM.L
-MKS,MARKS AND SPENCER GROUP PLC,Consumer Staples,Equity,8’756’884.44,0.08,8’756’884.44,1’667’357.00,5.25,United Kingdom,London Stock Exchange,GBP,MKS.L
-CCH,COCA COLA HBC AG,Consumer Staples,Equity,8’755’029.89,0.08,8’755’029.89,165’829.00,52.80,United Kingdom,London Stock Exchange,GBP,CCH.L
-UPM,UPM-KYMMENE,Materials,Equity,8’669’019.20,0.08,8’669’019.20,408’916.00,21.20,Finland,Nasdaq Omx Helsinki Ltd.,EUR,UPM.HE
-URW,UNIBAIL RODAMCO WE STAPLED UNITS,Real Estate,Equity,8’635’141.32,0.08,8’635’141.32,92’118.00,93.74,France,Nyse Euronext - Euronext Paris,EUR,URW.PA
-AKZA,AKZO NOBEL NV,Materials,Equity,8’631’969.64,0.08,8’631’969.64,132’311.00,65.24,Netherlands,Euronext Amsterdam,EUR,AKZA.AS
-FGR,EIFFAGE SA,Industrials,Equity,8’623’530.00,0.08,8’623’530.00,75’645.00,114.00,France,Nyse Euronext - Euronext Paris,EUR,FGR.PA
-SVT,SEVERN TRENT PLC,Utilities,Equity,8’498’245.36,0.08,8’498’245.36,213’199.00,39.86,United Kingdom,London Stock Exchange,GBP,SVT.L
-BESI,BE SEMICONDUCTOR INDUSTRIES NV,Information Technology,Equity,8’480’067.20,0.08,8’480’067.20,58’564.00,144.80,Netherlands,Euronext Amsterdam,EUR,BESI.AS
-TELIA,TELIA COMPANY,Communication,Equity,8’405’659.43,0.08,8’405’659.43,1’835’123.00,4.58,Sweden,Nasdaq Omx Nordic,SEK,TELIA.ST
-PEO,BANK PEKAO SA,Financials,Equity,8’393’014.96,0.08,8’393’014.96,143’629.00,58.44,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,PEO.WA
-TPEIR,PIRAEUS BANK,Financials,Equity,8’342’918.96,0.08,8’342’918.96,829’316.00,10.06,Greece,Athens Exchange S.A. Cash Market,EUR,TPEIR.AT
-FORTUM,FORTUM,Utilities,Equity,8’191’510.66,0.08,8’191’510.66,353’387.00,23.18,Finland,Nasdaq Omx Helsinki Ltd.,EUR,FORTUM.HE
-SKA B,SKANSKA B,Industrials,Equity,8’144’233.87,0.08,8’144’233.87,287’944.00,28.28,Sweden,Nasdaq Omx Nordic,SEK,SKA-B.ST
-G1A,GEA GROUP AG,Industrials,Equity,8’133’444.90,0.08,8’133’444.90,115’614.00,70.35,Germany,Xetra,EUR,G1A.DE
-NESTE,NESTE,Energy,Equity,8’117’956.02,0.08,8’117’956.02,331’887.00,24.46,Finland,Nasdaq Omx Helsinki Ltd.,EUR,NESTE.HE
-OMV,OMV,Energy,Equity,8’085’440.00,0.08,8’085’440.00,114’850.00,70.40,Austria,Wiener Boerse Ag,EUR,OMV.VI
-ERF,EUROFINS SCIENTIFIC,Health Care,Equity,8’078’463.84,0.08,8’078’463.84,90’242.00,89.52,France,Nyse Euronext - Euronext Paris,EUR,ERF.PA
-MAERSK B,A P MOLLER MAERSK B,Industrials,Equity,8’017’877.03,0.07,8’017’877.03,2’837.00,2’826.18,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,MAERSK-B.CO
-AGN,AEGON,Financials,Equity,7’886’681.17,0.07,7’886’681.17,970’549.00,8.13,Netherlands,Euronext Amsterdam,EUR,AGN.AS
-AC,ACCOR SA,Consumer Discretionary,Equity,7’861’210.08,0.07,7’861’210.08,160’302.00,49.04,France,Nyse Euronext - Euronext Paris,EUR,AC.PA
-METSO,METSO CORPORATION,Industrials,Equity,7’817’922.40,0.07,7’817’922.40,514’337.00,15.20,Finland,Nasdaq Omx Helsinki Ltd.,EUR,METSO.HE
-BCP,BANCO COMERCIAL PORTUGUES SA,Financials,Equity,7’783’909.89,0.07,7’783’909.89,7’121’601.00,1.09,Portugal,Nyse Euronext - Euronext Lisbon,EUR,BCP.LS
-COLO B,COLOPLAST B,Health Care,Equity,7’705’133.82,0.07,7’705’133.82,117’415.00,65.62,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,COLO-B.CO
-PNDORA,PANDORA,Consumer Discretionary,Equity,7’628’842.65,0.07,7’628’842.65,61’196.00,124.66,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,PNDORA.CO
-PSON,PEARSON PLC,Consumer Discretionary,Equity,7’534’019.93,0.07,7’534’019.93,493’235.00,15.27,United Kingdom,London Stock Exchange,GBP,PSON.L
-SMIN,SMITHS GROUP PLC,Industrials,Equity,7’452’442.76,0.07,7’452’442.76,227’422.00,32.77,United Kingdom,London Stock Exchange,GBP,SMIN.L
-HEIO,HEINEKEN HOLDING NV,Consumer Staples,Equity,7’412’009.55,0.07,7’412’009.55,89’463.00,82.85,Netherlands,Euronext Amsterdam,EUR,HEIO.AS
-AKRBP,AKER BP,Energy,Equity,7’372’841.24,0.07,7’372’841.24,242’585.00,30.39,Norway,Oslo Bors Asa,NOK,AKRBP.OL
-ORSTED,ORSTED A/S,Utilities,Equity,7’325’945.40,0.07,7’325’945.40,372’173.00,19.68,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ORSTED.CO
-MOWI,MOWI,Consumer Staples,Equity,7’300’841.34,0.07,7’300’841.34,339’782.00,21.49,Norway,Oslo Bors Asa,NOK,MOWI.OL
-QIA,QIAGEN,Health Care,Equity,7’277’964.75,0.07,7’277’964.75,160’839.00,45.25,Germany,Deutsche Boerse Xetra,EUR,QIA.DE
-MICC,MAGNUM ICE CREAM,Consumer Staples,Equity,7’223’064.66,0.07,7’223’064.66,397’352.00,18.18,Netherlands,Euronext Amsterdam,EUR,MICC.AS
-EDV,ENDEAVOUR MINING,Materials,Equity,7’157’805.19,0.07,7’157’805.19,169’856.00,42.14,United Kingdom,London Stock Exchange,GBP,EDV.L
-WISE,WISE PLC CLASS A,Financials,Equity,7’069’604.38,0.07,7’069’604.38,644’339.00,10.97,United Kingdom,London Stock Exchange,GBP,WISE.L
-IMI,IMI PLC,Industrials,Equity,7’033’566.27,0.07,7’033’566.27,201’022.00,34.99,United Kingdom,London Stock Exchange,GBP,IMI.L
-PZU,PZU SA,Financials,Equity,6’997’189.11,0.07,6’997’189.11,441’156.00,15.86,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,PZU.WA
-CA,CARREFOUR SA,Consumer Staples,Equity,6’986’098.30,0.07,6’986’098.30,502’597.00,13.90,France,Nyse Euronext - Euronext Paris,EUR,CA.PA
-MONC,MONCLER,Consumer Discretionary,Equity,6’914’590.20,0.06,6’914’590.20,173’298.00,39.90,Italy,Borsa Italiana,EUR,MONC.MI
-CNA,CENTRICA PLC,Utilities,Equity,6’913’352.76,0.06,6’913’352.76,3’701’648.00,1.87,United Kingdom,London Stock Exchange,GBP,CNA.L
-LISP,CHOCOLADEFABRIKEN LINDT & SPRUENGL,Consumer Staples,Equity,6’809’018.96,0.06,6’809’018.96,769.00,8’854.36,Switzerland,SIX Swiss Exchange,CHF,LISP.SW
-LI,KLEPIERRE REIT SA,Real Estate,Equity,6’766’010.24,0.06,6’766’010.24,174’742.00,38.72,France,Nyse Euronext - Euronext Paris,EUR,LI.PA
-BKT,BANKINTER,Financials,Equity,6’738’514.40,0.06,6’738’514.40,495’479.00,13.60,Spain,Bolsa De Madrid,EUR,BKT.MC
-NHY,NORSK HYDRO,Materials,Equity,6’631’355.19,0.06,6’631’355.19,1’039’633.00,6.38,Norway,Oslo Bors Asa,NOK,NHY.OL
+ASML,ASML HOLDING,Information Technology,Equity,385’470’374.20,3.58,385’470’374.20,305’009.00,1’263.80,Netherlands,Euronext Amsterdam,EUR,ASML.AS
+ROP,ROCHE PS PAR AG,Health Care,Equity,245’820’611.24,2.29,245’820’611.24,552’094.00,445.25,Switzerland,SIX Swiss Exchange,CHF,ROP.SW
+NOVN,NOVARTIS AG,Health Care,Equity,211’627’339.39,1.97,211’627’339.39,1’490’306.00,142.00,Switzerland,SIX Swiss Exchange,CHF,NOVN.SW
+AZN,ASTRAZENECA PLC,Health Care,Equity,209’771’965.04,1.95,209’771’965.04,1’219’360.00,172.03,United Kingdom,London Stock Exchange,GBP,AZN.L
+HSBA,HSBC HOLDINGS PLC,Financials,Equity,208’982’993.19,1.94,208’982’993.19,13’492’264.00,15.49,United Kingdom,London Stock Exchange,GBP,HSBA.L
+SHELL,SHELL,Energy,Equity,196’621’236.27,1.83,196’621’236.27,4’343’301.00,45.27,United Kingdom,Euronext Amsterdam,EUR,SHELL.AS
+NESN,NESTLE SA,Consumer Staples,Equity,191’882’741.56,1.78,191’882’741.56,2’024’648.00,94.77,Switzerland,SIX Swiss Exchange,CHF,NESN.SW
+SIE,SIEMENS N AG,Industrials,Equity,155’034’688.50,1.44,155’034’688.50,575’802.00,269.25,Germany,Xetra,EUR,SIE.DE
+SAP,SAP,Information Technology,Equity,146’853’302.98,1.37,146’853’302.98,789’449.00,186.02,Germany,Xetra,EUR,SAP.DE
+TTE,TOTALENERGIES,Energy,Equity,145’318’806.36,1.35,145’318’806.36,1’795’833.00,80.92,France,Nyse Euronext - Euronext Paris,EUR,TTE.PA
+ALV,ALLIANZ,Financials,Equity,138’477’823.00,1.29,138’477’823.00,298’315.00,464.20,Germany,Xetra,EUR,ALV.DE
+SAN,BANCO SANTANDER,Financials,Equity,128’387’334.11,1.19,128’387’334.11,11’837’298.00,10.85,Spain,Bolsa De Madrid,EUR,SAN.MC
+IBE,IBERDROLA,Utilities,Equity,115’534’467.36,1.07,115’534’467.36,4’872’816.00,23.71,Spain,Bolsa De Madrid,EUR,IBE.MC
+RR.,ROLLS-ROYCE HOLDINGS PLC,Industrials,Equity,111’718’660.72,1.04,111’718’660.72,6’541’377.00,17.08,United Kingdom,London Stock Exchange,GBP,RR.L
+SU,SCHNEIDER ELECTRIC,Industrials,Equity,107’942’129.10,1.0,107’942’129.10,453’729.00,237.90,France,Nyse Euronext - Euronext Paris,EUR,SU.PA
+ULVR,UNILEVER PLC,Consumer Staples,Equity,103’789’793.55,0.96,103’789’793.55,1’719’458.00,60.36,United Kingdom,London Stock Exchange,GBP,ULVR.L
+UBSG,UBS GROUP AG,Financials,Equity,99’159’866.74,0.92,99’159’866.74,2’395’938.00,41.39,Switzerland,SIX Swiss Exchange,CHF,UBSG.SW
+AI,LAIR LIQUIDE SOCIETE ANONYME POUR,Materials,Equity,97’428’887.28,0.91,97’428’887.28,500’508.00,194.66,France,Nyse Euronext - Euronext Paris,EUR,AI.PA
+BBVA,BANCO BILBAO VIZCAYA ARGENTARIA,Financials,Equity,97’290’573.80,0.9,97’290’573.80,4’386’410.00,22.18,Spain,Bolsa De Madrid,EUR,BBVA.MC
+NOVO B,NOVO NORDISK CLASS B,Health Care,Equity,97’175’516.40,0.9,97’175’516.40,2’520’584.00,38.55,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,NOVO-B.CO
+ABBN,ABB LTD,Industrials,Equity,95’167’473.09,0.88,95’167’473.09,1’224’265.00,77.73,Switzerland,SIX Swiss Exchange,CHF,ABBN.SW
+AIR,AIRBUS GROUP,Industrials,Equity,94’089’741.15,0.87,94’089’741.15,463’839.00,202.85,France,Nyse Euronext - Euronext Paris,EUR,AIR.PA
+BATS,BRITISH AMERICAN TOBACCO,Consumer Staples,Equity,93’437’142.41,0.87,93’437’142.41,1’698’762.00,55.00,United Kingdom,London Stock Exchange,GBP,BATS.L
+UCG,UNICREDIT,Financials,Equity,92’743’778.00,0.86,92’743’778.00,1’185’224.00,78.25,Italy,Borsa Italiana,EUR,UCG.MI
+SAF,SAFRAN SA,Industrials,Equity,91’125’540.80,0.85,91’125’540.80,290’024.00,314.20,France,Nyse Euronext - Euronext Paris,EUR,SAF.PA
+BP.,BP PLC,Energy,Equity,88’586’765.83,0.82,88’586’765.83,12’975’124.00,6.83,United Kingdom,London Stock Exchange,GBP,BP.L
+SAN,SANOFI SA,Health Care,Equity,88’350’539.40,0.82,88’350’539.40,879’635.00,100.44,France,Nyse Euronext - Euronext Paris,EUR,SAN.PA
+OR,LOREAL SA,Consumer Staples,Equity,86’077’501.20,0.8,86’077’501.20,188’271.00,457.20,France,Nyse Euronext - Euronext Paris,EUR,OR.PA
+ENR,SIEMENS ENERGY N AG,Industrials,Equity,85’524’456.42,0.8,85’524’456.42,641’209.00,133.38,Germany,Xetra,EUR,ENR.DE
+ZURN,ZURICH INSURANCE GROUP AG,Financials,Equity,83’590’990.95,0.78,83’590’990.95,118’238.00,706.97,Switzerland,SIX Swiss Exchange,CHF,ZURN.SW
+CFR,COMPAGNIE FINANCIERE RICHEMONT SA,Consumer Discretionary,Equity,83’287’765.97,0.77,83’287’765.97,422’206.00,197.27,Switzerland,SIX Swiss Exchange,CHF,CFR.SW
+MC,LVMH,Consumer Discretionary,Equity,77’123’134.40,0.72,77’123’134.40,193’388.00,398.80,France,Nyse Euronext - Euronext Paris,EUR,MC.PA
+BNP,BNP PARIBAS SA,Financials,Equity,76’278’048.00,0.71,76’278’048.00,815’808.00,93.50,France,Nyse Euronext - Euronext Paris,EUR,BNP.PA
+GSK,GLAXOSMITHKLINE,Health Care,Equity,75’445’269.54,0.7,75’445’269.54,3’178’361.00,23.74,United Kingdom,London Stock Exchange,GBP,GSK.L
+DTE,DEUTSCHE TELEKOM N AG,Communication,Equity,73’621’571.94,0.68,73’621’571.94,2’717’666.00,27.09,Germany,Xetra,EUR,DTE.DE
+ISP,INTESA SANPAOLO,Financials,Equity,70’624’235.28,0.66,70’624’235.28,12’263’281.00,5.76,Italy,Borsa Italiana,EUR,ISP.MI
+CS,AXA SA,Financials,Equity,63’636’211.76,0.59,63’636’211.76,1’382’194.00,46.04,France,Nyse Euronext - Euronext Paris,EUR,CS.PA
+INGA,ING GROEP,Financials,Equity,63’057’644.79,0.59,63’057’644.79,2’257’703.00,27.93,Netherlands,Euronext Amsterdam,EUR,INGA.AS
+NG.,NATIONAL GRID PLC,Utilities,Equity,62’891’171.15,0.58,62’891’171.15,4’138’835.00,15.20,United Kingdom,London Stock Exchange,GBP,NG.L
+RIO,RIO TINTO,Materials,Equity,62’329’619.02,0.58,62’329’619.02,842’374.00,73.99,United Kingdom,London Stock Exchange,GBP,RIO.L
+BA.,BAE SYSTEMS PLC,Industrials,Equity,61’201’909.10,0.57,61’201’909.10,2’476’985.00,24.71,United Kingdom,London Stock Exchange,GBP,BA.L
+ENEL,ENEL,Utilities,Equity,60’425’091.56,0.56,60’425’091.56,6’115’281.00,9.88,Italy,Borsa Italiana,EUR,ENEL.MI
+ABI,ANHEUSER-BUSCH INBEV SA,Consumer Staples,Equity,58’481’603.44,0.54,58’481’603.44,811’343.00,72.08,Belgium,Nyse Euronext - Euronext Brussels,EUR,ABI.BR
+MUV2,MUENCHENER RUECKVERSICHERUNGS-GESE,Financials,Equity,56’911’080.00,0.53,56’911’080.00,99’844.00,570.00,Germany,Xetra,EUR,MUV2.DE
+ARGX,ARGENX,Health Care,Equity,54’173’372.00,0.5,54’173’372.00,49’496.00,1’094.50,Belgium,Nyse Euronext - Euronext Brussels,EUR,ARGX.BR
+REL,RELX PLC,Industrials,Equity,53’323’479.69,0.5,53’323’479.69,1’435’269.00,37.15,United Kingdom,London Stock Exchange,GBP,REL.L
+INVE B,INVESTOR CLASS B,Financials,Equity,53’208’804.39,0.49,53’208’804.39,1’425’513.00,37.33,Sweden,Nasdaq Omx Nordic,SEK,INVE-B.ST
+ITX,INDUSTRIA DE DISENO TEXTIL SA,Consumer Discretionary,Equity,52’470’552.38,0.49,52’470’552.38,879’493.00,59.66,Spain,Bolsa De Madrid,EUR,ITX.MC
+BARC,BARCLAYS PLC,Financials,Equity,52’348’619.09,0.49,52’348’619.09,10’520’617.00,4.98,United Kingdom,London Stock Exchange,GBP,BARC.L
+LLOY,LLOYDS BANKING GROUP PLC,Financials,Equity,51’745’880.64,0.48,51’745’880.64,45’329’821.00,1.14,United Kingdom,London Stock Exchange,GBP,LLOY.L
+DG,VINCI SA,Industrials,Equity,51’072’443.70,0.47,51’072’443.70,432’634.00,118.05,France,Nyse Euronext - Euronext Paris,EUR,DG.PA
+IFX,INFINEON TECHNOLOGIES AG,Information Technology,Equity,48’910’909.88,0.45,48’910’909.88,1’021’958.00,47.86,Germany,Xetra,EUR,IFX.DE
+CPG,COMPASS GROUP PLC,Consumer Discretionary,Equity,47’275’573.65,0.44,47’275’573.65,1’406’701.00,33.61,United Kingdom,London Stock Exchange,USD,CPG.L
+DBK,DEUTSCHE BANK AG,Financials,Equity,46’237’243.05,0.43,46’237’243.05,1’508’310.00,30.66,Germany,Xetra,EUR,DBK.DE
+LSEG,LONDON STOCK EXCHANGE GROUP PLC,Financials,Equity,45’915’852.59,0.43,45’915’852.59,370’765.00,123.84,United Kingdom,London Stock Exchange,GBP,LSEG.L
+DB1,DEUTSCHE BOERSE AG,Financials,Equity,45’422’384.00,0.42,45’422’384.00,146’335.00,310.40,Germany,Xetra,EUR,DB1.DE
+NWG,NATWEST GROUP PLC,Financials,Equity,44’744’711.71,0.42,44’744’711.71,6’362’621.00,7.03,United Kingdom,London Stock Exchange,GBP,NWG.L
+DHL,DHL AG,Industrials,Equity,44’317’824.98,0.41,44’317’824.98,744’337.00,59.54,Germany,Xetra,EUR,DHL.DE
+NDA FI,NORDEA BANK,Financials,Equity,43’359’516.18,0.4,43’359’516.18,2’671’566.00,16.23,Finland,Nasdaq Omx Helsinki Ltd.,EUR,NDA-FI.HE
+GLEN,GLENCORE PLC,Materials,Equity,43’341’810.81,0.4,43’341’810.81,7’424’361.00,5.84,United Kingdom,London Stock Exchange,GBP,GLEN.L
+BAYN,BAYER AG,Health Care,Equity,42’443’918.68,0.39,42’443’918.68,777’646.00,54.58,Germany,Xetra,EUR,BAYN.DE
+DGE,DIAGEO PLC,Consumer Staples,Equity,41’752’767.73,0.39,41’752’767.73,1’753’648.00,23.81,United Kingdom,London Stock Exchange,GBP,DGE.L
+EL,ESSILORLUXOTTICA SA,Health Care,Equity,41’550’799.50,0.39,41’550’799.50,245’790.00,169.05,France,Nyse Euronext - Euronext Paris,EUR,EL.PA
+LONN,LONZA GROUP AG,Health Care,Equity,41’137’506.90,0.38,41’137’506.90,55’011.00,747.80,Switzerland,SIX Swiss Exchange,CHF,LONN.SW
+GLE,SOCIETE GENERALE SA,Financials,Equity,40’705’298.40,0.38,40’705’298.40,594’672.00,68.45,France,Nyse Euronext - Euronext Paris,EUR,GLE.PA
+ENGI,ENGIE SA,Utilities,Equity,40’692’067.88,0.38,40’692’067.88,1’551’356.00,26.23,France,Nyse Euronext - Euronext Paris,EUR,ENGI.PA
+ENI,ENI,Energy,Equity,39’872’342.56,0.37,39’872’342.56,1’594’256.00,25.01,Italy,Borsa Italiana,EUR,ENI.MI
+VOLV B,VOLVO CLASS B,Industrials,Equity,38’376’346.02,0.36,38’376’346.02,1’252’173.00,30.65,Sweden,Nasdaq Omx Nordic,SEK,VOLV-B.ST
+SREN,SWISS RE AG,Financials,Equity,38’257’877.54,0.36,38’257’877.54,230’858.00,165.72,Switzerland,SIX Swiss Exchange,CHF,SREN.SW
+G,ASSICURAZIONI GENERALI,Financials,Equity,37’607’137.96,0.35,37’607’137.96,852’383.00,44.12,Italy,Borsa Italiana,EUR,G.MI
+AAL,ANGLO AMERICAN PLC,Materials,Equity,37’489’542.58,0.35,37’489’542.58,876’439.00,42.77,United Kingdom,London Stock Exchange,GBP,AAL.L
+ATCO A,ATLAS COPCO CLASS A,Industrials,Equity,36’006’857.50,0.33,36’006’857.50,2’027’961.00,17.76,Sweden,Nasdaq Omx Nordic,SEK,ATCO-A.ST
+BAS,BASF N,Materials,Equity,35’912’245.60,0.33,35’912’245.60,703’472.00,51.05,Germany,Xetra,EUR,BAS.DE
+RMS,HERMES INTERNATIONAL,Consumer Discretionary,Equity,35’697’831.00,0.33,35’697’831.00,27’534.00,1’296.50,France,Nyse Euronext - Euronext Paris,EUR,RMS.PA
+HOLN,HOLCIM LTD AG,Materials,Equity,34’947’405.95,0.32,34’947’405.95,419’236.00,83.36,Switzerland,SIX Swiss Exchange,CHF,HOLN.SW
+RACE,FERRARI,Consumer Discretionary,Equity,34’796’086.80,0.32,34’796’086.80,94’606.00,367.80,Italy,Borsa Italiana,EUR,RACE.MI
+BN,DANONE SA,Consumer Staples,Equity,34’449’786.36,0.32,34’449’786.36,504’537.00,68.28,France,Nyse Euronext - Euronext Paris,EUR,BN.PA
+RKT,RECKITT BENCKISER GROUP PLC,Consumer Staples,Equity,33’994’574.36,0.32,33’994’574.36,496’256.00,68.50,United Kingdom,London Stock Exchange,GBP,RKT.L
+EOAN,E.ON N,Utilities,Equity,33’514’284.42,0.31,33’514’284.42,1’758’357.00,19.06,Germany,Xetra,EUR,EOAN.DE
+RWE,RWE AG,Utilities,Equity,33’462’631.12,0.31,33’462’631.12,549’649.00,60.88,Germany,Xetra,EUR,RWE.DE
+STAN,STANDARD CHARTERED PLC,Financials,Equity,33’459’638.60,0.31,33’459’638.60,1’391’319.00,24.05,United Kingdom,London Stock Exchange,GBP,STAN.L
+NOKIA,NOKIA,Information Technology,Equity,32’848’125.07,0.31,32’848’125.07,4’258’248.00,7.71,Finland,Nasdaq Omx Helsinki Ltd.,EUR,NOKIA.HE
+CABK,CAIXABANK SA,Financials,Equity,31’975’514.20,0.3,31’975’514.20,2’803’640.00,11.40,Spain,Bolsa De Madrid,EUR,CABK.MC
+GALD,GALDERMA GROUP N AG,Health Care,Equity,31’852’367.16,0.3,31’852’367.16,150’955.00,211.01,Switzerland,SIX Swiss Exchange,CHF,GALD.SW
+TSCO,TESCO PLC,Consumer Staples,Equity,31’793’725.37,0.3,31’793’725.37,4’898’460.00,6.49,United Kingdom,London Stock Exchange,GBP,TSCO.L
+SDZ,SANDOZ GROUP AG,Health Care,Equity,31’705’297.68,0.29,31’705’297.68,347’313.00,91.29,Switzerland,SIX Swiss Exchange,CHF,SDZ.SW
+SSE,SSE PLC,Utilities,Equity,31’404’328.27,0.29,31’404’328.27,954’297.00,32.91,United Kingdom,London Stock Exchange,GBP,SSE.L
+DSV,DSV,Industrials,Equity,30’905’971.97,0.29,30’905’971.97,156’740.00,197.18,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,DSV.CO
+PRX,PROSUS NV CLASS N,Consumer Discretionary,Equity,30’395’027.56,0.28,30’395’027.56,995’416.00,30.54,Netherlands,Euronext Amsterdam,EUR,PRX.AS
+HLN,HALEON PLC,Health Care,Equity,29’802’924.58,0.28,29’802’924.58,6’880’616.00,4.33,United Kingdom,London Stock Exchange,GBP,HLN.L
+UCB,UCB SA,Health Care,Equity,29’304’948.00,0.27,29’304’948.00,96’716.00,303.00,Belgium,Nyse Euronext - Euronext Brussels,EUR,UCB.BR
+SGO,COMPAGNIE DE SAINT GOBAIN SA,Industrials,Equity,29’010’901.00,0.27,29’010’901.00,387’950.00,74.78,France,Nyse Euronext - Euronext Paris,EUR,SGO.PA
+ASSA B,ASSA ABLOY B,Industrials,Equity,28’400’652.05,0.26,28’400’652.05,783’253.00,36.26,Sweden,Nasdaq Omx Nordic,SEK,ASSA-B.ST
+RHM,RHEINMETALL AG,Industrials,Equity,28’041’194.40,0.26,28’041’194.40,36’636.00,765.40,Germany,Xetra,EUR,RHM.DE
+LR,LEGRAND SA,Industrials,Equity,28’014’501.90,0.26,28’014’501.90,207’438.00,135.05,France,Nyse Euronext - Euronext Paris,EUR,LR.PA
+ALC,ALCON AG,Health Care,Equity,27’367’478.56,0.25,27’367’478.56,394’996.00,69.29,Switzerland,SIX Swiss Exchange,CHF,ALC.SW
+GIVN,GIVAUDAN SA,Materials,Equity,27’336’246.02,0.25,27’336’246.02,6’035.00,4’529.61,Switzerland,SIX Swiss Exchange,CHF,GIVN.SW
+GMAB,GENMAB,Health Care,Equity,27’119’568.85,0.25,27’119’568.85,49’023.00,553.20,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,GMAB.CO
+SIKA,SIKA AG,Materials,Equity,27’047’556.87,0.25,27’047’556.87,127’267.00,212.53,Switzerland,SIX Swiss Exchange,CHF,SIKA.SW
+SWED A,SWEDBANK,Financials,Equity,26’753’265.72,0.25,26’753’265.72,730’629.00,36.62,Sweden,Nasdaq Omx Nordic,SEK,SWED-A.ST
+EXPN,EXPERIAN PLC,Industrials,Equity,26’437’235.93,0.25,26’437’235.93,703’196.00,37.60,United Kingdom,London Stock Exchange,GBP,EXPN.L
+PRY,PRYSMIAN,Industrials,Equity,26’242’644.00,0.24,26’242’644.00,235’995.00,111.20,Italy,Borsa Italiana,EUR,PRY.MI
+EBS,ERSTE GROUP BANK AG,Financials,Equity,25’898’924.10,0.24,25’898’924.10,235’659.00,109.90,Austria,Wiener Boerse Ag,EUR,EBS.VI
+IMB,IMPERIAL BRANDS PLC,Consumer Staples,Equity,25’742’635.55,0.24,25’742’635.55,601’480.00,42.80,United Kingdom,London Stock Exchange,GBP,IMB.L
+SAND,SANDVIK,Industrials,Equity,25’712’217.25,0.24,25’712’217.25,833’619.00,30.84,Sweden,Nasdaq Omx Nordic,SEK,SAND.ST
+ASM,ASM INTERNATIONAL NV,Information Technology,Equity,25’650’807.00,0.24,25’650’807.00,38’689.00,663.00,Netherlands,Euronext Amsterdam,EUR,ASM.AS
+DANSKE,DANSKE BANK,Financials,Equity,24’939’660.91,0.23,24’939’660.91,502’754.00,49.61,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,DANSKE.CO
+REP,REPSOL,Energy,Equity,24’680’151.37,0.23,24’680’151.37,851’921.00,28.97,Spain,Bolsa De Madrid,EUR,REP.MC
+ADS,ADIDAS N AG,Consumer Discretionary,Equity,24’489’682.35,0.23,24’489’682.35,143’089.00,171.15,Germany,Xetra,EUR,ADS.DE
+AD,KONINKLIJKE AHOLD DELHAIZE,Consumer Staples,Equity,24’349’642.20,0.23,24’349’642.20,693’722.00,35.10,Netherlands,Euronext Amsterdam,EUR,AD.AS
+III,3I GROUP FUND PLC,Financials,Equity,24’079’122.09,0.22,24’079’122.09,750’009.00,32.10,United Kingdom,London Stock Exchange,GBP,III.L
+ORA,ORANGE SA,Communication,Equity,24’079’454.58,0.22,24’079’454.58,1’608’514.00,14.97,France,Nyse Euronext - Euronext Paris,EUR,ORA.PA
+SLHN,SWISS LIFE HOLDING AG,Financials,Equity,23’352’295.95,0.22,23’352’295.95,22’082.00,1’057.52,Switzerland,SIX Swiss Exchange,CHF,SLHN.SW
+PRU,PRUDENTIAL PLC,Financials,Equity,23’017’579.22,0.21,23’017’579.22,1’990’026.00,11.57,United Kingdom,London Stock Exchange,GBP,PRU.L
+VOD,VODAFONE GROUP PLC,Communication,Equity,22’896’567.19,0.21,22’896’567.19,18’068’903.00,1.27,United Kingdom,London Stock Exchange,GBP,VOD.L
+SEB A,SKANDINAVISKA ENSKILDA BANKEN,Financials,Equity,22’480’232.07,0.21,22’480’232.07,1’194’114.00,18.83,Sweden,Nasdaq Omx Nordic,SEK,SEB-A.ST
+FER,FERROVIAL NV,Industrials,Equity,21’895’563.36,0.2,21’895’563.36,378’554.00,57.84,Spain,Bolsa De Madrid,EUR,FER.MC
+ERIC B,ERICSSON B,Information Technology,Equity,21’836’637.05,0.2,21’836’637.05,2’269’306.00,9.62,Sweden,Nasdaq Omx Nordic,SEK,ERIC-B.ST
+AMS,AMADEUS IT GROUP,Consumer Discretionary,Equity,21’534’562.46,0.2,21’534’562.46,341’927.00,62.98,Spain,Bolsa De Madrid,EUR,AMS.MC
+STMMI,STMICROELECTRONICS,Information Technology,Equity,21’464’316.42,0.2,21’464’316.42,520’284.00,41.26,France,Borsa Italiana,EUR,STMMI.MI
+AV.,AVIVA PLC,Financials,Equity,21’336’981.75,0.2,21’336’981.75,2’359’216.00,9.04,United Kingdom,London Stock Exchange,GBP,AV.L
+MBG,MERCEDES-BENZ GROUP N AG,Consumer Discretionary,Equity,21’313’686.35,0.2,21’313’686.35,572’410.00,37.23,Germany,Xetra,EUR,MBG.DE
+ADYEN,ADYEN,Financials,Equity,20’975’766.60,0.2,20’975’766.60,24’989.00,839.40,Netherlands,Euronext Amsterdam,EUR,ADYEN.AS
+ABN,ABN AMRO BANK NV,Financials,Equity,20’195’015.85,0.19,20’195’015.85,507’285.00,39.81,Netherlands,Euronext Amsterdam,EUR,ABN.AS
+SAMPO,SAMPO CLASS A,Financials,Equity,20’170’917.26,0.19,20’170’917.26,1’976’572.00,10.21,Finland,Nasdaq Omx Helsinki Ltd.,EUR,SAMPO.HE
+KBC,KBC GROEP,Financials,Equity,19’635’477.20,0.18,19’635’477.20,176’024.00,111.55,Belgium,Nyse Euronext - Euronext Brussels,EUR,KBC.BR
+HO,THALES SA,Industrials,Equity,19’591’092.30,0.18,19’591’092.30,75’729.00,258.70,France,Nyse Euronext - Euronext Paris,EUR,HO.PA
+EQNR,EQUINOR,Energy,Equity,19’582’836.44,0.18,19’582’836.44,529’928.00,36.95,Norway,Oslo Bors Asa,NOK,EQNR.OL
+DNB,DNB BANK,Financials,Equity,19’569’421.66,0.18,19’569’421.66,641’823.00,30.49,Norway,Oslo Bors Asa,NOK,DNB.OL
+MT,ARCELORMITTAL SA,Materials,Equity,19’548’922.88,0.18,19’548’922.88,343’808.00,56.86,France,Euronext Amsterdam,EUR,MT.AS
+PUB,PUBLICIS GROUPE,Communication,Equity,19’384’663.55,0.18,19’384’663.55,187’201.00,103.55,France,Nyse Euronext - Euronext Paris,EUR,PUB.PA
+VWS,VESTAS WIND SYSTEMS,Industrials,Equity,19’297’452.46,0.18,19’297’452.46,780’977.00,24.71,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,VWS.CO
+HEIA,HEINEKEN NV,Consumer Staples,Equity,19’092’539.20,0.18,19’092’539.20,220’570.00,86.56,Netherlands,Euronext Amsterdam,EUR,HEIA.AS
+BMPS,BANCA MONTE DEI PASCHI DI SIENA SP,Financials,Equity,18’982’742.40,0.18,18’982’742.40,1’741’536.00,10.90,Italy,Borsa Italiana,EUR,BMPS.MI
+IHG,INTERCONTINENTAL HOTELS GROUP PLC,Consumer Discretionary,Equity,18’952’975.95,0.18,18’952’975.95,113’320.00,167.25,United Kingdom,London Stock Exchange,USD,IHG.L
+KNEBV,KONE,Industrials,Equity,18’927’671.76,0.18,18’927’671.76,310’188.00,61.02,Finland,Nasdaq Omx Helsinki Ltd.,EUR,KNEBV.HE
+VIE,VEOLIA ENVIRON. SA,Utilities,Equity,18’793’435.43,0.17,18’793’435.43,527’461.00,35.63,France,Nyse Euronext - Euronext Paris,EUR,VIE.PA
+DTG,DAIMLER TRUCK HOLDING E AG,Industrials,Equity,18’506’195.25,0.17,18’506’195.25,404’507.00,45.75,Germany,Xetra,EUR,DTG.DE
+EQT,EQT,Financials,Equity,18’324’540.67,0.17,18’324’540.67,667’689.00,27.44,Sweden,Nasdaq Omx Nordic,SEK,EQT.ST
+HEI,HEIDELBERG MATERIALS AG,Materials,Equity,18’116’545.35,0.17,18’116’545.35,97’637.00,185.55,Germany,Xetra,EUR,HEI.DE
+A5G,AIB GROUP PLC,Financials,Equity,17’782’105.92,0.17,17’782’105.92,1’610’698.00,11.04,Ireland,Irish Stock Exchange - All Market,EUR,A5G.IR
+ML,MICHELIN,Consumer Discretionary,Equity,17’490’557.00,0.16,17’490’557.00,543’185.00,32.20,France,Nyse Euronext - Euronext Paris,EUR,ML.PA
+GEBN,GEBERIT AG,Industrials,Equity,17’265’252.05,0.16,17’265’252.05,27’121.00,636.60,Switzerland,SIX Swiss Exchange,CHF,GEBN.SW
+PKO,POWSZECHNA KASA OSZCZEDNOSCI BANK,Financials,Equity,17’208’245.92,0.16,17’208’245.92,678’462.00,25.36,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,PKO.WA
+SHB A,SVENSKA HANDELSBANKEN-A SHS,Financials,Equity,17’170’000.46,0.16,17’170’000.46,1’207’284.00,14.22,Sweden,Nasdaq Omx Nordic,SEK,SHB-A.ST
+NXT,NEXT PLC,Consumer Discretionary,Equity,17’065’271.17,0.16,17’065’271.17,90’523.00,188.52,United Kingdom,London Stock Exchange,GBP,NXT.L
+LDO,LEONARDO FINMECCANICA SPA,Industrials,Equity,17’023’506.50,0.16,17’023’506.50,307’450.00,55.37,Italy,Borsa Italiana,EUR,LDO.MI
+PHIA,KONINKLIJKE PHILIPS,Health Care,Equity,16’996’539.48,0.16,16’996’539.48,622’812.00,27.29,Netherlands,Euronext Amsterdam,EUR,PHIA.AS
+FRE,FRESENIUS N,Health Care,Equity,16’759’587.30,0.16,16’759’587.30,320’451.00,52.30,Germany,Xetra,EUR,FRE.DE
+AENA,AENA SME SA,Industrials,Equity,16’689’029.24,0.16,16’689’029.24,588’886.00,28.34,Spain,Bolsa De Madrid,EUR,AENA.MC
+NSIS B,NOVOZYMES B,Materials,Equity,16’620’715.37,0.15,16’620’715.37,273’157.00,60.85,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,NSIS-B.CO
+HEXA B,HEXAGON CLASS B,Information Technology,Equity,16’618’859.31,0.15,16’618’859.31,1’673’530.00,9.93,Sweden,Nasdaq Omx Nordic,SEK,HEXA-B.ST
+CAP,CAPGEMINI,Information Technology,Equity,16’473’762.00,0.15,16’473’762.00,134’370.00,122.60,France,Nyse Euronext - Euronext Paris,EUR,CAP.PA
+WKL,WOLTERS KLUWER,Industrials,Equity,16’328’877.50,0.15,16’328’877.50,184’925.00,88.30,Netherlands,Euronext Amsterdam,EUR,WKL.AS
+NN,NN GROUP,Financials,Equity,16’215’425.64,0.15,16’215’425.64,201’534.00,80.46,Netherlands,Euronext Amsterdam,EUR,NN.AS
+MRK,MERCK,Health Care,Equity,16’133’972.20,0.15,16’133’972.20,102’503.00,157.40,Germany,Xetra,EUR,MRK.DE
+RYA,RYANAIR HOLDINGS PLC,Industrials,Equity,16’118’769.80,0.15,16’118’769.80,639’380.00,25.21,Ireland,Irish Stock Exchange - All Market,EUR,RYA.IR
+SAAB B,SAAB CLASS B,Industrials,Equity,16’083’293.48,0.15,16’083’293.48,266’501.00,60.35,Sweden,Nasdaq Omx Nordic,SEK,SAAB-B.ST
+DSFIR,DSM FIRMENICH AG,Materials,Equity,15’614’045.25,0.15,15’614’045.25,139’723.00,111.75,Netherlands,Euronext Amsterdam,EUR,DSFIR.AS
+SGSN,SGS SA,Industrials,Equity,15’247’822.05,0.14,15’247’822.05,135’201.00,112.78,Switzerland,SIX Swiss Exchange,CHF,SGSN.SW
+HBAN,HELVETIA BALOISE HOLDING N AG,Financials,Equity,15’011’112.46,0.14,15’011’112.46,61’325.00,244.78,Switzerland,SIX Swiss Exchange,CHF,HBAN.SW
+UMG,UNIVERSAL MUSIC GROUP,Communication,Equity,15’004’365.74,0.14,15’004’365.74,867’806.00,17.29,Netherlands,Euronext Amsterdam,EUR,UMG.AS
+SCMN,SWISSCOM AG,Communication,Equity,14’899’639.98,0.14,14’899’639.98,20’236.00,736.29,Switzerland,SIX Swiss Exchange,CHF,SCMN.SW
+BPE,BPER BANCA,Financials,Equity,14’682’601.75,0.14,14’682’601.75,1’186’377.00,12.38,Italy,Borsa Italiana,EUR,BPE.MI
+LGEN,LEGAL AND GENERAL GROUP PLC,Financials,Equity,14’673’899.01,0.14,14’673’899.01,4’074’572.00,3.60,United Kingdom,London Stock Exchange,GBP,LGEN.L
+BMW,BMW,Consumer Discretionary,Equity,14’592’503.16,0.14,14’592’503.16,258’183.00,56.52,Germany,Xetra,EUR,BMW.DE
+PST,POSTE ITALIANE,Financials,Equity,14’583’722.34,0.14,14’583’722.34,604’131.00,24.14,Italy,Borsa Italiana,EUR,PST.MI
+MTX,MTU AERO ENGINES HOLDING AG,Industrials,Equity,14’367’063.20,0.13,14’367’063.20,41’692.00,344.60,Germany,Xetra,EUR,MTX.DE
+ACS,ACS ACTIVIDADES DE CONSTRUCCION Y,Industrials,Equity,14’169’567.90,0.13,14’169’567.90,161’201.00,87.90,Spain,Bolsa De Madrid,EUR,ACS.MC
+HNR1,HANNOVER RUECK,Financials,Equity,13’972’067.20,0.13,13’972’067.20,47’981.00,291.20,Germany,Xetra,EUR,HNR1.DE
+BIRG,BANK OF IRELAND GROUP PLC,Financials,Equity,13’851’682.24,0.13,13’851’682.24,743’116.00,18.64,Ireland,Irish Stock Exchange - All Market,EUR,BIRG.IR
+ACA,CREDIT AGRICOLE SA,Financials,Equity,13’676’211.40,0.13,13’676’211.40,865’583.00,15.80,France,Nyse Euronext - Euronext Paris,EUR,ACA.PA
+DSY,DASSAULT SYSTEMES,Information Technology,Equity,13’350’461.02,0.12,13’350’461.02,576’943.00,23.14,France,Nyse Euronext - Euronext Paris,EUR,DSY.PA
+HLMA,HALMA PLC,Information Technology,Equity,13’263’060.93,0.12,13’263’060.93,297’078.00,44.64,United Kingdom,London Stock Exchange,GBP,HLMA.L
+SAB,BANCO DE SABADELL,Financials,Equity,13’255’558.32,0.12,13’255’558.32,3’744’508.00,3.54,Spain,Bolsa De Madrid,EUR,SAB.MC
+KRZ,KERRY GROUP PLC,Consumer Staples,Equity,13’168’808.80,0.12,13’168’808.80,123’767.00,106.40,Ireland,Irish Stock Exchange - All Market,EUR,KRZ.IR
+KPN,KONINKLIJKE KPN NV,Communication,Equity,12’944’351.84,0.12,12’944’351.84,2’952’635.00,4.38,Netherlands,Euronext Amsterdam,EUR,KPN.AS
+SOON,SONOVA HOLDING AG,Health Care,Equity,12’859’175.44,0.12,12’859’175.44,39’523.00,325.36,Switzerland,SIX Swiss Exchange,CHF,SOON.SW
+PKN,ORLEN,Energy,Equity,12’792’237.73,0.12,12’792’237.73,453’975.00,28.18,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,PKN.WA
+SHL,SIEMENS HEALTHINEERS AG,Health Care,Equity,12’736’835.87,0.12,12’736’835.87,291’661.00,43.67,Germany,Xetra,EUR,SHL.DE
+ALE,ALLEGRO SA,Consumer Discretionary,Equity,12’519’458.77,0.12,12’519’458.77,798’263.00,15.68,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,ALE.WA
+KOG,KONGSBERG GRUPPEN,Industrials,Equity,12’487’841.10,0.12,12’487’841.10,346’360.00,36.05,Norway,Oslo Bors Asa,NOK,KOG.OL
+BT.A,BT GROUP PLC,Communication,Equity,12’236’295.72,0.11,12’236’295.72,4’995’949.00,2.45,United Kingdom,London Stock Exchange,GBP,BT.A.L
+NTGY,NATURGY ENERGY GROUP SA,Utilities,Equity,12’215’201.20,0.11,12’215’201.20,386’557.00,31.60,Spain,Bolsa De Madrid,EUR,NTGY.MC
+PGHN,PARTNERS GROUP HOLDING AG,Financials,Equity,12’189’081.46,0.11,12’189’081.46,17’799.00,684.82,Switzerland,SIX Swiss Exchange,CHF,PGHN.SW
+EDP,EDP ENERGIAS DE PORTUGAL,Utilities,Equity,12’025’643.16,0.11,12’025’643.16,2’330’551.00,5.16,Portugal,Nyse Euronext - Euronext Lisbon,EUR,EDP.LS
+VACN,VAT GROUP AG,Industrials,Equity,11’720’857.94,0.11,11’720’857.94,21’440.00,546.68,Switzerland,SIX Swiss Exchange,CHF,VACN.SW
+KRX,KINGSPAN GROUP PLC,Industrials,Equity,11’519’735.50,0.11,11’519’735.50,124’202.00,92.75,Ireland,Irish Stock Exchange - All Market,EUR,KRX.IR
+ESSITY B,ESSITY CLASS B,Consumer Staples,Equity,11’485’702.25,0.11,11’485’702.25,442’833.00,25.94,Sweden,Nasdaq Omx Nordic,SEK,ESSITY-B.ST
+STMN,STRAUMANN HOLDING AG,Health Care,Equity,11’454’314.18,0.11,11’454’314.18,94’300.00,121.47,Switzerland,SIX Swiss Exchange,CHF,STMN.SW
+ALFA,ALFA LAVAL,Industrials,Equity,11’277’724.68,0.1,11’277’724.68,224’912.00,50.14,Sweden,Nasdaq Omx Nordic,SEK,ALFA.ST
+UU.,UNITED UTILITIES GROUP PLC,Utilities,Equity,11’162’671.13,0.1,11’162’671.13,581’585.00,19.19,United Kingdom,London Stock Exchange,GBP,UU.L
+ETE,NATIONAL BANK OF GREECE,Financials,Equity,11’039’732.45,0.1,11’039’732.45,655’177.00,16.85,Greece,Athens Exchange S.A. Cash Market,EUR,ETE.AT
+EPI A,EPIROC CLASS A,Industrials,Equity,10’885’446.16,0.1,10’885’446.16,500’837.00,21.73,Sweden,Nasdaq Omx Nordic,SEK,EPI-A.ST
+SGRO,SEGRO REIT PLC,Real Estate,Equity,10’864’948.54,0.1,10’864’948.54,974’708.00,11.15,United Kingdom,London Stock Exchange,GBP,SGRO.L
+INF,INFORMA PLC,Communication,Equity,10’846’952.73,0.1,10’846’952.73,1’022’353.00,10.61,United Kingdom,London Stock Exchange,GBP,INF.L
+BAER,JULIUS BAER GRUPPE AG,Financials,Equity,10’790’119.16,0.1,10’790’119.16,159’946.00,67.46,Switzerland,SIX Swiss Exchange,CHF,BAER.SW
+HEN3,HENKEL & KGAA PREF AG,Consumer Staples,Equity,10’765’738.92,0.1,10’765’738.92,120’207.00,89.56,Germany,Xetra,EUR,HEN3.DE
+TRN,TERNA RETE ELETTRICA NAZIONALE,Utilities,Equity,10’762’574.14,0.1,10’762’574.14,1’120’168.00,9.61,Italy,Borsa Italiana,EUR,TRN.MI
+RI,PERNOD RICARD SA,Consumer Staples,Equity,10’661’497.50,0.1,10’661’497.50,152’525.00,69.90,France,Nyse Euronext - Euronext Paris,EUR,RI.PA
+ANTO,ANTOFAGASTA PLC,Materials,Equity,10’592’624.40,0.1,10’592’624.40,299’109.00,35.41,United Kingdom,London Stock Exchange,GBP,ANTO.L
+BAMI,BANCO BPM,Financials,Equity,10’510’461.90,0.1,10’510’461.90,767’187.00,13.70,Italy,Borsa Italiana,EUR,BAMI.MI
+ENX,EURONEXT NV,Financials,Equity,10’508’516.20,0.1,10’508’516.20,60’778.00,172.90,France,Nyse Euronext - Euronext Paris,EUR,ENX.PA
+TEF,TELEFONICA SA,Communication,Equity,10’429’930.13,0.1,10’429’930.13,3’105’070.00,3.36,Spain,Bolsa De Madrid,EUR,TEF.MC
+ELE,ENDESA SA,Utilities,Equity,10’410’482.88,0.1,10’410’482.88,234’576.00,44.38,Spain,Bolsa De Madrid,EUR,ELE.MC
+KNIN,KUEHNE UND NAGEL INTERNATIONAL AG,Industrials,Equity,10’293’720.33,0.1,10’293’720.33,41’775.00,246.41,Switzerland,SIX Swiss Exchange,CHF,KNIN.SW
+VOW3,VOLKSWAGEN NON-VOTING PREF AG,Consumer Discretionary,Equity,10’263’389.60,0.1,10’263’389.60,158’876.00,64.60,Germany,Xetra,EUR,VOW3.DE
+ADM,ADMIRAL GROUP PLC,Financials,Equity,10’234’462.20,0.1,10’234’462.20,213’958.00,47.83,United Kingdom,London Stock Exchange,GBP,ADM.L
+LOGN,LOGITECH INTERNATIONAL,Information Technology,Equity,10’208’817.86,0.09,10’208’817.86,111’302.00,91.72,Switzerland,SIX Swiss Exchange,CHF,LOGN.SW
+SY1,SYMRISE AG,Materials,Equity,10’188’143.14,0.09,10’188’143.14,103’517.00,98.42,Germany,Xetra,EUR,SY1.DE
+FBK,FINECOBANK BANCA FINECO,Financials,Equity,10’154’716.00,0.09,10’154’716.00,476’300.00,21.32,Italy,Borsa Italiana,EUR,FBK.MI
+SCHP,SCHINDLER HOLDING PAR AG,Industrials,Equity,10’128’180.10,0.09,10’128’180.10,31’067.00,326.01,Switzerland,SIX Swiss Exchange,CHF,SCHP.SW
+CBK,COMMERZBANK AG,Financials,Equity,10’092’974.19,0.09,10’092’974.19,314’717.00,32.07,Germany,Xetra,EUR,CBK.DE
+EN,BOUYGUES SA,Industrials,Equity,10’038’729.96,0.09,10’038’729.96,222’687.00,45.08,France,Nyse Euronext - Euronext Paris,EUR,EN.PA
+VNA,VONOVIA SE,Real Estate,Equity,10’019’452.96,0.09,10’019’452.96,557’876.00,17.96,Germany,Xetra,EUR,VNA.DE
+BOL,BOLIDEN,Materials,Equity,9’960’923.22,0.09,9’960’923.22,221’952.00,44.88,Sweden,Nasdaq Omx Nordic,SEK,BOL.ST
+WRT1V,WARTSILA,Industrials,Equity,9’955’993.50,0.09,9’955’993.50,377’550.00,26.37,Finland,Nasdaq Omx Helsinki Ltd.,EUR,WRT1V.HE
+SRG,SNAM,Utilities,Equity,9’844’558.92,0.09,9’844’558.92,1’583’745.00,6.22,Italy,Borsa Italiana,EUR,SRG.MI
+IAG,INTERNATIONAL AIRLINES GROUP,Industrials,Equity,9’764’779.63,0.09,9’764’779.63,1’791’717.00,5.45,Spain,London Stock Exchange,GBP,IAG.L
+CLNX,CELLNEX TELECOM,Communication,Equity,9’718’870.14,0.09,9’718’870.14,379’347.00,25.62,Spain,Bolsa De Madrid,EUR,CLNX.MC
+CARL B,CARLSBERG AS CL B,Consumer Staples,Equity,9’658’164.70,0.09,9’658’164.70,72’435.00,133.34,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,CARL-B.CO
+KER,KERING SA,Consumer Discretionary,Equity,9’625’849.16,0.09,9’625’849.16,54’986.00,175.06,France,Nyse Euronext - Euronext Paris,EUR,KER.PA
+SN.,SMITH AND NEPHEW PLC,Health Care,Equity,9’609’027.57,0.09,9’609’027.57,676’676.00,14.20,United Kingdom,London Stock Exchange,GBP,SN.L
+SGE,THE SAGE GROUP,Information Technology,Equity,9’453’668.21,0.09,9’453’668.21,696’611.00,13.57,United Kingdom,London Stock Exchange,GBP,SGE.L
+BG,BAWAG GROUP AG,Financials,Equity,9’426’609.30,0.09,9’426’609.30,60’311.00,156.30,Austria,Wiener Boerse Ag,EUR,BG.VI
+UNI,UNIPOL ASSICURAZIONI SPA,Financials,Equity,9’384’714.80,0.09,9’384’714.80,365’164.00,25.70,Italy,Borsa Italiana,EUR,UNI.MI
+AGS,AGEAS,Financials,Equity,9’327’262.50,0.09,9’327’262.50,121’925.00,76.50,Belgium,Nyse Euronext - Euronext Brussels,EUR,AGS.BR
+ASRNL,ASR NEDERLAND,Financials,Equity,9’242’888.60,0.09,9’242’888.60,113’549.00,81.40,Netherlands,Euronext Amsterdam,EUR,ASRNL.AS
+BVI,BUREAU VERITAS SA,Industrials,Equity,9’216’356.94,0.09,9’216’356.94,282’537.00,32.62,France,Nyse Euronext - Euronext Paris,EUR,BVI.PA
+ORNBV,ORION CLASS B,Health Care,Equity,9’207’413.60,0.09,9’207’413.60,87’857.00,104.80,Finland,Nasdaq Omx Helsinki Ltd.,EUR,ORNBV.HE
+EUROB,EUROBANK SA,Financials,Equity,9’165’976.20,0.09,9’165’976.20,1’889’892.00,4.85,Greece,Athens Exchange S.A. Cash Market,EUR,EUROB.AT
+SPSN,SWISS PRIME SITE AG,Real Estate,Equity,9’107’858.67,0.08,9’107’858.67,63’201.00,144.11,Switzerland,SIX Swiss Exchange,CHF,SPSN.SW
+DPLM,DIPLOMA PLC,Industrials,Equity,9’091’784.00,0.08,9’091’784.00,104’676.00,86.86,United Kingdom,London Stock Exchange,GBP,DPLM.L
+BNZL,BUNZL,Industrials,Equity,9’003’092.57,0.08,9’003’092.57,253’538.00,35.51,United Kingdom,London Stock Exchange,GBP,BNZL.L
+SOBI,SWEDISH ORPHAN BIOVITRUM,Health Care,Equity,8’948’260.09,0.08,8’948’260.09,188’165.00,47.56,Sweden,Nasdaq Omx Nordic,SEK,SOBI.ST
+RTO,RENTOKIL INITIAL PLC,Industrials,Equity,8’907’626.93,0.08,8’907’626.93,1’931’920.00,4.61,United Kingdom,London Stock Exchange,GBP,RTO.L
+MKS,MARKS AND SPENCER GROUP PLC,Consumer Staples,Equity,8’855’150.05,0.08,8’855’150.05,1’667’357.00,5.31,United Kingdom,London Stock Exchange,GBP,MKS.L
+ITRK,INTERTEK GROUP PLC,Industrials,Equity,8’846’063.74,0.08,8’846’063.74,124’853.00,70.85,United Kingdom,London Stock Exchange,GBP,ITRK.L
+AKZA,AKZO NOBEL NV,Materials,Equity,8’827’789.92,0.08,8’827’789.92,132’311.00,66.72,Netherlands,Euronext Amsterdam,EUR,AKZA.AS
+CCH,COCA COLA HBC AG,Consumer Staples,Equity,8’810’972.27,0.08,8’810’972.27,165’829.00,53.13,United Kingdom,London Stock Exchange,GBP,CCH.L
+URW,UNIBAIL RODAMCO WE STAPLED UNITS,Real Estate,Equity,8’718’047.52,0.08,8’718’047.52,92’118.00,94.64,France,Nyse Euronext - Euronext Paris,EUR,URW.PA
+UPM,UPM-KYMMENE,Materials,Equity,8’705’821.64,0.08,8’705’821.64,408’916.00,21.29,Finland,Nasdaq Omx Helsinki Ltd.,EUR,UPM.HE
+BESI,BE SEMICONDUCTOR INDUSTRIES NV,Information Technology,Equity,8’588’410.60,0.08,8’588’410.60,58’564.00,146.65,Netherlands,Euronext Amsterdam,EUR,BESI.AS
+SVT,SEVERN TRENT PLC,Utilities,Equity,8’516’355.01,0.08,8’516’355.01,213’199.00,39.95,United Kingdom,London Stock Exchange,GBP,SVT.L
+FGR,EIFFAGE SA,Industrials,Equity,8’453’328.75,0.08,8’453’328.75,75’645.00,111.75,France,Nyse Euronext - Euronext Paris,EUR,FGR.PA
+G1A,GEA GROUP AG,Industrials,Equity,8’283’743.10,0.08,8’283’743.10,115’614.00,71.65,Germany,Xetra,EUR,G1A.DE
+TELIA,TELIA COMPANY,Communication,Equity,8’255’446.45,0.08,8’255’446.45,1’835’123.00,4.50,Sweden,Nasdaq Omx Nordic,SEK,TELIA.ST
+PEO,BANK PEKAO SA,Financials,Equity,8’237’387.86,0.08,8’237’387.86,143’629.00,57.35,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,PEO.WA
+FORTUM,FORTUM,Utilities,Equity,8’219’781.62,0.08,8’219’781.62,353’387.00,23.26,Finland,Nasdaq Omx Helsinki Ltd.,EUR,FORTUM.HE
+SKA B,SKANSKA B,Industrials,Equity,8’208’266.36,0.08,8’208’266.36,287’944.00,28.51,Sweden,Nasdaq Omx Nordic,SEK,SKA-B.ST
+NESTE,NESTE,Energy,Equity,8’187’652.29,0.08,8’187’652.29,331’887.00,24.67,Finland,Nasdaq Omx Helsinki Ltd.,EUR,NESTE.HE
+ERF,EUROFINS SCIENTIFIC,Health Care,Equity,8’074’854.16,0.08,8’074’854.16,90’242.00,89.48,France,Nyse Euronext - Euronext Paris,EUR,ERF.PA
+TPEIR,PIRAEUS BANK,Financials,Equity,8’054’316.99,0.07,8’054’316.99,829’316.00,9.71,Greece,Athens Exchange S.A. Cash Market,EUR,TPEIR.AT
+MAERSK B,A P MOLLER MAERSK B,Industrials,Equity,8’029’382.21,0.07,8’029’382.21,2’837.00,2’830.24,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,MAERSK-B.CO
+OMV,OMV,Energy,Equity,7’993’560.00,0.07,7’993’560.00,114’850.00,69.60,Austria,Wiener Boerse Ag,EUR,OMV.VI
+AC,ACCOR SA,Consumer Discretionary,Equity,7’934’949.00,0.07,7’934’949.00,160’302.00,49.50,France,Nyse Euronext - Euronext Paris,EUR,AC.PA
+METSO,METSO CORPORATION,Industrials,Equity,7’848’782.62,0.07,7’848’782.62,514’337.00,15.26,Finland,Nasdaq Omx Helsinki Ltd.,EUR,METSO.HE
+AGN,AEGON,Financials,Equity,7’739’157.73,0.07,7’739’157.73,970’549.00,7.97,Netherlands,Euronext Amsterdam,EUR,AGN.AS
+BCP,BANCO COMERCIAL PORTUGUES SA,Financials,Equity,7’723’376.28,0.07,7’723’376.28,7’121’601.00,1.08,Portugal,Nyse Euronext - Euronext Lisbon,EUR,BCP.LS
+COLO B,COLOPLAST B,Health Care,Equity,7’637’682.97,0.07,7’637’682.97,117’415.00,65.05,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,COLO-B.CO
+SMIN,SMITHS GROUP PLC,Industrials,Equity,7’614’949.22,0.07,7’614’949.22,227’422.00,33.48,United Kingdom,London Stock Exchange,GBP,SMIN.L
+PNDORA,PANDORA,Consumer Discretionary,Equity,7’545’424.32,0.07,7’545’424.32,61’196.00,123.30,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,PNDORA.CO
+PSON,PEARSON PLC,Consumer Discretionary,Equity,7’462’371.10,0.07,7’462’371.10,493’235.00,15.13,United Kingdom,London Stock Exchange,GBP,PSON.L
+ORSTED,ORSTED A/S,Utilities,Equity,7’425’657.78,0.07,7’425’657.78,372’173.00,19.95,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ORSTED.CO
+HEIO,HEINEKEN HOLDING NV,Consumer Staples,Equity,7’403’063.25,0.07,7’403’063.25,89’463.00,82.75,Netherlands,Euronext Amsterdam,EUR,HEIO.AS
+EDV,ENDEAVOUR MINING,Materials,Equity,7’306’290.37,0.07,7’306’290.37,169’856.00,43.01,United Kingdom,London Stock Exchange,GBP,EDV.L
+AKRBP,AKER BP,Energy,Equity,7’301’067.96,0.07,7’301’067.96,242’585.00,30.10,Norway,Oslo Bors Asa,NOK,AKRBP.OL
+QIA,QIAGEN,Health Care,Equity,7’274’747.97,0.07,7’274’747.97,160’839.00,45.23,Germany,Deutsche Boerse Xetra,EUR,QIA.DE
+MOWI,MOWI,Consumer Staples,Equity,7’256’829.80,0.07,7’256’829.80,339’782.00,21.36,Norway,Oslo Bors Asa,NOK,MOWI.OL
+MICC,MAGNUM ICE CREAM,Consumer Staples,Equity,7’157’104.22,0.07,7’157’104.22,397’352.00,18.01,Netherlands,Euronext Amsterdam,EUR,MICC.AS
+IMI,IMI PLC,Industrials,Equity,7’104’518.83,0.07,7’104’518.83,201’022.00,35.34,United Kingdom,London Stock Exchange,GBP,IMI.L
+WISE,WISE PLC CLASS A,Financials,Equity,6’952’172.34,0.06,6’952’172.34,644’339.00,10.79,United Kingdom,London Stock Exchange,GBP,WISE.L
+CA,CARREFOUR SA,Consumer Staples,Equity,6’913’221.74,0.06,6’913’221.74,502’597.00,13.76,France,Nyse Euronext - Euronext Paris,EUR,CA.PA
+CNA,CENTRICA PLC,Utilities,Equity,6’891’760.47,0.06,6’891’760.47,3’701’648.00,1.86,United Kingdom,London Stock Exchange,GBP,CNA.L
+MONC,MONCLER,Consumer Discretionary,Equity,6’860’867.82,0.06,6’860’867.82,173’298.00,39.59,Italy,Borsa Italiana,EUR,MONC.MI
+LI,KLEPIERRE REIT SA,Real Estate,Equity,6’856’876.08,0.06,6’856’876.08,174’742.00,39.24,France,Nyse Euronext - Euronext Paris,EUR,LI.PA
+PZU,PZU SA,Financials,Equity,6’834’379.05,0.06,6’834’379.05,441’156.00,15.49,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,PZU.WA
+LISP,CHOCOLADEFABRIKEN LINDT & SPRUENGL,Consumer Staples,Equity,6’827’088.16,0.06,6’827’088.16,769.00,8’877.86,Switzerland,SIX Swiss Exchange,CHF,LISP.SW
+BKT,BANKINTER,Financials,Equity,6’612’167.25,0.06,6’612’167.25,495’479.00,13.35,Spain,Bolsa De Madrid,EUR,BKT.MC
+RXL,REXEL SA,Industrials,Equity,6’595’242.06,0.06,6’595’242.06,189’138.00,34.87,France,Nyse Euronext - Euronext Paris,EUR,RXL.PA
+TREL B,TRELLEBORG B,Industrials,Equity,6’584’362.01,0.06,6’584’362.01,152’474.00,43.18,Sweden,Nasdaq Omx Nordic,SEK,TREL-B.ST
 TEN,TENARIS SA,Energy,Equity,6’561’271.62,0.06,6’561’271.62,244’641.00,26.82,Italy,Borsa Italiana,EUR,TEN.MI
-TLX,TALANX AG,Financials,Equity,6’546’900.00,0.06,6’546’900.00,47’100.00,139.00,Germany,Xetra,EUR,TLX.DE
-TEL,TELENOR,Communication,Equity,6’524’362.08,0.06,6’524’362.08,518’208.00,12.59,Norway,Oslo Bors Asa,NOK,TEL.OL
-TREL B,TRELLEBORG B,Industrials,Equity,6’491’336.71,0.06,6’491’336.71,152’474.00,42.57,Sweden,Nasdaq Omx Nordic,SEK,TREL-B.ST
-HSX,HISCOX LTD,Financials,Equity,6’470’934.78,0.06,6’470’934.78,270’864.00,23.89,United Kingdom,London Stock Exchange,GBP,HSX.L
-BEAN,BELIMO N AG,Industrials,Equity,6’423’739.45,0.06,6’423’739.45,7’470.00,859.94,Switzerland,SIX Swiss Exchange,CHF,BEAN.SW
-RXL,REXEL SA,Industrials,Equity,6’402’321.30,0.06,6’402’321.30,189’138.00,33.85,France,Nyse Euronext - Euronext Paris,EUR,RXL.PA
-SECU B,SECURITAS B,Industrials,Equity,6’372’054.80,0.06,6’372’054.80,427’251.00,14.91,Sweden,Nasdaq Omx Nordic,SEK,SECU-B.ST
-EVO,EVOLUTION,Consumer Discretionary,Equity,6’365’687.88,0.06,6’365’687.88,82’074.00,77.56,Sweden,Nasdaq Omx Nordic,SEK,EVO.ST
-RBI,RAIFFEISEN BANK INTERNATIONAL AG,Financials,Equity,6’320’939.80,0.06,6’320’939.80,104’999.00,60.20,Austria,Wiener Boerse Ag,EUR,RBI.VI
-SPIE,SPIE SA,Industrials,Equity,6’304’592.14,0.06,6’304’592.14,132’061.00,47.74,France,Nyse Euronext - Euronext Paris,EUR,SPIE.PA
-SDLF,STANDARD LIFE PLC,Financials,Equity,6’282’067.79,0.06,6’282’067.79,590’248.00,10.64,United Kingdom,London Stock Exchange,GBP,SDLF.L
-CON,CONTINENTAL AG,Consumer Discretionary,Equity,6’282’109.28,0.06,6’282’109.28,87’788.00,71.56,Germany,Xetra,EUR,CON.DE
-STB,STOREBRAND,Financials,Equity,6’256’941.82,0.06,6’256’941.82,323’994.00,19.31,Norway,Oslo Bors Asa,NOK,STB.OL
-LPP,LPP SA,Consumer Discretionary,Equity,6’242’577.01,0.06,6’242’577.01,977.00,6’389.53,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,LPP.WA
-SUBC,SUBSEA,Energy,Equity,6’240’529.89,0.06,6’240’529.89,173’806.00,35.91,Norway,Oslo Bors Asa,NOK,SUBC.OL
-SRT3,SARTORIUS PREF AG,Health Care,Equity,6’209’755.70,0.06,6’209’755.70,20’651.00,300.70,Germany,Xetra,EUR,SRT3.DE
-TEL2 B,TELE2 B,Communication,Equity,6’191’077.21,0.06,6’191’077.21,426’736.00,14.51,Sweden,Nasdaq Omx Nordic,SEK,TEL2-B.ST
-MNG,M&G PLC,Financials,Equity,6’189’794.97,0.06,6’189’794.97,1’591’669.00,3.89,United Kingdom,London Stock Exchange,GBP,MNG.L
-FME,FRESENIUS MEDICAL CARE AG,Health Care,Equity,6’133’845.75,0.06,6’133’845.75,164’667.00,37.25,Germany,Xetra,EUR,FME.DE
-KGH,KGHM POLSKA MIEDZ SA,Materials,Equity,6’123’155.14,0.06,6’123’155.14,105’232.00,58.19,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,KGH.WA
-SKF B,SKF B,Industrials,Equity,6’111’672.02,0.06,6’111’672.02,263’269.00,23.21,Sweden,Nasdaq Omx Nordic,SEK,SKF-B.ST
-KGF,KINGFISHER PLC,Consumer Discretionary,Equity,6’105’800.84,0.06,6’105’800.84,1’393’373.00,4.38,United Kingdom,London Stock Exchange,GBP,KGF.L
-ADDT B,ADDTECH CLASS B,Industrials,Equity,6’018’870.41,0.06,6’018’870.41,197’761.00,30.44,Sweden,Nasdaq Omx Nordic,SEK,ADDT-B.ST
-INDU C,INDUSTRIVARDEN SERIES,Financials,Equity,6’016’475.07,0.06,6’016’475.07,128’204.00,46.93,Sweden,Nasdaq Omx Nordic,SEK,INDU-C.ST
-ORK,ORKLA,Consumer Staples,Equity,5’961’956.67,0.06,5’961’956.67,583’451.00,10.22,Norway,Oslo Bors Asa,NOK,ORK.OL
-EXO,EXOR NV,Financials,Equity,5’942’834.25,0.06,5’942’834.25,79’185.00,75.05,Netherlands,Euronext Amsterdam,EUR,EXO.AS
-GALP,GALP ENERGIA SGPS SA CLASS B,Energy,Equity,5’875’583.36,0.05,5’875’583.36,310’139.00,18.95,Portugal,Nyse Euronext - Euronext Lisbon,EUR,GALP.LS
-MRO,MELROSE INDUSTRIES PLC,Industrials,Equity,5’855’907.00,0.05,5’855’907.00,947’638.00,6.18,United Kingdom,London Stock Exchange,GBP,MRO.L
-WEIR,WEIR PLC,Industrials,Equity,5’783’359.59,0.05,5’783’359.59,211’398.00,27.36,United Kingdom,London Stock Exchange,GBP,WEIR.L
-GTT,GAZTRANSPORT & TECHNIGAZ SA,Energy,Equity,5’736’850.50,0.05,5’736’850.50,28’785.00,199.30,France,Nyse Euronext - Euronext Paris,EUR,GTT.PA
-BEI,BEIERSDORF AG,Consumer Staples,Equity,5’703’461.04,0.05,5’703’461.04,69’844.00,81.66,Germany,Xetra,EUR,BEI.DE
-ELI,ELIA GROUP SA,Utilities,Equity,5’700’431.30,0.05,5’700’431.30,41’099.00,138.70,Belgium,Nyse Euronext - Euronext Brussels,EUR,ELI.BR
-PSPN,PSP SWISS PROPERTY AG,Real Estate,Equity,5’623’954.69,0.05,5’623’954.69,34’808.00,161.57,Switzerland,SIX Swiss Exchange,CHF,PSPN.SW
-ACLN,ACCELLERON N AG,Industrials,Equity,5’615’854.02,0.05,5’615’854.02,75’334.00,74.55,Switzerland,SIX Swiss Exchange,CHF,ACLN.SW
-EBP,ERSTE BANK POLSKA SA,Financials,Equity,5’571’311.10,0.05,5’571’311.10,32’837.00,169.67,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,EBP.WA
-TRYG,TRYG,Financials,Equity,5’558’079.42,0.05,5’558’079.42,244’326.00,22.75,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,TRYG.CO
-SBRY,SAINSBURY(J) PLC,Consumer Staples,Equity,5’536’315.48,0.05,5’536’315.48,1’359’454.00,4.07,United Kingdom,London Stock Exchange,GBP,SBRY.L
-ALPHA,ALPHA BANK SA,Financials,Equity,5’502’204.18,0.05,5’502’204.18,1’224’617.00,4.49,Greece,Athens Exchange S.A. Cash Market,EUR,ALPHA.AT
-STLAM,STELLANTIS,Consumer Discretionary,Equity,5’490’080.11,0.05,5’490’080.11,1’610’939.00,3.41,Italy,Borsa Italiana,EUR,STLAM.MI
-BNR,BRENNTAG,Industrials,Equity,5’456’794.86,0.05,5’456’794.86,95’033.00,57.42,Germany,Xetra,EUR,BNR.DE
-BAB,BABCOCK INTERNATIONAL GROUP PLC,Industrials,Equity,5’446’903.18,0.05,5’446’903.18,394’565.00,13.80,United Kingdom,London Stock Exchange,GBP,BAB.L
-SPX,SPIRAX GROUP PLC,Industrials,Equity,5’433’109.24,0.05,5’433’109.24,58’958.00,92.15,United Kingdom,London Stock Exchange,GBP,SPX.L
-FRO,FRONTLINE PLC,Energy,Equity,5’429’009.31,0.05,5’429’009.31,120’875.00,44.91,Norway,Oslo Bors Asa,NOK,FRO.OL
-UHR,THE SWATCH GROUP AG,Consumer Discretionary,Equity,5’423’568.76,0.05,5’423’568.76,23’400.00,231.78,Switzerland,SIX Swiss Exchange,CHF,UHR.SW
-KESKOB,KESKO CORP CLASS B,Consumer Staples,Equity,5’409’313.28,0.05,5’409’313.28,213’976.00,25.28,Finland,Nasdaq Omx Helsinki Ltd.,EUR,KESKOB.HE
-ABF,ASSOCIATED BRITISH FOODS PLC,Consumer Staples,Equity,5’391’370.56,0.05,5’391’370.56,228’894.00,23.55,United Kingdom,London Stock Exchange,GBP,ABF.L
-SPM,SAIPEM,Energy,Equity,5’378’090.77,0.05,5’378’090.77,1’043’479.00,5.15,Italy,Borsa Italiana,EUR,SPM.MI
-HM B,HENNES & MAURITZ,Consumer Discretionary,Equity,5’374’063.58,0.05,5’374’063.58,330’200.00,16.28,Sweden,Nasdaq Omx Nordic,SEK,HM-B.ST
-DCC,DCC ENERGY PLC,Energy,Equity,5’365’312.52,0.05,5’365’312.52,68’951.00,77.81,United Kingdom,London Stock Exchange,GBP,DCC.L
-ZAL,ZALANDO,Consumer Discretionary,Equity,5’338’769.41,0.05,5’338’769.41,184’159.00,28.99,Germany,Xetra,EUR,ZAL.DE
-BEIJ B,BEIJER REF CLASS B,Industrials,Equity,5’335’128.72,0.05,5’335’128.72,353’912.00,15.07,Sweden,Nasdaq Omx Nordic,SEK,BEIJ-B.ST
-LTMC,LOTTOMATICA GROUP,Consumer Discretionary,Equity,5’268’097.13,0.05,5’268’097.13,195’187.00,26.99,Italy,Borsa Italiana,EUR,LTMC.MI
-PPC,PUBLIC POWER CORPORATION SA,Utilities,Equity,5’259’400.84,0.05,5’259’400.84,230’878.00,22.78,Greece,Athens Exchange S.A. Cash Market,EUR,PPC.AT
-AMUN,AMUNDI SA,Financials,Equity,5’224’544.60,0.05,5’224’544.60,53’068.00,98.45,France,Nyse Euronext - Euronext Paris,EUR,AMUN.PA
-ALSYDB,AL SYDBANK,Financials,Equity,5’197’673.03,0.05,5’197’673.03,54’060.00,96.15,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ALSYDB.CO
-IPN,IPSEN SA,Health Care,Equity,5’119’023.00,0.05,5’119’023.00,28’678.00,178.50,France,Nyse Euronext - Euronext Paris,EUR,IPN.PA
-CTEC,CONVATEC GROUP PLC,Health Care,Equity,5’060’948.30,0.05,5’060’948.30,1’509’597.00,3.35,United Kingdom,London Stock Exchange,GBP,CTEC.L
-STJ,ST JAMESS PLACE PLC,Financials,Equity,5’049’697.36,0.05,5’049’697.36,401’952.00,12.56,United Kingdom,London Stock Exchange,GBP,STJ.L
-DIM,SARTORIUS STEDIM BIOTECH SA,Health Care,Equity,5’042’268.00,0.05,5’042’268.00,21’828.00,231.00,France,Nyse Euronext - Euronext Paris,EUR,DIM.PA
-GAW,GAMES WORKSHOP GROUP PLC,Consumer Discretionary,Equity,5’022’501.13,0.05,5’022’501.13,25’523.00,196.78,United Kingdom,London Stock Exchange,GBP,GAW.L
-KBX,KNORR BREMSE AG,Industrials,Equity,5’000’857.70,0.05,5’000’857.70,49’859.00,100.30,Germany,Xetra,EUR,KBX.DE
-G24,SCOUT24 N,Communication,Equity,4’985’448.00,0.05,4’985’448.00,59’280.00,84.10,Germany,Xetra,EUR,G24.DE
-HOT,HOCHTIEF AG,Industrials,Equity,4’981’100.80,0.05,4’981’100.80,13’984.00,356.20,Germany,Xetra,EUR,HOT.DE
-KCR,KONECRANES,Industrials,Equity,4’967’266.10,0.05,4’967’266.10,174’535.00,28.46,Finland,Nasdaq Omx Helsinki Ltd.,EUR,KCR.HE
-ICG,ICG PLC,Financials,Equity,4’904’565.71,0.05,4’904’565.71,221’664.00,22.13,United Kingdom,London Stock Exchange,GBP,ICG.L
-INDT,INDUTRADE,Industrials,Equity,4’884’459.50,0.05,4’884’459.50,200’757.00,24.33,Sweden,Nasdaq Omx Nordic,SEK,INDT.ST
-IMCD,IMCD NV,Industrials,Equity,4’878’238.60,0.05,4’878’238.60,44’878.00,108.70,Netherlands,Euronext Amsterdam,EUR,IMCD.AS
-LIFCO B,LIFCO CLASS B,Industrials,Equity,4’859’225.79,0.05,4’859’225.79,188’256.00,25.81,Sweden,Nasdaq Omx Nordic,SEK,LIFCO-B.ST
-AED,AEDIFICA NV,Real Estate,Equity,4’857’563.85,0.05,4’857’563.85,72’339.00,67.15,Belgium,Nyse Euronext - Euronext Brussels,EUR,AED.BR
-IDR,INDRA SISTEMAS SA,Information Technology,Equity,4’846’585.60,0.05,4’846’585.60,78’070.00,62.08,Spain,Bolsa De Madrid,EUR,IDR.MC
-YAR,YARA INTERNATIONAL,Materials,Equity,4’750’253.61,0.04,4’750’253.61,126’709.00,37.49,Norway,Oslo Bors Asa,NOK,YAR.OL
-EDEN,EDENRED,Financials,Equity,4’739’776.99,0.04,4’739’776.99,188’911.00,25.09,France,Nyse Euronext - Euronext Paris,EUR,EDEN.PA
-ABVX,ABIVAX SA,Health Care,Equity,4’731’962.40,0.04,4’731’962.40,59’747.00,79.20,France,Nyse Euronext - Euronext Paris,EUR,ABVX.PA
-GBLB,GROUPE BRUXELLES LAMBERT NV,Financials,Equity,4’724’343.00,0.04,4’724’343.00,58’110.00,81.30,Belgium,Nyse Euronext - Euronext Brussels,EUR,GBLB.BR
-JYSK,JYSKE BANK,Financials,Equity,4’703’362.90,0.04,4’703’362.90,32’246.00,145.86,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,JYSK.CO
-LOTB,LOTUS BAKERIES NV,Consumer Staples,Equity,4’694’760.00,0.04,4’694’760.00,322.00,14’580.00,Belgium,Nyse Euronext - Euronext Brussels,EUR,LOTB.BR
-LAND,LAND SECURITIES GROUP REIT PLC,Real Estate,Equity,4’677’179.33,0.04,4’677’179.33,576’198.00,8.12,United Kingdom,London Stock Exchange,GBP,LAND.L
-RILBA,RINGKJOBING LANDBOBANK,Financials,Equity,4’656’371.61,0.04,4’656’371.61,19’715.00,236.18,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,RILBA.CO
-EMSN,EMS-CHEMIE HOLDING AG,Materials,Equity,4’652’404.27,0.04,4’652’404.27,5’216.00,891.95,Switzerland,SIX Swiss Exchange,CHF,EMSN.SW
-ACKB,ACKERMANS & VAN HAAREN NV,Industrials,Equity,4’635’653.20,0.04,4’635’653.20,17’546.00,264.20,Belgium,Nyse Euronext - Euronext Brussels,EUR,ACKB.BR
-AM,DASSAULT AVIATION SA,Industrials,Equity,4’623’627.80,0.04,4’623’627.80,14’641.00,315.80,France,Nyse Euronext - Euronext Paris,EUR,AM.PA
-CRDA,CRODA INTERNATIONAL PLC,Materials,Equity,4’620’838.00,0.04,4’620’838.00,97’199.00,47.54,United Kingdom,London Stock Exchange,GBP,CRDA.L
-SCA B,SVENSKA CELLULOSA B,Materials,Equity,4’593’661.98,0.04,4’593’661.98,465’565.00,9.87,Sweden,Nasdaq Omx Nordic,SEK,SCA-B.ST
-ISS,ISS A S,Industrials,Equity,4’574’926.33,0.04,4’574’926.33,109’578.00,41.75,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ISS.CO
-IG,ITALGAS,Utilities,Equity,4’543’173.60,0.04,4’543’173.60,490’200.00,9.27,Italy,Borsa Italiana,EUR,IG.MI
-NKT,NKT,Industrials,Equity,4’533’273.27,0.04,4’533’273.27,43’183.00,104.98,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,NKT.CO
-BGEO,LION FINANCE GROUP PLC,Financials,Equity,4’453’076.51,0.04,4’453’076.51,30’197.00,147.47,United Kingdom,London Stock Exchange,GBP,BGEO.L
-BBY,BALFOUR BEATTY PLC,Industrials,Equity,4’435’434.85,0.04,4’435’434.85,396’196.00,11.20,United Kingdom,London Stock Exchange,GBP,BBY.L
-RNO,RENAULT SA,Consumer Discretionary,Equity,4’405’771.44,0.04,4’405’771.44,158’424.00,27.81,France,Nyse Euronext - Euronext Paris,EUR,RNO.PA
-SAVE,NORDNET,Financials,Equity,4’403’050.67,0.04,4’403’050.67,135’306.00,32.54,Sweden,Nasdaq Omx Nordic,SEK,SAVE.ST
-SYENS,SYENSQO NV,Materials,Equity,4’369’322.10,0.04,4’369’322.10,55’554.00,78.65,Belgium,Nyse Euronext - Euronext Brussels,EUR,SYENS.BR
-SCR,SCOR,Financials,Equity,4’365’922.08,0.04,4’365’922.08,119’418.00,36.56,France,Nyse Euronext - Euronext Paris,EUR,SCR.PA
-NIBE B,NIBE INDUSTRIER CLASS B,Industrials,Equity,4’356’111.87,0.04,4’356’111.87,1’102’477.00,3.95,Sweden,Nasdaq Omx Nordic,SEK,NIBE-B.ST
-SIGN,SIG GROUP N AG,Materials,Equity,4’339’289.05,0.04,4’339’289.05,249’937.00,17.36,Switzerland,SIX Swiss Exchange,CHF,SIGN.SW
-WTB,WHITBREAD PLC,Consumer Discretionary,Equity,4’327’416.64,0.04,4’327’416.64,132’009.00,32.78,United Kingdom,London Stock Exchange,GBP,WTB.L
-JMT,JERONIMO MARTINS SA,Consumer Staples,Equity,4’305’170.48,0.04,4’305’170.48,217’873.00,19.76,Portugal,Nyse Euronext - Euronext Lisbon,EUR,JMT.LS
-AUTO,AUTOTRADER GROUP PLC,Communication,Equity,4’264’482.08,0.04,4’264’482.08,661’093.00,6.45,United Kingdom,London Stock Exchange,GBP,AUTO.L
-SECT B,SECTRA CLASS B,Health Care,Equity,4’240’337.85,0.04,4’240’337.85,115’990.00,36.56,Sweden,Nasdaq Omx Nordic,SEK,SECT-B.ST
-GF,GEORG FISCHER AG,Industrials,Equity,4’232’651.92,0.04,4’232’651.92,64’528.00,65.59,Switzerland,SIX Swiss Exchange,CHF,GF.SW
-GETI B,GETINGE B,Health Care,Equity,4’204’298.55,0.04,4’204’298.55,166’569.00,25.24,Sweden,Nasdaq Omx Nordic,SEK,GETI-B.ST
-FRES,FRESNILLO PLC,Materials,Equity,4’174’394.09,0.04,4’174’394.09,150’539.00,27.73,United Kingdom,London Stock Exchange,GBP,FRES.L
-STERV,STORA ENSO CLASS R,Materials,Equity,4’162’776.27,0.04,4’162’776.27,458’961.00,9.07,Finland,Nasdaq Omx Helsinki Ltd.,EUR,STERV.HE
-LHA,DEUTSCHE LUFTHANSA AG,Industrials,Equity,4’138’806.82,0.04,4’138’806.82,476’382.00,8.69,Germany,Xetra,EUR,LHA.DE
-BLND,BRITISH LAND REIT,Real Estate,Equity,4’131’962.14,0.04,4’131’962.14,787’287.00,5.25,United Kingdom,London Stock Exchange,GBP,BLND.L
-TKA,THYSSENKRUPP AG,Industrials,Equity,4’128’511.80,0.04,4’128’511.80,371’938.00,11.10,Germany,Xetra,EUR,TKA.DE
-EVK,EVONIK INDUSTRIES AG,Materials,Equity,4’098’036.00,0.04,4’098’036.00,215’120.00,19.05,Germany,Xetra,EUR,EVK.DE
-SSAB B,SSAB CLASS B,Materials,Equity,4’095’094.49,0.04,4’095’094.49,488’316.00,8.39,Sweden,Nasdaq Omx Nordic,SEK,SSAB-B.ST
-ANA,ACCIONA,Utilities,Equity,4’094’290.80,0.04,4’094’290.80,21’258.00,192.60,Spain,Bolsa De Madrid,EUR,ANA.MC
-GET,GETLINK,Industrials,Equity,4’078’692.80,0.04,4’078’692.80,196’091.00,20.80,France,Nyse Euronext - Euronext Paris,EUR,GET.PA
-GJF,GJENSIDIGE FORSIKRING,Financials,Equity,4’076’671.30,0.04,4’076’671.30,151’836.00,26.85,Norway,Oslo Bors Asa,NOK,GJF.OL
-ANDR,ANDRITZ AG,Industrials,Equity,4’003’539.40,0.04,4’003’539.40,48’469.00,82.60,Austria,Wiener Boerse Ag,EUR,ANDR.VI
-SW,SODEXO SA,Consumer Discretionary,Equity,3’995’996.40,0.04,3’995’996.40,64’296.00,62.15,France,Nyse Euronext - Euronext Paris,EUR,SW.PA
-HAG,HENSOLDT AG,Industrials,Equity,3’995’244.88,0.04,3’995’244.88,44’951.00,88.88,Germany,Xetra,EUR,HAG.DE
-BRBY,BURBERRY GROUP PLC,Consumer Discretionary,Equity,3’959’156.30,0.04,3’959’156.30,278’916.00,14.19,United Kingdom,London Stock Exchange,GBP,BRBY.L
-ELISA,ELISA,Communication,Equity,3’958’800.82,0.04,3’958’800.82,119’891.00,33.02,Finland,Nasdaq Omx Helsinki Ltd.,EUR,ELISA.HE
-MBK,MBANK SA,Financials,Equity,3’942’066.42,0.04,3’942’066.42,10’570.00,372.95,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,MBK.WA
-SB1NO,SPAREBANK SR-NORGE,Financials,Equity,3’940’448.74,0.04,3’940’448.74,180’786.00,21.80,Norway,Oslo Bors Asa,NOK,SB1NO.OL
-WPP,WPP PLC,Communication,Equity,3’898’250.86,0.04,3’898’250.86,796’474.00,4.89,United Kingdom,London Stock Exchange,GBP,WPP.L
-TUB,FINANCIERE DE TUBIZE SA,Health Care,Equity,3’889’568.00,0.04,3’889’568.00,15’760.00,246.80,Belgium,Nyse Euronext - Euronext Brussels,EUR,TUB.BR
-LMP,LONDONMETRIC PROPERTY REIT PLC,Real Estate,Equity,3’848’592.46,0.04,3’848’592.46,1’718’881.00,2.24,United Kingdom,London Stock Exchange,GBP,LMP.L
-GALE,GALENICA AG,Health Care,Equity,3’832’072.45,0.04,3’832’072.45,39’725.00,96.46,Switzerland,SIX Swiss Exchange,CHF,GALE.SW
-ABDN,ABERDEEN GROUP PLC,Financials,Equity,3’821’022.78,0.04,3’821’022.78,1’358’556.00,2.81,United Kingdom,London Stock Exchange,GBP,ABDN.L
-HWDN,HOWDEN JOINERY GROUP PLC,Industrials,Equity,3’817’459.05,0.04,3’817’459.05,412’644.00,9.25,United Kingdom,London Stock Exchange,GBP,HWDN.L
-NEX,NEXANS SA,Industrials,Equity,3’817’565.10,0.04,3’817’565.10,31’113.00,122.70,France,Nyse Euronext - Euronext Paris,EUR,NEX.PA
+BEAN,BELIMO N AG,Industrials,Equity,6’522’259.30,0.06,6’522’259.30,7’470.00,873.13,Switzerland,SIX Swiss Exchange,CHF,BEAN.SW
+TEL,TELENOR,Communication,Equity,6’460’912.97,0.06,6’460’912.97,518’208.00,12.47,Norway,Oslo Bors Asa,NOK,TEL.OL
+CON,CONTINENTAL AG,Consumer Discretionary,Equity,6’459’441.04,0.06,6’459’441.04,87’788.00,73.58,Germany,Xetra,EUR,CON.DE
+NHY,NORSK HYDRO,Materials,Equity,6’450’778.09,0.06,6’450’778.09,1’039’633.00,6.20,Norway,Oslo Bors Asa,NOK,NHY.OL
+TLX,TALANX AG,Financials,Equity,6’415’020.00,0.06,6’415’020.00,47’100.00,136.20,Germany,Xetra,EUR,TLX.DE
+HSX,HISCOX LTD,Financials,Equity,6’374’339.47,0.06,6’374’339.47,270’864.00,23.53,United Kingdom,London Stock Exchange,GBP,HSX.L
+SECU B,SECURITAS B,Industrials,Equity,6’347’020.05,0.06,6’347’020.05,427’251.00,14.86,Sweden,Nasdaq Omx Nordic,SEK,SECU-B.ST
+SPIE,SPIE SA,Industrials,Equity,6’267’615.06,0.06,6’267’615.06,132’061.00,47.46,France,Nyse Euronext - Euronext Paris,EUR,SPIE.PA
+EVO,EVOLUTION,Consumer Discretionary,Equity,6’268’330.83,0.06,6’268’330.83,82’074.00,76.37,Sweden,Nasdaq Omx Nordic,SEK,EVO.ST
+RBI,RAIFFEISEN BANK INTERNATIONAL AG,Financials,Equity,6’268’440.30,0.06,6’268’440.30,104’999.00,59.70,Austria,Wiener Boerse Ag,EUR,RBI.VI
+SRT3,SARTORIUS PREF AG,Health Care,Equity,6’257’253.00,0.06,6’257’253.00,20’651.00,303.00,Germany,Xetra,EUR,SRT3.DE
+SKF B,SKF B,Industrials,Equity,6’238’789.60,0.06,6’238’789.60,263’269.00,23.70,Sweden,Nasdaq Omx Nordic,SEK,SKF-B.ST
+MNG,M&G PLC,Financials,Equity,6’237’797.61,0.06,6’237’797.61,1’591’669.00,3.92,United Kingdom,London Stock Exchange,GBP,MNG.L
+SDLF,STANDARD LIFE PLC,Financials,Equity,6’223’489.61,0.06,6’223’489.61,590’248.00,10.54,United Kingdom,London Stock Exchange,GBP,SDLF.L
+SUBC,SUBSEA,Energy,Equity,6’202’995.45,0.06,6’202’995.45,173’806.00,35.69,Norway,Oslo Bors Asa,NOK,SUBC.OL
+STB,STOREBRAND,Financials,Equity,6’160’908.06,0.06,6’160’908.06,323’994.00,19.02,Norway,Oslo Bors Asa,NOK,STB.OL
+FME,FRESENIUS MEDICAL CARE AG,Health Care,Equity,6’140’432.43,0.06,6’140’432.43,164’667.00,37.29,Germany,Xetra,EUR,FME.DE
+KGF,KINGFISHER PLC,Consumer Discretionary,Equity,6’135’527.69,0.06,6’135’527.69,1’393’373.00,4.40,United Kingdom,London Stock Exchange,GBP,KGF.L
+LPP,LPP SA,Consumer Discretionary,Equity,6’124’663.44,0.06,6’124’663.44,977.00,6’268.84,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,LPP.WA
+KGH,KGHM POLSKA MIEDZ SA,Materials,Equity,6’120’553.02,0.06,6’120’553.02,105’232.00,58.16,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,KGH.WA
+TEL2 B,TELE2 B,Communication,Equity,6’082’368.02,0.06,6’082’368.02,426’736.00,14.25,Sweden,Nasdaq Omx Nordic,SEK,TEL2-B.ST
+INDU C,INDUSTRIVARDEN SERIES,Financials,Equity,6’071’626.31,0.06,6’071’626.31,128’204.00,47.36,Sweden,Nasdaq Omx Nordic,SEK,INDU-C.ST
+ADDT B,ADDTECH CLASS B,Industrials,Equity,6’009’769.81,0.06,6’009’769.81,197’761.00,30.39,Sweden,Nasdaq Omx Nordic,SEK,ADDT-B.ST
+ORK,ORKLA,Consumer Staples,Equity,5’989’997.82,0.06,5’989’997.82,583’451.00,10.27,Norway,Oslo Bors Asa,NOK,ORK.OL
+MRO,MELROSE INDUSTRIES PLC,Industrials,Equity,5’982’558.08,0.06,5’982’558.08,947’638.00,6.31,United Kingdom,London Stock Exchange,GBP,MRO.L
+EXO,EXOR NV,Financials,Equity,5’926’997.25,0.06,5’926’997.25,79’185.00,74.85,Netherlands,Euronext Amsterdam,EUR,EXO.AS
+WEIR,WEIR PLC,Industrials,Equity,5’884’732.02,0.05,5’884’732.02,211’398.00,27.84,United Kingdom,London Stock Exchange,GBP,WEIR.L
+GALP,GALP ENERGIA SGPS SA CLASS B,Energy,Equity,5’839’917.37,0.05,5’839’917.37,310’139.00,18.83,Portugal,Nyse Euronext - Euronext Lisbon,EUR,GALP.LS
+GTT,GAZTRANSPORT & TECHNIGAZ SA,Energy,Equity,5’808’813.00,0.05,5’808’813.00,28’785.00,201.80,France,Nyse Euronext - Euronext Paris,EUR,GTT.PA
+ACLN,ACCELLERON N AG,Industrials,Equity,5’743’141.94,0.05,5’743’141.94,75’334.00,76.24,Switzerland,SIX Swiss Exchange,CHF,ACLN.SW
+ELI,ELIA GROUP SA,Utilities,Equity,5’692’211.50,0.05,5’692’211.50,41’099.00,138.50,Belgium,Nyse Euronext - Euronext Brussels,EUR,ELI.BR
+BEI,BEIERSDORF AG,Consumer Staples,Equity,5’690’889.12,0.05,5’690’889.12,69’844.00,81.48,Germany,Xetra,EUR,BEI.DE
+PSPN,PSP SWISS PROPERTY AG,Real Estate,Equity,5’609’632.12,0.05,5’609’632.12,34’808.00,161.16,Switzerland,SIX Swiss Exchange,CHF,PSPN.SW
+BAB,BABCOCK INTERNATIONAL GROUP PLC,Industrials,Equity,5’562’749.22,0.05,5’562’749.22,394’565.00,14.10,United Kingdom,London Stock Exchange,GBP,BAB.L
+EBP,ERSTE BANK POLSKA SA,Financials,Equity,5’539’616.18,0.05,5’539’616.18,32’837.00,168.70,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,EBP.WA
+TRYG,TRYG,Financials,Equity,5’518’925.75,0.05,5’518’925.75,244’326.00,22.59,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,TRYG.CO
+SPX,SPIRAX GROUP PLC,Industrials,Equity,5’488’425.89,0.05,5’488’425.89,58’958.00,93.09,United Kingdom,London Stock Exchange,GBP,SPX.L
+ALPHA,ALPHA BANK SA,Financials,Equity,5’472’813.37,0.05,5’472’813.37,1’224’617.00,4.47,Greece,Athens Exchange S.A. Cash Market,EUR,ALPHA.AT
+SBRY,SAINSBURY(J) PLC,Consumer Staples,Equity,5’453’233.01,0.05,5’453’233.01,1’359’454.00,4.01,United Kingdom,London Stock Exchange,GBP,SBRY.L
+UHR,THE SWATCH GROUP AG,Consumer Discretionary,Equity,5’453’395.37,0.05,5’453’395.37,23’400.00,233.05,Switzerland,SIX Swiss Exchange,CHF,UHR.SW
+HM B,HENNES & MAURITZ,Consumer Discretionary,Equity,5’412’012.24,0.05,5’412’012.24,330’200.00,16.39,Sweden,Nasdaq Omx Nordic,SEK,HM-B.ST
+BNR,BRENNTAG,Industrials,Equity,5’409’278.36,0.05,5’409’278.36,95’033.00,56.92,Germany,Xetra,EUR,BNR.DE
+KESKOB,KESKO CORP CLASS B,Consumer Staples,Equity,5’392’195.20,0.05,5’392’195.20,213’976.00,25.20,Finland,Nasdaq Omx Helsinki Ltd.,EUR,KESKOB.HE
+BEIJ B,BEIJER REF CLASS B,Industrials,Equity,5’371’210.18,0.05,5’371’210.18,353’912.00,15.18,Sweden,Nasdaq Omx Nordic,SEK,BEIJ-B.ST
+DCC,DCC ENERGY PLC,Energy,Equity,5’352’343.07,0.05,5’352’343.07,68’951.00,77.62,United Kingdom,London Stock Exchange,GBP,DCC.L
+ABF,ASSOCIATED BRITISH FOODS PLC,Consumer Staples,Equity,5’349’599.25,0.05,5’349’599.25,228’894.00,23.37,United Kingdom,London Stock Exchange,GBP,ABF.L
+ZAL,ZALANDO,Consumer Discretionary,Equity,5’307’462.38,0.05,5’307’462.38,184’159.00,28.82,Germany,Xetra,EUR,ZAL.DE
+PPC,PUBLIC POWER CORPORATION SA,Utilities,Equity,5’300’958.88,0.05,5’300’958.88,230’878.00,22.96,Greece,Athens Exchange S.A. Cash Market,EUR,PPC.AT
+FRO,FRONTLINE PLC,Energy,Equity,5’289’943.62,0.05,5’289’943.62,120’875.00,43.76,Norway,Oslo Bors Asa,NOK,FRO.OL
+SPM,SAIPEM,Energy,Equity,5’288’351.57,0.05,5’288’351.57,1’043’479.00,5.07,Italy,Borsa Italiana,EUR,SPM.MI
+LTMC,LOTTOMATICA GROUP,Consumer Discretionary,Equity,5’281’760.22,0.05,5’281’760.22,195’187.00,27.06,Italy,Borsa Italiana,EUR,LTMC.MI
+AMUN,AMUNDI SA,Financials,Equity,5’259’038.80,0.05,5’259’038.80,53’068.00,99.10,France,Nyse Euronext - Euronext Paris,EUR,AMUN.PA
+IPN,IPSEN SA,Health Care,Equity,5’225’131.60,0.05,5’225’131.60,28’678.00,182.20,France,Nyse Euronext - Euronext Paris,EUR,IPN.PA
+STLAM,STELLANTIS,Consumer Discretionary,Equity,5’158’226.68,0.05,5’158’226.68,1’610’939.00,3.20,Italy,Borsa Italiana,EUR,STLAM.MI
+ALSYDB,AL SYDBANK,Financials,Equity,5’154’343.22,0.05,5’154’343.22,54’060.00,95.34,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ALSYDB.CO
+DIM,SARTORIUS STEDIM BIOTECH SA,Health Care,Equity,5’085’924.00,0.05,5’085’924.00,21’828.00,233.00,France,Nyse Euronext - Euronext Paris,EUR,DIM.PA
+G24,SCOUT24 N,Communication,Equity,5’071’404.00,0.05,5’071’404.00,59’280.00,85.55,Germany,Xetra,EUR,G24.DE
+HOT,HOCHTIEF AG,Industrials,Equity,5’065’004.80,0.05,5’065’004.80,13’984.00,362.20,Germany,Xetra,EUR,HOT.DE
+CTEC,CONVATEC GROUP PLC,Health Care,Equity,5’049’272.72,0.05,5’049’272.72,1’509’597.00,3.34,United Kingdom,London Stock Exchange,GBP,CTEC.L
+KBX,KNORR BREMSE AG,Industrials,Equity,5’030’773.10,0.05,5’030’773.10,49’859.00,100.90,Germany,Xetra,EUR,KBX.DE
+KCR,KONECRANES,Industrials,Equity,5’030’098.70,0.05,5’030’098.70,174’535.00,28.82,Finland,Nasdaq Omx Helsinki Ltd.,EUR,KCR.HE
+GAW,GAMES WORKSHOP GROUP PLC,Consumer Discretionary,Equity,5’030’337.62,0.05,5’030’337.62,25’523.00,197.09,United Kingdom,London Stock Exchange,GBP,GAW.L
+STJ,ST JAMESS PLACE PLC,Financials,Equity,5’028’404.99,0.05,5’028’404.99,401’952.00,12.51,United Kingdom,London Stock Exchange,GBP,STJ.L
+IDR,INDRA SISTEMAS SA,Information Technology,Equity,5’026’146.60,0.05,5’026’146.60,78’070.00,64.38,Spain,Bolsa De Madrid,EUR,IDR.MC
+AED,AEDIFICA NV,Real Estate,Equity,4’904’584.20,0.05,4’904’584.20,72’339.00,67.80,Belgium,Nyse Euronext - Euronext Brussels,EUR,AED.BR
+INDT,INDUTRADE,Industrials,Equity,4’882’801.77,0.05,4’882’801.77,200’757.00,24.32,Sweden,Nasdaq Omx Nordic,SEK,INDT.ST
+LIFCO B,LIFCO CLASS B,Industrials,Equity,4’850’857.99,0.05,4’850’857.99,188’256.00,25.77,Sweden,Nasdaq Omx Nordic,SEK,LIFCO-B.ST
+IMCD,IMCD NV,Industrials,Equity,4’833’360.60,0.04,4’833’360.60,44’878.00,107.70,Netherlands,Euronext Amsterdam,EUR,IMCD.AS
+AM,DASSAULT AVIATION SA,Industrials,Equity,4’811’032.60,0.04,4’811’032.60,14’641.00,328.60,France,Nyse Euronext - Euronext Paris,EUR,AM.PA
+ICG,ICG PLC,Financials,Equity,4’778’025.40,0.04,4’778’025.40,221’664.00,21.56,United Kingdom,London Stock Exchange,GBP,ICG.L
+LAND,LAND SECURITIES GROUP REIT PLC,Real Estate,Equity,4’731’794.98,0.04,4’731’794.98,576’198.00,8.21,United Kingdom,London Stock Exchange,GBP,LAND.L
+GBLB,GROUPE BRUXELLES LAMBERT NV,Financials,Equity,4’730’154.00,0.04,4’730’154.00,58’110.00,81.40,Belgium,Nyse Euronext - Euronext Brussels,EUR,GBLB.BR
+ABVX,ABIVAX SA,Health Care,Equity,4’728’975.05,0.04,4’728’975.05,59’747.00,79.15,France,Nyse Euronext - Euronext Paris,EUR,ABVX.PA
+LOTB,LOTUS BAKERIES NV,Consumer Staples,Equity,4’714’080.00,0.04,4’714’080.00,322.00,14’640.00,Belgium,Nyse Euronext - Euronext Brussels,EUR,LOTB.BR
+EDEN,EDENRED,Financials,Equity,4’703’883.90,0.04,4’703’883.90,188’911.00,24.90,France,Nyse Euronext - Euronext Paris,EUR,EDEN.PA
+EMSN,EMS-CHEMIE HOLDING AG,Materials,Equity,4’701’506.98,0.04,4’701’506.98,5’216.00,901.36,Switzerland,SIX Swiss Exchange,CHF,EMSN.SW
+NKT,NKT,Industrials,Equity,4’689’361.98,0.04,4’689’361.98,43’183.00,108.59,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,NKT.CO
+CRDA,CRODA INTERNATIONAL PLC,Materials,Equity,4’684’372.81,0.04,4’684’372.81,97’199.00,48.19,United Kingdom,London Stock Exchange,GBP,CRDA.L
+JYSK,JYSKE BANK,Financials,Equity,4’677’540.49,0.04,4’677’540.49,32’246.00,145.06,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,JYSK.CO
+YAR,YARA INTERNATIONAL,Materials,Equity,4’658’636.73,0.04,4’658’636.73,126’709.00,36.77,Norway,Oslo Bors Asa,NOK,YAR.OL
+RILBA,RINGKJOBING LANDBOBANK,Financials,Equity,4’630’056.88,0.04,4’630’056.88,19’715.00,234.85,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,RILBA.CO
+ACKB,ACKERMANS & VAN HAAREN NV,Industrials,Equity,4’618’107.20,0.04,4’618’107.20,17’546.00,263.20,Belgium,Nyse Euronext - Euronext Brussels,EUR,ACKB.BR
+SCA B,SVENSKA CELLULOSA B,Materials,Equity,4’592’102.95,0.04,4’592’102.95,465’565.00,9.86,Sweden,Nasdaq Omx Nordic,SEK,SCA-B.ST
+ISS,ISS A S,Industrials,Equity,4’542’732.95,0.04,4’542’732.95,109’578.00,41.46,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ISS.CO
+IG,ITALGAS,Utilities,Equity,4’530’428.40,0.04,4’530’428.40,490’200.00,9.24,Italy,Borsa Italiana,EUR,IG.MI
+BBY,BALFOUR BEATTY PLC,Industrials,Equity,4’526’542.35,0.04,4’526’542.35,396’196.00,11.42,United Kingdom,London Stock Exchange,GBP,BBY.L
+SYENS,SYENSQO NV,Materials,Equity,4’497’096.30,0.04,4’497’096.30,55’554.00,80.95,Belgium,Nyse Euronext - Euronext Brussels,EUR,SYENS.BR
+BGEO,LION FINANCE GROUP PLC,Financials,Equity,4’456’413.21,0.04,4’456’413.21,30’197.00,147.58,United Kingdom,London Stock Exchange,GBP,BGEO.L
+NIBE B,NIBE INDUSTRIER CLASS B,Industrials,Equity,4’387’094.02,0.04,4’387’094.02,1’102’477.00,3.98,Sweden,Nasdaq Omx Nordic,SEK,NIBE-B.ST
+FRES,FRESNILLO PLC,Materials,Equity,4’354’817.40,0.04,4’354’817.40,150’539.00,28.93,United Kingdom,London Stock Exchange,GBP,FRES.L
+WTB,WHITBREAD PLC,Consumer Discretionary,Equity,4’353’692.31,0.04,4’353’692.31,132’009.00,32.98,United Kingdom,London Stock Exchange,GBP,WTB.L
+SIGN,SIG GROUP N AG,Materials,Equity,4’326’535.58,0.04,4’326’535.58,249’937.00,17.31,Switzerland,SIX Swiss Exchange,CHF,SIGN.SW
+RNO,RENAULT SA,Consumer Discretionary,Equity,4’317’054.00,0.04,4’317’054.00,158’424.00,27.25,France,Nyse Euronext - Euronext Paris,EUR,RNO.PA
+AUTO,AUTOTRADER GROUP PLC,Communication,Equity,4’303’541.44,0.04,4’303’541.44,661’093.00,6.51,United Kingdom,London Stock Exchange,GBP,AUTO.L
+SAVE,NORDNET,Financials,Equity,4’300’149.11,0.04,4’300’149.11,135’306.00,31.78,Sweden,Nasdaq Omx Nordic,SEK,SAVE.ST
+GF,GEORG FISCHER AG,Industrials,Equity,4’267’631.45,0.04,4’267’631.45,64’528.00,66.14,Switzerland,SIX Swiss Exchange,CHF,GF.SW
+SCR,SCOR,Financials,Equity,4’253’669.16,0.04,4’253’669.16,119’418.00,35.62,France,Nyse Euronext - Euronext Paris,EUR,SCR.PA
+LHA,DEUTSCHE LUFTHANSA AG,Industrials,Equity,4’215’980.70,0.04,4’215’980.70,476’382.00,8.85,Germany,Xetra,EUR,LHA.DE
+SECT B,SECTRA CLASS B,Health Care,Equity,4’191’293.91,0.04,4’191’293.91,115’990.00,36.13,Sweden,Nasdaq Omx Nordic,SEK,SECT-B.ST
+GETI B,GETINGE B,Health Care,Equity,4’183’551.53,0.04,4’183’551.53,166’569.00,25.12,Sweden,Nasdaq Omx Nordic,SEK,GETI-B.ST
+ANA,ACCIONA,Utilities,Equity,4’172’945.40,0.04,4’172’945.40,21’258.00,196.30,Spain,Bolsa De Madrid,EUR,ANA.MC
+TKA,THYSSENKRUPP AG,Industrials,Equity,4’169’424.98,0.04,4’169’424.98,371’938.00,11.21,Germany,Xetra,EUR,TKA.DE
+STERV,STORA ENSO CLASS R,Materials,Equity,4’147’171.60,0.04,4’147’171.60,458’961.00,9.04,Finland,Nasdaq Omx Helsinki Ltd.,EUR,STERV.HE
+SSAB B,SSAB CLASS B,Materials,Equity,4’136’401.88,0.04,4’136’401.88,488’316.00,8.47,Sweden,Nasdaq Omx Nordic,SEK,SSAB-B.ST
+ANDR,ANDRITZ AG,Industrials,Equity,4’134’405.70,0.04,4’134’405.70,48’469.00,85.30,Austria,Wiener Boerse Ag,EUR,ANDR.VI
+HAG,HENSOLDT AG,Industrials,Equity,4’126’501.80,0.04,4’126’501.80,44’951.00,91.80,Germany,Xetra,EUR,HAG.DE
+EVK,EVONIK INDUSTRIES AG,Materials,Equity,4’104’489.60,0.04,4’104’489.60,215’120.00,19.08,Germany,Xetra,EUR,EVK.DE
+JMT,JERONIMO MARTINS SA,Consumer Staples,Equity,4’100’369.86,0.04,4’100’369.86,217’873.00,18.82,Portugal,Nyse Euronext - Euronext Lisbon,EUR,JMT.LS
+GET,GETLINK,Industrials,Equity,4’070’849.16,0.04,4’070’849.16,196’091.00,20.76,France,Nyse Euronext - Euronext Paris,EUR,GET.PA
+SW,SODEXO SA,Consumer Discretionary,Equity,4’063’507.20,0.04,4’063’507.20,64’296.00,63.20,France,Nyse Euronext - Euronext Paris,EUR,SW.PA
+GJF,GJENSIDIGE FORSIKRING,Financials,Equity,4’062’044.52,0.04,4’062’044.52,151’836.00,26.75,Norway,Oslo Bors Asa,NOK,GJF.OL
+BLND,BRITISH LAND REIT,Real Estate,Equity,4’033’956.39,0.04,4’033’956.39,787’287.00,5.12,United Kingdom,London Stock Exchange,GBP,BLND.L
+BRBY,BURBERRY GROUP PLC,Consumer Discretionary,Equity,4’000’826.63,0.04,4’000’826.63,278’916.00,14.34,United Kingdom,London Stock Exchange,GBP,BRBY.L
+ELISA,ELISA,Communication,Equity,3’970’789.92,0.04,3’970’789.92,119’891.00,33.12,Finland,Nasdaq Omx Helsinki Ltd.,EUR,ELISA.HE
+NEX,NEXANS SA,Industrials,Equity,3’960’684.90,0.04,3’960’684.90,31’113.00,127.30,France,Nyse Euronext - Euronext Paris,EUR,NEX.PA
+TUB,FINANCIERE DE TUBIZE SA,Health Care,Equity,3’933’696.00,0.04,3’933’696.00,15’760.00,249.60,Belgium,Nyse Euronext - Euronext Brussels,EUR,TUB.BR
+SB1NO,SPAREBANK SR-NORGE,Financials,Equity,3’920’374.12,0.04,3’920’374.12,180’786.00,21.69,Norway,Oslo Bors Asa,NOK,SB1NO.OL
+ABDN,ABERDEEN GROUP PLC,Financials,Equity,3’915’395.25,0.04,3’915’395.25,1’358’556.00,2.88,United Kingdom,London Stock Exchange,GBP,ABDN.L
+MBK,MBANK SA,Financials,Equity,3’908’108.15,0.04,3’908’108.15,10’570.00,369.74,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,MBK.WA
+HWDN,HOWDEN JOINERY GROUP PLC,Industrials,Equity,3’890’790.64,0.04,3’890’790.64,412’644.00,9.43,United Kingdom,London Stock Exchange,GBP,HWDN.L
+RMV,RIGHTMOVE PLC,Communication,Equity,3’822’317.44,0.04,3’822’317.44,597’737.00,6.39,United Kingdom,London Stock Exchange,GBP,RMV.L
+LMP,LONDONMETRIC PROPERTY REIT PLC,Real Estate,Equity,3’818’429.98,0.04,3’818’429.98,1’718’881.00,2.22,United Kingdom,London Stock Exchange,GBP,LMP.L
+WPP,WPP PLC,Communication,Equity,3’817’490.76,0.04,3’817’490.76,796’474.00,4.79,United Kingdom,London Stock Exchange,GBP,WPP.L
+GALE,GALENICA AG,Health Care,Equity,3’787’737.14,0.04,3’787’737.14,39’725.00,95.35,Switzerland,SIX Swiss Exchange,CHF,GALE.SW
 MRL,MERLIN PROPERTIES REIT,Real Estate,Equity,3’781’501.68,0.04,3’781’501.68,319’924.00,11.82,Spain,Bolsa De Madrid,EUR,MRL.MC
-SBMO,SBM OFFSHORE,Energy,Equity,3’774’999.92,0.04,3’774’999.92,102’359.00,36.88,Netherlands,Euronext Amsterdam,EUR,SBMO.AS
-RMV,RIGHTMOVE PLC,Communication,Equity,3’768’293.17,0.04,3’768’293.17,597’737.00,6.30,United Kingdom,London Stock Exchange,GBP,RMV.L
-AVOL,AVOLTA AG,Consumer Discretionary,Equity,3’764’746.11,0.04,3’764’746.11,73’073.00,51.52,Switzerland,SIX Swiss Exchange,CHF,AVOL.SW
-CDR,CD PROJEKT RED,Communication,Equity,3’757’125.55,0.03,3’757’125.55,58’739.00,63.96,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,CDR.WA
-P911,DR ING HC F PORSCHE PRF AG,Consumer Discretionary,Equity,3’756’391.20,0.03,3’756’391.20,82’377.00,45.60,Germany,Xetra,EUR,P911.DE
-RED,REDEIA CORPORACION SA,Utilities,Equity,3’748’686.51,0.03,3’748’686.51,223’269.00,16.79,Spain,Bolsa De Madrid,EUR,RED.MC
-VER,VERBUND AG,Utilities,Equity,3’736’460.00,0.03,3’736’460.00,51’325.00,72.80,Austria,Wiener Boerse Ag,EUR,VER.VI
-BTRW,BARRATT REDROW PLC,Consumer Discretionary,Equity,3’721’667.32,0.03,3’721’667.32,1’092’131.00,3.41,United Kingdom,London Stock Exchange,GBP,BTRW.L
-BARN,BARRY CALLEBAUT AG,Consumer Staples,Equity,3’718’987.58,0.03,3’718’987.58,2’686.00,1’384.58,Switzerland,SIX Swiss Exchange,CHF,BARN.SW
-BMED,BANCA MEDIOLANUM,Financials,Equity,3’670’585.69,0.03,3’670’585.69,166’769.00,22.01,Italy,Borsa Italiana,EUR,BMED.MI
-SOF,SOFINA SA,Financials,Equity,3’653’395.20,0.03,3’653’395.20,13’104.00,278.80,Belgium,Nyse Euronext - Euronext Brussels,EUR,SOF.BR
-SQN,SWISSQUOTE GROUP HOLDING SA,Financials,Equity,3’617’070.18,0.03,3’617’070.18,97’184.00,37.22,Switzerland,SIX Swiss Exchange,CHF,SQN.SW
-NDX1,NORDEX,Industrials,Equity,3’581’040.88,0.03,3’581’040.88,93’892.00,38.14,Germany,Xetra,EUR,NDX1.DE
-ROR,ROTORK PLC,Industrials,Equity,3’575’764.01,0.03,3’575’764.01,603’006.00,5.93,United Kingdom,London Stock Exchange,GBP,ROR.L
-BFT,BENEFIT SYSTEMS,Industrials,Equity,3’525’025.08,0.03,3’525’025.08,2’213.00,1’592.87,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,BFT.WA
-PSN,PERSIMMON PLC,Consumer Discretionary,Equity,3’518’457.28,0.03,3’518’457.28,244’358.00,14.40,United Kingdom,London Stock Exchange,GBP,PSN.L
-TE,TECHNIP ENERGIES,Energy,Equity,3’500’020.26,0.03,3’500’020.26,100’749.00,34.74,France,Nyse Euronext - Euronext Paris,EUR,TE.PA
-FHZN,FLUGHAFEN ZUERICH AG,Industrials,Equity,3’492’607.97,0.03,3’492’607.97,15’154.00,230.47,Switzerland,SIX Swiss Exchange,CHF,FHZN.SW
-CAST,CASTELLUM,Real Estate,Equity,3’484’932.37,0.03,3’484’932.37,284’798.00,12.24,Sweden,Nasdaq Omx Nordic,SEK,CAST.ST
-AZA,AVANZA BANK HOLDING,Financials,Equity,3’472’896.92,0.03,3’472’896.92,99’695.00,34.84,Sweden,Nasdaq Omx Nordic,SEK,AZA.ST
-OCTV SDB,OCTAVE INTELLIGENCE SDR PLC,Information Technology,Equity,3’467’044.24,0.03,3’467’044.24,167’437.00,20.71,Sweden,Nasdaq Omx Nordic,SEK,OCTV-SDB.ST
-BIM,BIOMERIEUX SA,Health Care,Equity,3’448’133.55,0.03,3’448’133.55,37’017.00,93.15,France,Nyse Euronext - Euronext Paris,EUR,BIM.PA
-TEMN,TEMENOS AG,Information Technology,Equity,3’444’100.93,0.03,3’444’100.93,40’797.00,84.42,Switzerland,SIX Swiss Exchange,CHF,TEMN.SW
-ADEN,ADECCO GROUP AG,Industrials,Equity,3’427’111.66,0.03,3’427’111.66,126’233.00,27.15,Switzerland,SIX Swiss Exchange,CHF,ADEN.SW
-DIE,DIETEREN (D) SA,Consumer Discretionary,Equity,3’398’909.60,0.03,3’398’909.60,18’553.00,183.20,Belgium,Nyse Euronext - Euronext Brussels,EUR,DIE.BR
-LEG,LEG IMMOBILIEN N,Real Estate,Equity,3’394’048.50,0.03,3’394’048.50,63’738.00,53.25,Germany,Xetra,EUR,LEG.DE
-MTLN,METLEN ENERGY & METALS PLC,Industrials,Equity,3’383’097.60,0.03,3’383’097.60,78’240.00,43.24,Greece,Athens Exchange S.A. Cash Market,EUR,MTLN.AT
-EDPR,EDP RENEWABLES SA,Utilities,Equity,3’358’533.24,0.03,3’358’533.24,239’724.00,14.01,Portugal,Nyse Euronext - Euronext Lisbon,EUR,EDPR.LS
-WDP,WAREHOUSES DE PAUW NV,Real Estate,Equity,3’355’275.06,0.03,3’355’275.06,171’013.00,19.62,Belgium,Nyse Euronext - Euronext Brussels,EUR,WDP.BR
-BBOX,TRITAX BIG BOX REIT PLC,Real Estate,Equity,3’340’792.29,0.03,3’340’792.29,1’948’376.00,1.71,United Kingdom,London Stock Exchange,GBP,BBOX.L
-DEMANT,DEMANT,Health Care,Equity,3’330’073.76,0.03,3’330’073.76,71’183.00,46.78,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,DEMANT.CO
-BCVN,BC VAUD N,Financials,Equity,3’326’033.73,0.03,3’326’033.73,23’345.00,142.47,Switzerland,SIX Swiss Exchange,CHF,BCVN.SW
-BME,B&M EUROPEAN VALUE RETAIL PLC,Consumer Discretionary,Equity,3’320’963.40,0.03,3’320’963.40,785’833.00,4.23,United Kingdom,London Stock Exchange,GBP,BME.L
-RAND,RANDSTAD HOLDING,Industrials,Equity,3’293’615.52,0.03,3’293’615.52,79’326.00,41.52,Netherlands,Euronext Amsterdam,EUR,RAND.AS
-ALK B,ALK-ABELLO CLASS B,Health Care,Equity,3’291’965.32,0.03,3’291’965.32,99’357.00,33.13,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ALK-B.CO
-ELIS,ELIS SA,Industrials,Equity,3’285’404.40,0.03,3’285’404.40,132’690.00,24.76,France,Nyse Euronext - Euronext Paris,EUR,ELIS.PA
-VALMT,VALMET CORP,Industrials,Equity,3’272’327.76,0.03,3’272’327.76,114’738.00,28.52,Finland,Nasdaq Omx Helsinki Ltd.,EUR,VALMT.HE
-EMG,MAN GROUP PLC,Financials,Equity,3’268’503.82,0.03,3’268’503.82,935’434.00,3.49,United Kingdom,London Stock Exchange,GBP,EMG.L
-ENG,ENAGAS SA,Utilities,Equity,3’211’388.13,0.03,3’211’388.13,176’353.00,18.21,Spain,Bolsa De Madrid,EUR,ENG.MC
-RS1,RS GROUP PLC,Industrials,Equity,3’175’702.94,0.03,3’175’702.94,337’152.00,9.42,United Kingdom,London Stock Exchange,GBP,RS1.L
-CPR,DAVIDE CAMPARI MILANO NV,Consumer Staples,Equity,3’167’333.96,0.03,3’167’333.96,448’758.00,7.06,Italy,Borsa Italiana,EUR,CPR.MI
-IGG,IG GROUP HOLDINGS PLC,Financials,Equity,3’166’902.60,0.03,3’166’902.60,270’421.00,11.71,United Kingdom,London Stock Exchange,GBP,IGG.L
-ADP,AEROPORTS DE PARIS SA,Industrials,Equity,3’156’532.80,0.03,3’156’532.80,26’044.00,121.20,France,Nyse Euronext - Euronext Paris,EUR,ADP.PA
-LUND B,LUNDBERGFORETAGEN CLASS B,Financials,Equity,3’154’047.99,0.03,3’154’047.99,60’876.00,51.81,Sweden,Nasdaq Omx Nordic,SEK,LUND-B.ST
-SALM,SALMAR,Consumer Staples,Equity,3’121’562.59,0.03,3’121’562.59,57’311.00,54.47,Norway,Oslo Bors Asa,NOK,SALM.OL
-ZEG,ZEGONA COMMUNICATIONS PLC,Communication,Equity,3’121’876.92,0.03,3’121’876.92,145’027.00,21.53,United Kingdom,London Stock Exchange,GBP,ZEG.L
-ZAB,ZABKA GROUP SOCIETE ANONYME SA,Consumer Staples,Equity,3’064’287.06,0.03,3’064’287.06,430’481.00,7.12,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,ZAB.WA
-AZM,AZIMUT HOLDING,Financials,Equity,3’064’925.87,0.03,3’064’925.87,81’449.00,37.63,Italy,Borsa Italiana,EUR,AZM.MI
-DRX,DRAX GROUP PLC,Utilities,Equity,3’061’582.09,0.03,3’061’582.09,284’452.00,10.76,United Kingdom,London Stock Exchange,GBP,DRX.L
-MYCR,MYCRONIC,Information Technology,Equity,3’053’054.60,0.03,3’053’054.60,112’154.00,27.22,Sweden,Nasdaq Omx Nordic,SEK,MYCR.ST
-LAGR B,LAGERCRANTZ GROUP CLASS B,Information Technology,Equity,3’044’344.67,0.03,3’044’344.67,144’043.00,21.13,Sweden,Nasdaq Omx Nordic,SEK,LAGR-B.ST
-DNP,DINO POLSKA,Consumer Staples,Equity,3’028’605.79,0.03,3’028’605.79,364’176.00,8.32,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,DNP.WA
-MOH,MOTOR OIL (HELLAS) CORINTH REFINER,Energy,Equity,3’029’452.50,0.03,3’029’452.50,51’130.00,59.25,Greece,Athens Exchange S.A. Cash Market,EUR,MOH.AT
-PAH3,PORSCHE AUTOMOBIL HOLDING PREF,Consumer Discretionary,Equity,3’018’732.08,0.03,3’018’732.08,127’588.00,23.66,Germany,Xetra,EUR,PAH3.DE
-AKE,ARKEMA SA,Materials,Equity,3’001’067.20,0.03,3’001’067.20,54’764.00,54.80,France,Nyse Euronext - Euronext Paris,EUR,AKE.PA
-AALB,AALBERTS,Industrials,Equity,2’999’698.00,0.03,2’999’698.00,73’450.00,40.84,Netherlands,Euronext Amsterdam,EUR,AALB.AS
-GEKTERNA,GEK TERNA,Industrials,Equity,2’993’061.26,0.03,2’993’061.26,66’899.00,44.74,Greece,Athens Exchange S.A. Cash Market,EUR,GEKTERNA.AT
-JMAT,JOHNSON MATTHEY PLC,Materials,Equity,2’988’905.93,0.03,2’988’905.93,95’954.00,31.15,United Kingdom,London Stock Exchange,GBP,JMAT.L
+RED,REDEIA CORPORACION SA,Utilities,Equity,3’768’780.72,0.04,3’768’780.72,223’269.00,16.88,Spain,Bolsa De Madrid,EUR,RED.MC
+AVOL,AVOLTA AG,Consumer Discretionary,Equity,3’753’526.52,0.03,3’753’526.52,73’073.00,51.37,Switzerland,SIX Swiss Exchange,CHF,AVOL.SW
+SBMO,SBM OFFSHORE,Energy,Equity,3’742’245.04,0.03,3’742’245.04,102’359.00,36.56,Netherlands,Euronext Amsterdam,EUR,SBMO.AS
+BARN,BARRY CALLEBAUT AG,Consumer Staples,Equity,3’739’516.41,0.03,3’739’516.41,2’686.00,1’392.22,Switzerland,SIX Swiss Exchange,CHF,BARN.SW
+BTRW,BARRATT REDROW PLC,Consumer Discretionary,Equity,3’726’260.66,0.03,3’726’260.66,1’092’131.00,3.41,United Kingdom,London Stock Exchange,GBP,BTRW.L
+VER,VERBUND AG,Utilities,Equity,3’718’496.25,0.03,3’718’496.25,51’325.00,72.45,Austria,Wiener Boerse Ag,EUR,VER.VI
+CDR,CD PROJEKT RED,Communication,Equity,3’714’001.59,0.03,3’714’001.59,58’739.00,63.23,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,CDR.WA
+P911,DR ING HC F PORSCHE PRF AG,Consumer Discretionary,Equity,3’702’846.15,0.03,3’702’846.15,82’377.00,44.95,Germany,Xetra,EUR,P911.DE
+NDX1,NORDEX,Industrials,Equity,3’641’131.76,0.03,3’641’131.76,93’892.00,38.78,Germany,Xetra,EUR,NDX1.DE
+SOF,SOFINA SA,Financials,Equity,3’621’945.60,0.03,3’621’945.60,13’104.00,276.40,Belgium,Nyse Euronext - Euronext Brussels,EUR,SOF.BR
+BMED,BANCA MEDIOLANUM,Financials,Equity,3’590’536.57,0.03,3’590’536.57,166’769.00,21.53,Italy,Borsa Italiana,EUR,BMED.MI
+ROR,ROTORK PLC,Industrials,Equity,3’571’183.64,0.03,3’571’183.64,603’006.00,5.92,United Kingdom,London Stock Exchange,GBP,ROR.L
+OCTV SDB,OCTAVE INTELLIGENCE SDR PLC,Information Technology,Equity,3’518’154.36,0.03,3’518’154.36,167’437.00,21.01,Sweden,Nasdaq Omx Nordic,SEK,OCTV-SDB.ST
+TE,TECHNIP ENERGIES,Energy,Equity,3’514’125.12,0.03,3’514’125.12,100’749.00,34.88,France,Nyse Euronext - Euronext Paris,EUR,TE.PA
+SQN,SWISSQUOTE GROUP HOLDING SA,Financials,Equity,3’514’474.64,0.03,3’514’474.64,97’184.00,36.16,Switzerland,SIX Swiss Exchange,CHF,SQN.SW
+CAST,CASTELLUM,Real Estate,Equity,3’492’643.22,0.03,3’492’643.22,284’798.00,12.26,Sweden,Nasdaq Omx Nordic,SEK,CAST.ST
+FHZN,FLUGHAFEN ZUERICH AG,Industrials,Equity,3’488’868.13,0.03,3’488’868.13,15’154.00,230.23,Switzerland,SIX Swiss Exchange,CHF,FHZN.SW
+PSN,PERSIMMON PLC,Consumer Discretionary,Equity,3’484’613.46,0.03,3’484’613.46,244’358.00,14.26,United Kingdom,London Stock Exchange,GBP,PSN.L
+LEG,LEG IMMOBILIEN N,Real Estate,Equity,3’438’665.10,0.03,3’438’665.10,63’738.00,53.95,Germany,Xetra,EUR,LEG.DE
+ADEN,ADECCO GROUP AG,Industrials,Equity,3’421’676.09,0.03,3’421’676.09,126’233.00,27.11,Switzerland,SIX Swiss Exchange,CHF,ADEN.SW
+BIM,BIOMERIEUX SA,Health Care,Equity,3’416’669.10,0.03,3’416’669.10,37’017.00,92.30,France,Nyse Euronext - Euronext Paris,EUR,BIM.PA
+WDP,WAREHOUSES DE PAUW NV,Real Estate,Equity,3’401’448.57,0.03,3’401’448.57,171’013.00,19.89,Belgium,Nyse Euronext - Euronext Brussels,EUR,WDP.BR
+AZA,AVANZA BANK HOLDING,Financials,Equity,3’399’668.77,0.03,3’399’668.77,99’695.00,34.10,Sweden,Nasdaq Omx Nordic,SEK,AZA.ST
+EDPR,EDP RENEWABLES SA,Utilities,Equity,3’394’491.84,0.03,3’394’491.84,239’724.00,14.16,Portugal,Nyse Euronext - Euronext Lisbon,EUR,EDPR.LS
+DIE,DIETEREN (D) SA,Consumer Discretionary,Equity,3’387’777.80,0.03,3’387’777.80,18’553.00,182.60,Belgium,Nyse Euronext - Euronext Brussels,EUR,DIE.BR
+BBOX,TRITAX BIG BOX REIT PLC,Real Estate,Equity,3’377’572.39,0.03,3’377’572.39,1’948’376.00,1.73,United Kingdom,London Stock Exchange,GBP,BBOX.L
+TEMN,TEMENOS AG,Information Technology,Equity,3’360’510.24,0.03,3’360’510.24,40’797.00,82.37,Switzerland,SIX Swiss Exchange,CHF,TEMN.SW
+BME,B&M EUROPEAN VALUE RETAIL PLC,Consumer Discretionary,Equity,3’346’315.00,0.03,3’346’315.00,785’833.00,4.26,United Kingdom,London Stock Exchange,GBP,BME.L
+BFT,BENEFIT SYSTEMS,Industrials,Equity,3’343’661.99,0.03,3’343’661.99,2’213.00,1’510.92,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,BFT.WA
+ALK B,ALK-ABELLO CLASS B,Health Care,Equity,3’342’536.57,0.03,3’342’536.57,99’357.00,33.64,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ALK-B.CO
+DEMANT,DEMANT,Health Care,Equity,3’330’121.93,0.03,3’330’121.93,71’183.00,46.78,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,DEMANT.CO
+EMG,MAN GROUP PLC,Financials,Equity,3’326’196.47,0.03,3’326’196.47,935’434.00,3.56,United Kingdom,London Stock Exchange,GBP,EMG.L
+MTLN,METLEN ENERGY & METALS PLC,Industrials,Equity,3’317’376.00,0.03,3’317’376.00,78’240.00,42.40,Greece,Athens Exchange S.A. Cash Market,EUR,MTLN.AT
+RAND,RANDSTAD HOLDING,Industrials,Equity,3’316’620.06,0.03,3’316’620.06,79’326.00,41.81,Netherlands,Euronext Amsterdam,EUR,RAND.AS
+BCVN,BC VAUD N,Financials,Equity,3’303’388.89,0.03,3’303’388.89,23’345.00,141.50,Switzerland,SIX Swiss Exchange,CHF,BCVN.SW
+VALMT,VALMET CORP,Industrials,Equity,3’286’096.32,0.03,3’286’096.32,114’738.00,28.64,Finland,Nasdaq Omx Helsinki Ltd.,EUR,VALMT.HE
+ELIS,ELIS SA,Industrials,Equity,3’280’096.80,0.03,3’280’096.80,132’690.00,24.72,France,Nyse Euronext - Euronext Paris,EUR,ELIS.PA
+ENG,ENAGAS SA,Utilities,Equity,3’271’348.15,0.03,3’271’348.15,176’353.00,18.55,Spain,Bolsa De Madrid,EUR,ENG.MC
+RS1,RS GROUP PLC,Industrials,Equity,3’201’212.64,0.03,3’201’212.64,337’152.00,9.49,United Kingdom,London Stock Exchange,GBP,RS1.L
+CPR,DAVIDE CAMPARI MILANO NV,Consumer Staples,Equity,3’169’129.00,0.03,3’169’129.00,448’758.00,7.06,Italy,Borsa Italiana,EUR,CPR.MI
+LUND B,LUNDBERGFORETAGEN CLASS B,Financials,Equity,3’163’840.51,0.03,3’163’840.51,60’876.00,51.97,Sweden,Nasdaq Omx Nordic,SEK,LUND-B.ST
+ADP,AEROPORTS DE PARIS SA,Industrials,Equity,3’153’928.40,0.03,3’153’928.40,26’044.00,121.10,France,Nyse Euronext - Euronext Paris,EUR,ADP.PA
+ZAB,ZABKA GROUP SOCIETE ANONYME SA,Consumer Staples,Equity,3’123’186.78,0.03,3’123’186.78,430’481.00,7.26,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,ZAB.WA
+ZEG,ZEGONA COMMUNICATIONS PLC,Communication,Equity,3’094’799.13,0.03,3’094’799.13,145’027.00,21.34,United Kingdom,London Stock Exchange,GBP,ZEG.L
+DRX,DRAX GROUP PLC,Utilities,Equity,3’092’999.71,0.03,3’092’999.71,284’452.00,10.87,United Kingdom,London Stock Exchange,GBP,DRX.L
+MYCR,MYCRONIC,Information Technology,Equity,3’086’040.93,0.03,3’086’040.93,112’154.00,27.52,Sweden,Nasdaq Omx Nordic,SEK,MYCR.ST
+SALM,SALMAR,Consumer Staples,Equity,3’070’759.03,0.03,3’070’759.03,57’311.00,53.58,Norway,Oslo Bors Asa,NOK,SALM.OL
+JMAT,JOHNSON MATTHEY PLC,Materials,Equity,3’064’509.03,0.03,3’064’509.03,95’954.00,31.94,United Kingdom,London Stock Exchange,GBP,JMAT.L
+LAGR B,LAGERCRANTZ GROUP CLASS B,Information Technology,Equity,3’063’874.37,0.03,3’063’874.37,144’043.00,21.27,Sweden,Nasdaq Omx Nordic,SEK,LAGR-B.ST
+AALB,AALBERTS,Industrials,Equity,3’048’175.00,0.03,3’048’175.00,73’450.00,41.50,Netherlands,Euronext Amsterdam,EUR,AALB.AS
+AKE,ARKEMA SA,Materials,Equity,3’044’878.40,0.03,3’044’878.40,54’764.00,55.60,France,Nyse Euronext - Euronext Paris,EUR,AKE.PA
+IGG,IG GROUP HOLDINGS PLC,Financials,Equity,3’034’449.15,0.03,3’034’449.15,270’421.00,11.22,United Kingdom,London Stock Exchange,GBP,IGG.L
+AZM,AZIMUT HOLDING,Financials,Equity,3’028’273.82,0.03,3’028’273.82,81’449.00,37.18,Italy,Borsa Italiana,EUR,AZM.MI
+MOH,MOTOR OIL (HELLAS) CORINTH REFINER,Energy,Equity,3’024’339.50,0.03,3’024’339.50,51’130.00,59.15,Greece,Athens Exchange S.A. Cash Market,EUR,MOH.AT
+GEKTERNA,GEK TERNA,Industrials,Equity,2’983’695.40,0.03,2’983’695.40,66’899.00,44.60,Greece,Athens Exchange S.A. Cash Market,EUR,GEKTERNA.AT
+GL9,GLANBIA PLC,Consumer Staples,Equity,2’982’468.51,0.03,2’982’468.51,165’417.00,18.03,Ireland,Irish Stock Exchange - All Market,EUR,GL9.IR
 CVC,CVC CAPITAL PARTNERS PLC,Financials,Equity,2’980’568.16,0.03,2’980’568.16,200’307.00,14.88,Netherlands,Euronext Amsterdam,EUR,CVC.AS
-UNI,UNICAJA BANCO SA,Financials,Equity,2’957’343.12,0.03,2’957’343.12,890’766.00,3.32,Spain,Bolsa De Madrid,EUR,UNI.MC
-EVD,CTS EVENTIM AG,Communication,Equity,2’953’471.35,0.03,2’953’471.35,45’473.00,64.95,Germany,Xetra,EUR,EVD.DE
-BZU,BUZZI,Materials,Equity,2’941’446.15,0.03,2’941’446.15,65’235.00,45.09,Italy,Borsa Italiana,EUR,BZU.MI
-VOE,VOESTALPINE AG,Materials,Equity,2’937’838.00,0.03,2’937’838.00,86’407.00,34.00,Austria,Wiener Boerse Ag,EUR,VOE.VI
-VAR,VAR ENERGI,Energy,Equity,2’938’091.31,0.03,2’938’091.31,692’457.00,4.24,Norway,Oslo Bors Asa,NOK,VAR.OL
-INVP,INVESTEC PLC,Financials,Equity,2’936’322.37,0.03,2’936’322.37,419’750.00,7.00,United Kingdom,London Stock Exchange,GBP,INVP.L
-SAGA B,SAGAX CLASS B,Real Estate,Equity,2’936’472.03,0.03,2’936’472.03,169’679.00,17.31,Sweden,Nasdaq Omx Nordic,SEK,SAGA-B.ST
-SRP,SERCO GROUP PLC,Industrials,Equity,2’925’550.71,0.03,2’925’550.71,863’373.00,3.39,United Kingdom,London Stock Exchange,GBP,SRP.L
-GL9,GLANBIA PLC,Consumer Staples,Equity,2’904’722.52,0.03,2’904’722.52,165’417.00,17.56,Ireland,Irish Stock Exchange - All Market,EUR,GL9.IR
-MAP,MAPFRE SA,Financials,Equity,2’884’704.30,0.03,2’884’704.30,700’511.00,4.12,Spain,Bolsa De Madrid,EUR,MAP.MC
-VSURE,VERISURE PLC,Industrials,Equity,2’835’916.70,0.03,2’835’916.70,244’581.00,11.60,Sweden,Nasdaq Omx Nordic,EUR,VSURE.ST
-A2A,A2A,Utilities,Equity,2’833’115.53,0.03,2’833’115.53,1’265’914.00,2.24,Italy,Borsa Italiana,EUR,A2A.MI
-TPRO,TECHNOPROBE SPA,Information Technology,Equity,2’803’927.86,0.03,2’803’927.86,145’206.00,19.31,Italy,Borsa Italiana,EUR,TPRO.MI
-ROSE,ROSEBANK INDUSTRIES PLC,Industrials,Equity,2’795’978.66,0.03,2’795’978.66,706’115.00,3.96,United Kingdom,London Stock Exchange,GBP,ROSE.L
-AYV,AYVENS SA,Industrials,Equity,2’787’555.84,0.03,2’787’555.84,281’856.00,9.89,France,Nyse Euronext - Euronext Paris,EUR,AYV.PA
-VK,VALLOUREC SA,Energy,Equity,2’762’983.86,0.03,2’762’983.86,175’539.00,15.74,France,Nyse Euronext - Euronext Paris,EUR,VK.PA
-ARCAD,ARCADIS NV,Industrials,Equity,2’758’526.40,0.03,2’758’526.40,57’855.00,47.68,Netherlands,Euronext Amsterdam,EUR,ARCAD.AS
-UMI,UMICORE SA,Materials,Equity,2’755’532.25,0.03,2’755’532.25,159’741.00,17.25,Belgium,Nyse Euronext - Euronext Brussels,EUR,UMI.BR
-TECN,TECAN GROUP AG,Health Care,Equity,2’741’843.05,0.03,2’741’843.05,10’051.00,272.79,Switzerland,SIX Swiss Exchange,CHF,TECN.SW
-GFC,GECINA SA,Real Estate,Equity,2’741’289.30,0.03,2’741’289.30,42’402.00,64.65,France,Nyse Euronext - Euronext Paris,EUR,GFC.PA
-VEND,VEND MARKETPLACES ASA,Communication,Equity,2’717’422.01,0.03,2’717’422.01,130’102.00,20.89,Norway,Oslo Bors Asa,NOK,VEND.OL
-DKSH,DKSH HOLDING AG,Industrials,Equity,2’716’688.58,0.03,2’716’688.58,30’833.00,88.11,Switzerland,SIX Swiss Exchange,CHF,DKSH.SW
-BKG,BERKELEY GROUP HOLDINGS (THE),Consumer Discretionary,Equity,2’714’683.04,0.03,2’714’683.04,76’901.00,35.30,United Kingdom,London Stock Exchange,GBP,BKG.L
-MTO,MITIE GROUP PLC,Industrials,Equity,2’711’188.73,0.03,2’711’188.73,1’078’013.00,2.51,United Kingdom,London Stock Exchange,GBP,MTO.L
-NEM,NEMETSCHEK,Information Technology,Equity,2’695’963.65,0.03,2’695’963.65,48’973.00,55.05,Germany,Xetra,EUR,NEM.DE
-MNDI,MONDI PLC,Materials,Equity,2’689’765.98,0.03,2’689’765.98,289’920.00,9.28,United Kingdom,London Stock Exchange,GBP,MNDI.L
-LOOMIS,LOOMIS CLASS B,Industrials,Equity,2’668’019.33,0.02,2’668’019.33,53’428.00,49.94,Sweden,Nasdaq Omx Nordic,SEK,LOOMIS.ST
-ALLN,ALLREAL HOLDING AG,Real Estate,Equity,2’656’441.25,0.02,2’656’441.25,12’953.00,205.08,Switzerland,SIX Swiss Exchange,CHF,ALLN.SW
-ING,ING BANK SLASKI SA,Financials,Equity,2’648’938.42,0.02,2’648’938.42,25’468.00,104.01,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,ING.WA
-KBCA,KBC ANCORA NV,Financials,Equity,2’644’161.60,0.02,2’644’161.60,28’993.00,91.20,Belgium,Nyse Euronext - Euronext Brussels,EUR,KBCA.BR
-CCC,COMPUTACENTER PLC,Information Technology,Equity,2’638’156.14,0.02,2’638’156.14,49’077.00,53.76,United Kingdom,London Stock Exchange,GBP,CCC.L
-SUN,SULZER AG,Industrials,Equity,2’604’832.47,0.02,2’604’832.47,12’941.00,201.28,Switzerland,SIX Swiss Exchange,CHF,SUN.SW
-TEP,TELEPERFORMANCE,Industrials,Equity,2’603’530.84,0.02,2’603’530.84,40’042.00,65.02,France,Nyse Euronext - Euronext Paris,EUR,TEP.PA
-BAMNB,BAM GROEP KONINKLIJKE NV,Industrials,Equity,2’601’974.16,0.02,2’601’974.16,191’886.00,13.56,Netherlands,Euronext Amsterdam,EUR,BAMNB.AS
-RAA,RATIONAL AG,Industrials,Equity,2’599’551.50,0.02,2’599’551.50,4’123.00,630.50,Germany,Xetra,EUR,RAA.DE
-IP,INTERPUMP GROUP,Industrials,Equity,2’595’425.04,0.02,2’595’425.04,66’996.00,38.74,Italy,Borsa Italiana,EUR,IP.MI
-MANTA,MANDATUM,Financials,Equity,2’590’647.84,0.02,2’590’647.84,436’136.00,5.94,Finland,Nasdaq Omx Helsinki Ltd.,EUR,MANTA.HE
-BGN,BANCA GENERALI,Financials,Equity,2’578’195.35,0.02,2’578’195.35,43’959.00,58.65,Italy,Borsa Italiana,EUR,BGN.MI
-ENT,ENTAIN PLC,Consumer Discretionary,Equity,2’558’998.99,0.02,2’558’998.99,462’520.00,5.53,United Kingdom,London Stock Exchange,GBP,ENT.L
-ALO,ALSTOM SA,Industrials,Equity,2’545’271.59,0.02,2’545’271.59,276’961.00,9.19,France,Nyse Euronext - Euronext Paris,EUR,ALO.PA
-BPT,BRIDGEPOINT GROUP PLC,Financials,Equity,2’539’650.12,0.02,2’539’650.12,511’245.00,4.97,United Kingdom,London Stock Exchange,GBP,BPT.L
-INCH,INCHCAPE PLC,Consumer Discretionary,Equity,2’528’310.58,0.02,2’528’310.58,307’158.00,8.23,United Kingdom,London Stock Exchange,GBP,INCH.L
-NDA,AURUBIS AG,Materials,Equity,2’522’926.70,0.02,2’522’926.70,20’629.00,122.30,Germany,Xetra,EUR,NDA.DE
-BALD B,FASTIGHETS BALDER CLASS B,Real Estate,Equity,2’523’138.73,0.02,2’523’138.73,517’381.00,4.88,Sweden,Nasdaq Omx Nordic,SEK,BALD-B.ST
-AIXA,AIXTRON,Information Technology,Equity,2’503’936.08,0.02,2’503’936.08,87’306.00,28.68,Germany,Xetra,EUR,AIXA.DE
-FNTN,FREENET AG,Communication,Equity,2’490’236.84,0.02,2’490’236.84,97’733.00,25.48,Germany,Xetra,EUR,FNTN.DE
-HER,HERA,Utilities,Equity,2’474’345.25,0.02,2’474’345.25,656’325.00,3.77,Italy,Borsa Italiana,EUR,HER.MI
-PHP,PRIMARY HEALTH PROPERTIES REIT PLC,Real Estate,Equity,2’472’292.55,0.02,2’472’292.55,2’125’238.00,1.16,United Kingdom,London Stock Exchange,GBP,PHP.L
-PNN,PENNON GROUP PLC,Utilities,Equity,2’461’974.57,0.02,2’461’974.57,580’594.00,4.24,United Kingdom,London Stock Exchange,GBP,PNN.L
-EZJ,EASYJET,Industrials,Equity,2’459’796.55,0.02,2’459’796.55,296’329.00,8.30,United Kingdom,London Stock Exchange,GBP,EZJ.L
-RUI,RUBIS,Utilities,Equity,2’452’259.54,0.02,2’452’259.54,67’481.00,36.34,France,Nyse Euronext - Euronext Paris,EUR,RUI.PA
-MIL,BANK MILLENNIUM SA,Financials,Equity,2’449’202.73,0.02,2’449’202.73,474’038.00,5.17,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,MIL.WA
-ACP,ASSECO POLAND SA,Information Technology,Equity,2’442’521.25,0.02,2’442’521.25,45’698.00,53.45,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,ACP.WA
-BELA,JUMBO,Consumer Discretionary,Equity,2’433’954.60,0.02,2’433’954.60,87’805.00,27.72,Greece,Athens Exchange S.A. Cash Market,EUR,BELA.AT
-CWK,CRANSWICK PLC,Consumer Staples,Equity,2’426’116.93,0.02,2’426’116.93,39’109.00,62.04,United Kingdom,London Stock Exchange,GBP,CWK.L
-DLG,DELONGHI,Consumer Discretionary,Equity,2’405’864.82,0.02,2’405’864.82,50’907.00,47.26,Italy,Borsa Italiana,EUR,DLG.MI
+UMI,UMICORE SA,Materials,Equity,2’961’598.14,0.03,2’961’598.14,159’741.00,18.54,Belgium,Nyse Euronext - Euronext Brussels,EUR,UMI.BR
+SRP,SERCO GROUP PLC,Industrials,Equity,2’954’037.70,0.03,2’954’037.70,863’373.00,3.42,United Kingdom,London Stock Exchange,GBP,SRP.L
+PAH3,PORSCHE AUTOMOBIL HOLDING PREF,Consumer Discretionary,Equity,2’949’834.56,0.03,2’949’834.56,127’588.00,23.12,Germany,Xetra,EUR,PAH3.DE
+TPRO,TECHNOPROBE SPA,Information Technology,Equity,2’941’873.56,0.03,2’941’873.56,145’206.00,20.26,Italy,Borsa Italiana,EUR,TPRO.MI
+BZU,BUZZI,Materials,Equity,2’938’184.40,0.03,2’938’184.40,65’235.00,45.04,Italy,Borsa Italiana,EUR,BZU.MI
+DNP,DINO POLSKA,Consumer Staples,Equity,2’935’707.50,0.03,2’935’707.50,364’176.00,8.06,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,DNP.WA
+SAGA B,SAGAX CLASS B,Real Estate,Equity,2’923’364.14,0.03,2’923’364.14,169’679.00,17.23,Sweden,Nasdaq Omx Nordic,SEK,SAGA-B.ST
+INVP,INVESTEC PLC,Financials,Equity,2’923’684.05,0.03,2’923’684.05,419’750.00,6.97,United Kingdom,London Stock Exchange,GBP,INVP.L
+EVD,CTS EVENTIM AG,Communication,Equity,2’923’913.90,0.03,2’923’913.90,45’473.00,64.30,Germany,Xetra,EUR,EVD.DE
+VOE,VOESTALPINE AG,Materials,Equity,2’911’915.90,0.03,2’911’915.90,86’407.00,33.70,Austria,Wiener Boerse Ag,EUR,VOE.VI
+VAR,VAR ENERGI,Energy,Equity,2’912’399.00,0.03,2’912’399.00,692’457.00,4.21,Norway,Oslo Bors Asa,NOK,VAR.OL
+UNI,UNICAJA BANCO SA,Financials,Equity,2’905’678.69,0.03,2’905’678.69,890’766.00,3.26,Spain,Bolsa De Madrid,EUR,UNI.MC
+ROSE,ROSEBANK INDUSTRIES PLC,Industrials,Equity,2’886’645.26,0.03,2’886’645.26,706’115.00,4.09,United Kingdom,London Stock Exchange,GBP,ROSE.L
+MAP,MAPFRE SA,Financials,Equity,2’835’668.53,0.03,2’835’668.53,700’511.00,4.05,Spain,Bolsa De Madrid,EUR,MAP.MC
+A2A,A2A,Utilities,Equity,2’828’051.88,0.03,2’828’051.88,1’265’914.00,2.23,Italy,Borsa Italiana,EUR,A2A.MI
+VSURE,VERISURE PLC,Industrials,Equity,2’806’566.98,0.03,2’806’566.98,244’581.00,11.48,Sweden,Nasdaq Omx Nordic,EUR,VSURE.ST
+ARCAD,ARCADIS NV,Industrials,Equity,2’796’710.70,0.03,2’796’710.70,57’855.00,48.34,Netherlands,Euronext Amsterdam,EUR,ARCAD.AS
+BKG,BERKELEY GROUP HOLDINGS (THE),Consumer Discretionary,Equity,2’793’432.73,0.03,2’793’432.73,76’901.00,36.32,United Kingdom,London Stock Exchange,GBP,BKG.L
+VK,VALLOUREC SA,Energy,Equity,2’786’681.62,0.03,2’786’681.62,175’539.00,15.88,France,Nyse Euronext - Euronext Paris,EUR,VK.PA
+AYV,AYVENS SA,Industrials,Equity,2’786’146.56,0.03,2’786’146.56,281’856.00,9.88,France,Nyse Euronext - Euronext Paris,EUR,AYV.PA
+TECN,TECAN GROUP AG,Health Care,Equity,2’746’257.90,0.03,2’746’257.90,10’051.00,273.23,Switzerland,SIX Swiss Exchange,CHF,TECN.SW
+VEND,VEND MARKETPLACES ASA,Communication,Equity,2’725’006.20,0.03,2’725’006.20,130’102.00,20.95,Norway,Oslo Bors Asa,NOK,VEND.OL
+MTO,MITIE GROUP PLC,Industrials,Equity,2’708’812.08,0.03,2’708’812.08,1’078’013.00,2.51,United Kingdom,London Stock Exchange,GBP,MTO.L
+MNDI,MONDI PLC,Materials,Equity,2’692’274.08,0.03,2’692’274.08,289’920.00,9.29,United Kingdom,London Stock Exchange,GBP,MNDI.L
+CCC,COMPUTACENTER PLC,Information Technology,Equity,2’691’149.15,0.03,2’691’149.15,49’077.00,54.83,United Kingdom,London Stock Exchange,GBP,CCC.L
+DKSH,DKSH HOLDING AG,Industrials,Equity,2’688’764.33,0.03,2’688’764.33,30’833.00,87.20,Switzerland,SIX Swiss Exchange,CHF,DKSH.SW
+GFC,GECINA SA,Real Estate,Equity,2’679’806.40,0.02,2’679’806.40,42’402.00,63.20,France,Nyse Euronext - Euronext Paris,EUR,GFC.PA
+BAMNB,BAM GROEP KONINKLIJKE NV,Industrials,Equity,2’674’890.84,0.02,2’674’890.84,191’886.00,13.94,Netherlands,Euronext Amsterdam,EUR,BAMNB.AS
+ALLN,ALLREAL HOLDING AG,Real Estate,Equity,2’652’976.87,0.02,2’652’976.87,12’953.00,204.82,Switzerland,SIX Swiss Exchange,CHF,ALLN.SW
+IP,INTERPUMP GROUP,Industrials,Equity,2’651’701.68,0.02,2’651’701.68,66’996.00,39.58,Italy,Borsa Italiana,EUR,IP.MI
+LOOMIS,LOOMIS CLASS B,Industrials,Equity,2’650’429.48,0.02,2’650’429.48,53’428.00,49.61,Sweden,Nasdaq Omx Nordic,SEK,LOOMIS.ST
+RAA,RATIONAL AG,Industrials,Equity,2’646’966.00,0.02,2’646’966.00,4’123.00,642.00,Germany,Xetra,EUR,RAA.DE
+ING,ING BANK SLASKI SA,Financials,Equity,2’641’418.46,0.02,2’641’418.46,25’468.00,103.72,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,ING.WA
+SUN,SULZER AG,Industrials,Equity,2’632’249.34,0.02,2’632’249.34,12’941.00,203.40,Switzerland,SIX Swiss Exchange,CHF,SUN.SW
+ALO,ALSTOM SA,Industrials,Equity,2’631’129.50,0.02,2’631’129.50,276’961.00,9.50,France,Nyse Euronext - Euronext Paris,EUR,ALO.PA
+NEM,NEMETSCHEK,Information Technology,Equity,2’629’850.10,0.02,2’629’850.10,48’973.00,53.70,Germany,Xetra,EUR,NEM.DE
+KBCA,KBC ANCORA NV,Financials,Equity,2’626’765.80,0.02,2’626’765.80,28’993.00,90.60,Belgium,Nyse Euronext - Euronext Brussels,EUR,KBCA.BR
+ENT,ENTAIN PLC,Consumer Discretionary,Equity,2’583’925.78,0.02,2’583’925.78,462’520.00,5.59,United Kingdom,London Stock Exchange,GBP,ENT.L
+AIXA,AIXTRON,Information Technology,Equity,2’576’400.06,0.02,2’576’400.06,87’306.00,29.51,Germany,Xetra,EUR,AIXA.DE
+MANTA,MANDATUM,Financials,Equity,2’560’118.32,0.02,2’560’118.32,436’136.00,5.87,Finland,Nasdaq Omx Helsinki Ltd.,EUR,MANTA.HE
+TEP,TELEPERFORMANCE,Industrials,Equity,2’553’878.76,0.02,2’553’878.76,40’042.00,63.78,France,Nyse Euronext - Euronext Paris,EUR,TEP.PA
+BPT,BRIDGEPOINT GROUP PLC,Financials,Equity,2’537’423.84,0.02,2’537’423.84,511’245.00,4.96,United Kingdom,London Stock Exchange,GBP,BPT.L
+BALD B,FASTIGHETS BALDER CLASS B,Real Estate,Equity,2’517’666.23,0.02,2’517’666.23,517’381.00,4.87,Sweden,Nasdaq Omx Nordic,SEK,BALD-B.ST
+NDA,AURUBIS AG,Materials,Equity,2’506’423.50,0.02,2’506’423.50,20’629.00,121.50,Germany,Xetra,EUR,NDA.DE
+SOI,SOITEC SA,Information Technology,Equity,2’505’231.00,0.02,2’505’231.00,22’590.00,110.90,France,Nyse Euronext - Euronext Paris,EUR,SOI.PA
+BGN,BANCA GENERALI,Financials,Equity,2’501’267.10,0.02,2’501’267.10,43’959.00,56.90,Italy,Borsa Italiana,EUR,BGN.MI
+INCH,INCHCAPE PLC,Consumer Discretionary,Equity,2’496’635.41,0.02,2’496’635.41,307’158.00,8.13,United Kingdom,London Stock Exchange,GBP,INCH.L
+QQ.,QINETIQ GROUP PLC,Industrials,Equity,2’484’990.46,0.02,2’484’990.46,408’437.00,6.08,United Kingdom,London Stock Exchange,GBP,QQ.L
+PHP,PRIMARY HEALTH PROPERTIES REIT PLC,Real Estate,Equity,2’475’220.99,0.02,2’475’220.99,2’125’238.00,1.16,United Kingdom,London Stock Exchange,GBP,PHP.L
+PNN,PENNON GROUP PLC,Utilities,Equity,2’466’776.81,0.02,2’466’776.81,580’594.00,4.25,United Kingdom,London Stock Exchange,GBP,PNN.L
+FNTN,FREENET AG,Communication,Equity,2’464’826.26,0.02,2’464’826.26,97’733.00,25.22,Germany,Xetra,EUR,FNTN.DE
+EZJ,EASYJET,Industrials,Equity,2’461’903.30,0.02,2’461’903.30,296’329.00,8.31,United Kingdom,London Stock Exchange,GBP,EZJ.L
+RUI,RUBIS,Utilities,Equity,2’457’658.02,0.02,2’457’658.02,67’481.00,36.42,France,Nyse Euronext - Euronext Paris,EUR,RUI.PA
+HER,HERA,Utilities,Equity,2’446’779.60,0.02,2’446’779.60,656’325.00,3.73,Italy,Borsa Italiana,EUR,HER.MI
+MIL,BANK MILLENNIUM SA,Financials,Equity,2’428’359.56,0.02,2’428’359.56,474’038.00,5.12,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,MIL.WA
+ACP,ASSECO POLAND SA,Information Technology,Equity,2’425’354.41,0.02,2’425’354.41,45’698.00,53.07,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,ACP.WA
+BELA,JUMBO,Consumer Discretionary,Equity,2’423’418.00,0.02,2’423’418.00,87’805.00,27.60,Greece,Athens Exchange S.A. Cash Market,EUR,BELA.AT
+DLG,DELONGHI,Consumer Discretionary,Equity,2’418’082.50,0.02,2’418’082.50,50’907.00,47.50,Italy,Borsa Italiana,EUR,DLG.MI
+CWK,CRANSWICK PLC,Consumer Staples,Equity,2’414’613.04,0.02,2’414’613.04,39’109.00,61.74,United Kingdom,London Stock Exchange,GBP,CWK.L
 REY,REPLY,Information Technology,Equity,2’403’842.40,0.02,2’403’842.40,18’378.00,130.80,Italy,Borsa Italiana,EUR,REY.MI
-QQ.,QINETIQ GROUP PLC,Industrials,Equity,2’386’703.74,0.02,2’386’703.74,408’437.00,5.84,United Kingdom,London Stock Exchange,GBP,QQ.L
-SOI,SOITEC SA,Information Technology,Equity,2’378’727.00,0.02,2’378’727.00,22’590.00,105.30,France,Nyse Euronext - Euronext Paris,EUR,SOI.PA
-BC,BRUNELLO CUCINELLI,Consumer Discretionary,Equity,2’368’350.00,0.02,2’368’350.00,27’700.00,85.50,Italy,Borsa Italiana,EUR,BC.MI
-ACX,ACERINOX,Materials,Equity,2’367’187.76,0.02,2’367’187.76,159’514.00,14.84,Spain,Bolsa De Madrid,EUR,ACX.MC
-VPK,KONINKLIJKE VOPAK,Energy,Equity,2’362’954.65,0.02,2’362’954.65,42’461.00,55.65,Netherlands,Euronext Amsterdam,EUR,VPK.AS
-PIRC,PIRELLI & C,Consumer Discretionary,Equity,2’355’481.98,0.02,2’355’481.98,374’183.00,6.29,Italy,Borsa Italiana,EUR,PIRC.MI
-TW.,TAYLOR WIMPEY PLC,Consumer Discretionary,Equity,2’337’672.13,0.02,2’337’672.13,2’708’878.00,0.86,United Kingdom,London Stock Exchange,GBP,TW.L
-TCAP,TP ICAP GROUP PLC,Financials,Equity,2’331’935.19,0.02,2’331’935.19,606’568.00,3.84,United Kingdom,London Stock Exchange,GBP,TCAP.L
-NEXI,NEXI,Financials,Equity,2’330’372.70,0.02,2’330’372.70,508’815.00,4.58,Italy,Borsa Italiana,EUR,NEXI.MI
-R3NK,RENK GROUP AG,Industrials,Equity,2’328’444.00,0.02,2’328’444.00,64’679.00,36.00,Germany,Xetra,EUR,R3NK.DE
-GRF,GRIFOLS CLASS A,Health Care,Equity,2’321’153.91,0.02,2’321’153.91,236’611.00,9.81,Spain,Bolsa De Madrid,EUR,GRF.MC
-HIK,HIKMA PHARMACEUTICALS PLC,Health Care,Equity,2’317’065.28,0.02,2’317’065.28,116’539.00,19.88,United Kingdom,London Stock Exchange,GBP,HIK.L
-RBREW,ROYAL UNIBREW,Consumer Staples,Equity,2’301’272.92,0.02,2’301’272.92,34’954.00,65.84,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,RBREW.CO
-HBR,HARBOUR ENERGY PLC,Energy,Equity,2’300’996.04,0.02,2’300’996.04,716’614.00,3.21,United Kingdom,London Stock Exchange,GBP,HBR.L
-TUI1,TUI N AG,Consumer Discretionary,Equity,2’298’700.78,0.02,2’298’700.78,337’647.00,6.81,United Kingdom,Xetra,EUR,TUI1.DE
-PUIG,PUIG BRANDS SA CLASS B,Consumer Staples,Equity,2’294’198.20,0.02,2’294’198.20,101’066.00,22.70,Spain,Bolsa De Madrid,EUR,PUIG.MC
-VZN,VZ HOLDING AG,Financials,Equity,2’289’487.70,0.02,2’289’487.70,11’748.00,194.88,Switzerland,SIX Swiss Exchange,CHF,VZN.SW
-HUBN,HUBER & SUHNER AG,Industrials,Equity,2’277’208.98,0.02,2’277’208.98,12’875.00,176.87,Switzerland,SIX Swiss Exchange,CHF,HUBN.SW
-TBCG,TBC BANK GROUP PLC,Financials,Equity,2’264’628.01,0.02,2’264’628.01,35’644.00,63.53,United Kingdom,London Stock Exchange,GBP,TBCG.L
-PLUS,PLUS500,Financials,Equity,2’263’056.31,0.02,2’263’056.31,55’767.00,40.58,United Kingdom,London Stock Exchange,GBP,PLUS.L
-ALLFG,ALLFUNDS GROUP PLC,Financials,Equity,2’258’340.00,0.02,2’258’340.00,225’834.00,10.00,Netherlands,Euronext Amsterdam,EUR,ALLFG.AS
-SFZN,SIEGFRIED HOLDING AG,Health Care,Equity,2’248’472.93,0.02,2’248’472.93,29’815.00,75.41,Switzerland,SIX Swiss Exchange,CHF,SFZN.SW
-BKW,BKW N AG,Utilities,Equity,2’243’426.69,0.02,2’243’426.69,15’855.00,141.50,Switzerland,SIX Swiss Exchange,CHF,BKW.SW
-HILS,HILL AND SMITH PLC,Materials,Equity,2’232’423.45,0.02,2’232’423.45,61’201.00,36.48,United Kingdom,London Stock Exchange,GBP,HILS.L
-BWY,BELLWAY PLC,Consumer Discretionary,Equity,2’210’847.00,0.02,2’210’847.00,85’699.00,25.80,United Kingdom,London Stock Exchange,GBP,BWY.L
-ITV,ITV PLC,Communication,Equity,2’208’872.90,0.02,2’208’872.90,2’912’790.00,0.76,United Kingdom,London Stock Exchange,GBP,ITV.L
-BC8,BECHTLE AG,Information Technology,Equity,2’201’707.20,0.02,2’201’707.20,65’527.00,33.60,Germany,Xetra,EUR,BC8.DE
-AAK,AAK,Consumer Staples,Equity,2’201’938.24,0.02,2’201’938.24,141’950.00,15.51,Sweden,Nasdaq Omx Nordic,SEK,AAK.ST
-KTY,GRUPA KETY,Materials,Equity,2’181’080.42,0.02,2’181’080.42,7’709.00,282.93,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,KTY.WA
-NOD,NORDIC SEMICONDUCTOR,Information Technology,Equity,2’177’348.68,0.02,2’177’348.68,132’416.00,16.44,Norway,Oslo Bors Asa,NOK,NOD.OL
-SWEC B,SWECO CLASS B,Industrials,Equity,2’174’574.62,0.02,2’174’574.62,168’728.00,12.89,Sweden,Nasdaq Omx Nordic,SEK,SWEC-B.ST
-SUNN,SUNRISE N CLASS A LTD,Communication,Equity,2’159’952.17,0.02,2’159’952.17,49’247.00,43.86,Switzerland,SIX Swiss Exchange,CHF,SUNN.SW
-SBNOR,SPAREBANKEN NORGE,Financials,Equity,2’145’060.97,0.02,2’145’060.97,111’944.00,19.16,Norway,Oslo Bors Asa,NOK,SBNOR.OL
-BOL,BOLLORE,Energy,Equity,2’131’709.46,0.02,2’131’709.46,557’164.00,3.83,France,Nyse Euronext - Euronext Paris,EUR,BOL.PA
-FPE3,FUCHS PREF,Materials,Equity,2’122’999.20,0.02,2’122’999.20,47’880.00,44.34,Germany,Xetra,EUR,FPE3.DE
-VONN,VONTOBEL HOLDING AG,Financials,Equity,2’112’163.10,0.02,2’112’163.10,21’822.00,96.79,Switzerland,SIX Swiss Exchange,CHF,VONN.SW
-LATO B,LATOUR INVESTMENT CLASS B,Industrials,Equity,2’105’714.32,0.02,2’105’714.32,107’240.00,19.64,Sweden,Nasdaq Omx Nordic,SEK,LATO-B.ST
-SOP,SOPRA STERIA GROUP,Information Technology,Equity,2’093’896.00,0.02,2’093’896.00,10’760.00,194.60,France,Nyse Euronext - Euronext Paris,EUR,SOP.PA
-SFSN,SFS GROUP AG,Industrials,Equity,2’083’683.24,0.02,2’083’683.24,13’010.00,160.16,Switzerland,SIX Swiss Exchange,CHF,SFSN.SW
-ATS,AT & S AUSTRIA TECHNOLOGIE & SYSTE,Information Technology,Equity,2’065’824.00,0.02,2’065’824.00,19’128.00,108.00,Austria,Wiener Boerse Ag,EUR,ATS.VI
-UTG,UNITE GROUP REIT PLC,Real Estate,Equity,2’066’718.38,0.02,2’066’718.38,370’411.00,5.58,United Kingdom,London Stock Exchange,GBP,UTG.L
-HTO,HELLENIC TELECOMMUNICATIONS ORGANI,Communication,Equity,2’062’255.04,0.02,2’062’255.04,110’636.00,18.64,Greece,Athens Exchange S.A. Cash Market,EUR,HTO.AT
-HUH1V,HUHTAMAKI,Materials,Equity,2’060’565.60,0.02,2’060’565.60,77’640.00,26.54,Finland,Nasdaq Omx Helsinki Ltd.,EUR,HUH1V.HE
-PAF,PAN AFRICAN RESOURCES PLC,Materials,Equity,2’047’379.95,0.02,2’047’379.95,1’707’148.00,1.20,United Kingdom,London Stock Exchange,GBP,PAF.L
-MOBN,MOBIMO HOLDING AG,Real Estate,Equity,2’039’537.21,0.02,2’039’537.21,5’512.00,370.02,Switzerland,SIX Swiss Exchange,CHF,MOBN.SW
-IFCN,INFICON HOLDING AG,Information Technology,Equity,2’031’364.27,0.02,2’031’364.27,12’300.00,165.15,Switzerland,SIX Swiss Exchange,CHF,IFCN.SW
-SHC,SHAFTESBURY CAPITAL REIT PLC,Real Estate,Equity,2’029’811.51,0.02,2’029’811.51,1’134’576.00,1.79,United Kingdom,London Stock Exchange,GBP,SHC.L
-SCYR,SACYR,Industrials,Equity,2’021’751.64,0.02,2’021’751.64,461’798.00,4.38,Spain,Bolsa De Madrid,EUR,SCYR.MC
-TGS,TGS NOPEC GEOPHYSICAL,Energy,Equity,2’007’574.34,0.02,2’007’574.34,153’511.00,13.08,Norway,Oslo Bors Asa,NOK,TGS.OL
-VATN,VALIANT HOLDING AG,Financials,Equity,1’997’869.32,0.02,1’997’869.32,12’291.00,162.55,Switzerland,SIX Swiss Exchange,CHF,VATN.SW
-FLS,FLSMIDTH AND CO CLASS B,Industrials,Equity,1’973’400.53,0.02,1’973’400.53,30’344.00,65.03,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,FLS.CO
-FDJU,FDJ UNITED,Consumer Discretionary,Equity,1’968’949.52,0.02,1’968’949.52,90’236.00,21.82,France,Nyse Euronext - Euronext Paris,EUR,FDJU.PA
-QLT,QUILTER PLC,Financials,Equity,1’966’315.94,0.02,1’966’315.94,854’398.00,2.30,United Kingdom,London Stock Exchange,GBP,QLT.L
-SCT,SOFTCAT PLC,Information Technology,Equity,1’962’813.31,0.02,1’962’813.31,103’141.00,19.03,United Kingdom,London Stock Exchange,GBP,SCT.L
-TEG,TAG IMMOBILIEN AG,Real Estate,Equity,1’921’951.90,0.02,1’921’951.90,158’839.00,12.10,Germany,Xetra,EUR,TEG.DE
-CMBN,CEMBRA MONEY BANK AG,Financials,Equity,1’904’177.60,0.02,1’904’177.60,20’991.00,90.71,Switzerland,SIX Swiss Exchange,CHF,CMBN.SW
-AKER,AKER,Industrials,Equity,1’888’638.08,0.02,1’888’638.08,18’758.00,100.68,Norway,Oslo Bors Asa,NOK,AKER.OL
-PUM,PUMA,Consumer Discretionary,Equity,1’867’695.66,0.02,1’867’695.66,79’578.00,23.47,Germany,Xetra,EUR,PUM.DE
-AAF,AIRTEL AFRICA PLC,Communication,Equity,1’855’492.94,0.02,1’855’492.94,549’920.00,3.37,United Kingdom,London Stock Exchange,GBP,AAF.L
-FR,VALEO,Consumer Discretionary,Equity,1’847’694.24,0.02,1’847’694.24,163’296.00,11.32,France,Nyse Euronext - Euronext Paris,EUR,FR.PA
-AXFO,AXFOOD,Consumer Staples,Equity,1’842’207.49,0.02,1’842’207.49,74’568.00,24.71,Sweden,Nasdaq Omx Nordic,SEK,AXFO.ST
-COV,COVIVIO SA,Real Estate,Equity,1’785’976.88,0.02,1’785’976.88,40’813.00,43.76,France,Nyse Euronext - Euronext Paris,EUR,COV.PA
-COTN,COMET HOLDING AG,Information Technology,Equity,1’770’928.28,0.02,1’770’928.28,5’620.00,315.11,Switzerland,SIX Swiss Exchange,CHF,COTN.SW
-KGX,KION GROUP AG,Industrials,Equity,1’765’658.62,0.02,1’765’658.62,57’739.00,30.58,Germany,Xetra,EUR,KGX.DE
-HOLM B,HOLMEN CLASS B,Materials,Equity,1’661’793.10,0.02,1’661’793.10,65’056.00,25.54,Sweden,Nasdaq Omx Nordic,SEK,HOLM-B.ST
-TOM,TOMRA SYSTEMS,Industrials,Equity,1’656’358.71,0.02,1’656’358.71,214’813.00,7.71,Norway,Oslo Bors Asa,NOK,TOM.OL
-XTB,XTB,Financials,Equity,1’639’832.76,0.02,1’639’832.76,59’033.00,27.78,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,XTB.WA
-ROCK B,ROCKWOOL CLASS B,Industrials,Equity,1’634’956.77,0.02,1’634’956.77,71’159.00,22.98,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ROCK-B.CO
-DLN,DERWENT LONDON REIT PLC,Real Estate,Equity,1’633’990.49,0.02,1’633’990.49,72’281.00,22.61,United Kingdom,London Stock Exchange,GBP,DLN.L
-FTK,FLATEXDEGIRO N,Financials,Equity,1’582’279.44,0.01,1’582’279.44,64’954.00,24.36,Germany,Xetra,EUR,FTK.DE
-AG1,AUTO1 GROUP,Consumer Discretionary,Equity,1’562’629.46,0.01,1’562’629.46,106’883.00,14.62,Germany,Xetra,EUR,AG1.DE
-ZEAL,ZEALAND PHARMA,Health Care,Equity,1’526’680.09,0.01,1’526’680.09,47’876.00,31.89,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ZEAL.CO
-SDF,K+S N AG,Materials,Equity,1’521’926.56,0.01,1’521’926.56,123’533.00,12.32,Germany,Xetra,EUR,SDF.DE
-GBF,BILFINGER,Industrials,Equity,1’408’905.60,0.01,1’408’905.60,24’208.00,58.20,Germany,Xetra,EUR,GBF.DE
-HIAB,HIAB CORPORATION CLASS B,Industrials,Equity,1’373’257.86,0.01,1’373’257.86,29’181.00,47.06,Finland,Nasdaq Omx Helsinki Ltd.,EUR,HIAB.HE
-HOC,HOCHSCHILD MINING PLC,Materials,Equity,1’150’394.47,0.01,1’150’394.47,228’817.00,5.03,United Kingdom,London Stock Exchange,GBP,HOC.L
-CSG,CSG CLASS A NV,Industrials,Equity,1’070’827.12,0.01,1’070’827.12,116’826.00,9.17,Netherlands,Euronext Amsterdam,EUR,CSG.AS
-DHER,DELIVERY HERO,Consumer Discretionary,Equity,1’064’897.10,0.01,1’064’897.10,28’859.00,36.90,Germany,Xetra,EUR,DHER.DE
-KESKOBN0126,KESKO CORP,Consumer Staples,Equity,497’971.20,0.0,497’971.20,19’452.00,25.60,Finland,Nasdaq Omx Helsinki Ltd.,EUR,KESKOBN0126.HE
-SKFVER B,SKF VERTEVO CLASS B,Other,Equity,0.00,0.0,0.00,0.00,0.00,Sweden,Nasdaq Omx Nordic,SEK,SKFVER-B.ST
+HUBN,HUBER & SUHNER AG,Industrials,Equity,2’388’122.03,0.02,2’388’122.03,12’875.00,185.48,Switzerland,SIX Swiss Exchange,CHF,HUBN.SW
+ACX,ACERINOX,Materials,Equity,2’384’734.30,0.02,2’384’734.30,159’514.00,14.95,Spain,Bolsa De Madrid,EUR,ACX.MC
+VPK,KONINKLIJKE VOPAK,Energy,Equity,2’382’062.10,0.02,2’382’062.10,42’461.00,56.10,Netherlands,Euronext Amsterdam,EUR,VPK.AS
+BC,BRUNELLO CUCINELLI,Consumer Discretionary,Equity,2’375’552.00,0.02,2’375’552.00,27’700.00,85.76,Italy,Borsa Italiana,EUR,BC.MI
+R3NK,RENK GROUP AG,Industrials,Equity,2’362’400.48,0.02,2’362’400.48,64’679.00,36.52,Germany,Xetra,EUR,R3NK.DE
+PIRC,PIRELLI & C,Consumer Discretionary,Equity,2’359’223.81,0.02,2’359’223.81,374’183.00,6.30,Italy,Borsa Italiana,EUR,PIRC.MI
+TW.,TAYLOR WIMPEY PLC,Consumer Discretionary,Equity,2’344’066.48,0.02,2’344’066.48,2’708’878.00,0.87,United Kingdom,London Stock Exchange,GBP,TW.L
+TCAP,TP ICAP GROUP PLC,Financials,Equity,2’315’347.36,0.02,2’315’347.36,606’568.00,3.82,United Kingdom,London Stock Exchange,GBP,TCAP.L
+RBREW,ROYAL UNIBREW,Consumer Staples,Equity,2’305’983.66,0.02,2’305’983.66,34’954.00,65.97,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,RBREW.CO
+HIK,HIKMA PHARMACEUTICALS PLC,Health Care,Equity,2’303’857.13,0.02,2’303’857.13,116’539.00,19.77,United Kingdom,London Stock Exchange,GBP,HIK.L
+VZN,VZ HOLDING AG,Financials,Equity,2’288’799.69,0.02,2’288’799.69,11’748.00,194.82,Switzerland,SIX Swiss Exchange,CHF,VZN.SW
+HILS,HILL AND SMITH PLC,Materials,Equity,2’289’162.98,0.02,2’289’162.98,61’201.00,37.40,United Kingdom,London Stock Exchange,GBP,HILS.L
+TUI1,TUI N AG,Consumer Discretionary,Equity,2’289’246.66,0.02,2’289’246.66,337’647.00,6.78,United Kingdom,Xetra,EUR,TUI1.DE
+GRF,GRIFOLS CLASS A,Health Care,Equity,2’275’724.60,0.02,2’275’724.60,236’611.00,9.62,Spain,Bolsa De Madrid,EUR,GRF.MC
+NEXI,NEXI,Financials,Equity,2’272’367.79,0.02,2’272’367.79,508’815.00,4.47,Italy,Borsa Italiana,EUR,NEXI.MI
+PUIG,PUIG BRANDS SA CLASS B,Consumer Staples,Equity,2’269’942.36,0.02,2’269’942.36,101’066.00,22.46,Spain,Bolsa De Madrid,EUR,PUIG.MC
+HBR,HARBOUR ENERGY PLC,Energy,Equity,2’266’332.78,0.02,2’266’332.78,716’614.00,3.16,United Kingdom,London Stock Exchange,GBP,HBR.L
+TBCG,TBC BANK GROUP PLC,Financials,Equity,2’260’506.23,0.02,2’260’506.23,35’644.00,63.42,United Kingdom,London Stock Exchange,GBP,TBCG.L
+PLUS,PLUS500,Financials,Equity,2’249’038.40,0.02,2’249’038.40,55’767.00,40.33,United Kingdom,London Stock Exchange,GBP,PLUS.L
+BKW,BKW N AG,Utilities,Equity,2’248’696.45,0.02,2’248’696.45,15’855.00,141.83,Switzerland,SIX Swiss Exchange,CHF,BKW.SW
+NOD,NORDIC SEMICONDUCTOR,Information Technology,Equity,2’238’872.66,0.02,2’238’872.66,132’416.00,16.91,Norway,Oslo Bors Asa,NOK,NOD.OL
+BC8,BECHTLE AG,Information Technology,Equity,2’223’986.38,0.02,2’223’986.38,65’527.00,33.94,Germany,Xetra,EUR,BC8.DE
+ALLFG,ALLFUNDS GROUP PLC,Financials,Equity,2’213’173.20,0.02,2’213’173.20,225’834.00,9.80,Netherlands,Euronext Amsterdam,EUR,ALLFG.AS
+SFZN,SIEGFRIED HOLDING AG,Health Care,Equity,2’203’354.38,0.02,2’203’354.38,29’815.00,73.90,Switzerland,SIX Swiss Exchange,CHF,SFZN.SW
+AAK,AAK,Consumer Staples,Equity,2’202’457.43,0.02,2’202’457.43,141’950.00,15.52,Sweden,Nasdaq Omx Nordic,SEK,AAK.ST
+ITV,ITV PLC,Communication,Equity,2’191’222.64,0.02,2’191’222.64,2’912’790.00,0.75,United Kingdom,London Stock Exchange,GBP,ITV.L
+KTY,GRUPA KETY,Materials,Equity,2’181’984.98,0.02,2’181’984.98,7’709.00,283.04,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,KTY.WA
+SWEC B,SWECO CLASS B,Industrials,Equity,2’169’320.32,0.02,2’169’320.32,168’728.00,12.86,Sweden,Nasdaq Omx Nordic,SEK,SWEC-B.ST
+BWY,BELLWAY PLC,Consumer Discretionary,Equity,2’155’484.18,0.02,2’155’484.18,85’699.00,25.15,United Kingdom,London Stock Exchange,GBP,BWY.L
+ATS,AT & S AUSTRIA TECHNOLOGIE & SYSTE,Information Technology,Equity,2’134’684.80,0.02,2’134’684.80,19’128.00,111.60,Austria,Wiener Boerse Ag,EUR,ATS.VI
+SOP,SOPRA STERIA GROUP,Information Technology,Equity,2’130’480.00,0.02,2’130’480.00,10’760.00,198.00,France,Nyse Euronext - Euronext Paris,EUR,SOP.PA
+SBNOR,SPAREBANKEN NORGE,Financials,Equity,2’129’719.79,0.02,2’129’719.79,111’944.00,19.02,Norway,Oslo Bors Asa,NOK,SBNOR.OL
+BOL,BOLLORE,Energy,Equity,2’122’794.84,0.02,2’122’794.84,557’164.00,3.81,France,Nyse Euronext - Euronext Paris,EUR,BOL.PA
+FPE3,FUCHS PREF,Materials,Equity,2’106’720.00,0.02,2’106’720.00,47’880.00,44.00,Germany,Xetra,EUR,FPE3.DE
+LATO B,LATOUR INVESTMENT CLASS B,Industrials,Equity,2’103’086.03,0.02,2’103’086.03,107’240.00,19.61,Sweden,Nasdaq Omx Nordic,SEK,LATO-B.ST
+SFSN,SFS GROUP AG,Industrials,Equity,2’102’333.63,0.02,2’102’333.63,13’010.00,161.59,Switzerland,SIX Swiss Exchange,CHF,SFSN.SW
+VONN,VONTOBEL HOLDING AG,Financials,Equity,2’092’553.96,0.02,2’092’553.96,21’822.00,95.89,Switzerland,SIX Swiss Exchange,CHF,VONN.SW
+SUNN,SUNRISE N CLASS A LTD,Communication,Equity,2’084’697.40,0.02,2’084’697.40,49’247.00,42.33,Switzerland,SIX Swiss Exchange,CHF,SUNN.SW
+IFCN,INFICON HOLDING AG,Information Technology,Equity,2’075’761.90,0.02,2’075’761.90,12’300.00,168.76,Switzerland,SIX Swiss Exchange,CHF,IFCN.SW
+HUH1V,HUHTAMAKI,Materials,Equity,2’063’671.20,0.02,2’063’671.20,77’640.00,26.58,Finland,Nasdaq Omx Helsinki Ltd.,EUR,HUH1V.HE
+HTO,HELLENIC TELECOMMUNICATIONS ORGANI,Communication,Equity,2’061’148.68,0.02,2’061’148.68,110’636.00,18.63,Greece,Athens Exchange S.A. Cash Market,EUR,HTO.AT
+UTG,UNITE GROUP REIT PLC,Real Estate,Equity,2’058’689.76,0.02,2’058’689.76,370’411.00,5.56,United Kingdom,London Stock Exchange,GBP,UTG.L
+MOBN,MOBIMO HOLDING AG,Real Estate,Equity,2’038’204.40,0.02,2’038’204.40,5’512.00,369.78,Switzerland,SIX Swiss Exchange,CHF,MOBN.SW
+SCYR,SACYR,Industrials,Equity,2’035’605.58,0.02,2’035’605.58,461’798.00,4.41,Spain,Bolsa De Madrid,EUR,SCYR.MC
+SCT,SOFTCAT PLC,Information Technology,Equity,2’032’809.83,0.02,2’032’809.83,103’141.00,19.71,United Kingdom,London Stock Exchange,GBP,SCT.L
+SHC,SHAFTESBURY CAPITAL REIT PLC,Real Estate,Equity,2’032’112.71,0.02,2’032’112.71,1’134’576.00,1.79,United Kingdom,London Stock Exchange,GBP,SHC.L
+PAF,PAN AFRICAN RESOURCES PLC,Materials,Equity,2’024’095.81,0.02,2’024’095.81,1’707’148.00,1.19,United Kingdom,London Stock Exchange,GBP,PAF.L
+TGS,TGS NOPEC GEOPHYSICAL,Energy,Equity,2’005’974.60,0.02,2’005’974.60,153’511.00,13.07,Norway,Oslo Bors Asa,NOK,TGS.OL
+FDJU,FDJ UNITED,Consumer Discretionary,Equity,1’973’461.32,0.02,1’973’461.32,90’236.00,21.87,France,Nyse Euronext - Euronext Paris,EUR,FDJU.PA
+FLS,FLSMIDTH AND CO CLASS B,Industrials,Equity,1’974’241.19,0.02,1’974’241.19,30’344.00,65.06,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,FLS.CO
+VATN,VALIANT HOLDING AG,Financials,Equity,1’970’130.46,0.02,1’970’130.46,12’291.00,160.29,Switzerland,SIX Swiss Exchange,CHF,VATN.SW
+CMBN,CEMBRA MONEY BANK AG,Financials,Equity,1’953’598.71,0.02,1’953’598.71,20’991.00,93.07,Switzerland,SIX Swiss Exchange,CHF,CMBN.SW
+QLT,QUILTER PLC,Financials,Equity,1’952’300.75,0.02,1’952’300.75,854’398.00,2.28,United Kingdom,London Stock Exchange,GBP,QLT.L
+TEG,TAG IMMOBILIEN AG,Real Estate,Equity,1’931’482.24,0.02,1’931’482.24,158’839.00,12.16,Germany,Xetra,EUR,TEG.DE
+FR,VALEO,Consumer Discretionary,Equity,1’921’993.92,0.02,1’921’993.92,163’296.00,11.77,France,Nyse Euronext - Euronext Paris,EUR,FR.PA
+AKER,AKER,Industrials,Equity,1’887’133.11,0.02,1’887’133.11,18’758.00,100.60,Norway,Oslo Bors Asa,NOK,AKER.OL
+PUM,PUMA,Consumer Discretionary,Equity,1’847’801.16,0.02,1’847’801.16,79’578.00,23.22,Germany,Xetra,EUR,PUM.DE
+AAF,AIRTEL AFRICA PLC,Communication,Equity,1’840’681.00,0.02,1’840’681.00,549’920.00,3.35,United Kingdom,London Stock Exchange,GBP,AAF.L
+AXFO,AXFOOD,Consumer Staples,Equity,1’832’267.91,0.02,1’832’267.91,74’568.00,24.57,Sweden,Nasdaq Omx Nordic,SEK,AXFO.ST
+COTN,COMET HOLDING AG,Information Technology,Equity,1’818’754.12,0.02,1’818’754.12,5’620.00,323.62,Switzerland,SIX Swiss Exchange,CHF,COTN.SW
+COV,COVIVIO SA,Real Estate,Equity,1’798’220.78,0.02,1’798’220.78,40’813.00,44.06,France,Nyse Euronext - Euronext Paris,EUR,COV.PA
+KGX,KION GROUP AG,Industrials,Equity,1’794’528.12,0.02,1’794’528.12,57’739.00,31.08,Germany,Xetra,EUR,KGX.DE
+HOLM B,HOLMEN CLASS B,Materials,Equity,1’651’942.01,0.02,1’651’942.01,65’056.00,25.39,Sweden,Nasdaq Omx Nordic,SEK,HOLM-B.ST
+FTK,FLATEXDEGIRO N,Financials,Equity,1’652’429.76,0.02,1’652’429.76,64’954.00,25.44,Germany,Xetra,EUR,FTK.DE
+ROCK B,ROCKWOOL CLASS B,Industrials,Equity,1’648’311.65,0.02,1’648’311.65,71’159.00,23.16,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ROCK-B.CO
+TOM,TOMRA SYSTEMS,Industrials,Equity,1’645’983.91,0.02,1’645’983.91,214’813.00,7.66,Norway,Oslo Bors Asa,NOK,TOM.OL
+DLN,DERWENT LONDON REIT PLC,Real Estate,Equity,1’632’558.12,0.02,1’632’558.12,72’281.00,22.59,United Kingdom,London Stock Exchange,GBP,DLN.L
+ZEAL,ZEALAND PHARMA,Health Care,Equity,1’544’000.10,0.01,1’544’000.10,47’876.00,32.25,Denmark,Omx Nordic Exchange Copenhagen A/S,DKK,ZEAL.CO
+XTB,XTB,Financials,Equity,1’530’787.63,0.01,1’530’787.63,59’033.00,25.93,Poland,Warsaw Stock Exchange/Equities/Main Market,PLN,XTB.WA
+SDF,K+S N AG,Materials,Equity,1’516’985.24,0.01,1’516’985.24,123’533.00,12.28,Germany,Xetra,EUR,SDF.DE
+AG1,AUTO1 GROUP,Consumer Discretionary,Equity,1’512’394.45,0.01,1’512’394.45,106’883.00,14.15,Germany,Xetra,EUR,AG1.DE
+HIAB,HIAB CORPORATION CLASS B,Industrials,Equity,1’404’189.72,0.01,1’404’189.72,29’181.00,48.12,Finland,Nasdaq Omx Helsinki Ltd.,EUR,HIAB.HE
+GBF,BILFINGER,Industrials,Equity,1’402’853.60,0.01,1’402’853.60,24’208.00,57.95,Germany,Xetra,EUR,GBF.DE
+HOC,HOCHSCHILD MINING PLC,Materials,Equity,1’175’720.40,0.01,1’175’720.40,228’817.00,5.14,United Kingdom,London Stock Exchange,GBP,HOC.L
+DHER,DELIVERY HERO,Consumer Discretionary,Equity,1’074’997.75,0.01,1’074’997.75,28’859.00,37.25,Germany,Xetra,EUR,DHER.DE
+CSG,CSG CLASS A NV,Industrials,Equity,1’052’835.91,0.01,1’052’835.91,116’826.00,9.01,Netherlands,Euronext Amsterdam,EUR,CSG.AS
+KESKOBN0126,KESKO CORP,Consumer Staples,Equity,505’752.00,0.0,505’752.00,19’452.00,26.00,Finland,Nasdaq Omx Helsinki Ltd.,EUR,KESKOBN0126.HE
 -,PERNOD RICARD COUPON,Consumer Staples,Equity,1.53,0.0,1.53,152’525.00,0.00,France,Nyse Euronext - Euronext Paris,EUR,-.PA
