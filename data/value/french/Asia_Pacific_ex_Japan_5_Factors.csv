@@ -1,4 +1,4 @@
-This file was created using the 202609 Bloomberg database.
+This file was created using the 202610 Bloomberg database.
 
 Missing data are indicated by -99.99.
 
@@ -439,7 +439,8 @@ Missing data are indicated by -99.99.
 202606   ,-4.10   ,-2.89   ,-4.69    ,4.90    ,1.89    ,0.29
 202607    ,5.27   ,-5.54    ,5.88    ,2.03    ,1.86    ,0.33
 202608    ,3.01    ,2.42   ,-3.36    ,0.85   ,-4.89    ,0.29
-202609   ,-4.40    ,0.30    ,3.55    ,0.90    ,1.16    ,0.31
+202609   ,-4.40    ,0.30    ,3.55    ,0.89    ,1.17    ,0.31
+202610   ,-1.73   ,-4.98    ,3.25    ,3.48    ,4.71    ,0.36
 
 
 

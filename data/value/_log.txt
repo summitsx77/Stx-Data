@@ -1,4 +1,4 @@
-2026-11-29 03:35 UTC
+2026-12-06 03:37 UTC
 french F-F_Research_Data_Factors_CSV.zip: OK
 french F-F_Research_Data_5_Factors_2x3_CSV.zip: OK
 french F-F_Momentum_Factor_CSV.zip: OK
@@ -31,6 +31,6 @@ french North_America_6_Portfolios_ME_BE-ME_CSV.zip: OK
 french Emerging_Markets_6_Portfolios_ME_BE-ME_CSV.zip: OK
 french Developed_Mom_Factor_CSV.zip: OK
 french Developed_ex_US_Mom_Factor_CSV.zip: OK
-cik_ext: 819 Labels, 852 CIKs (davon per Name 22, per Muster 56)
+cik_ext: 819 Labels, 852 CIKs (davon per Name 22, per Muster 55)
 fsds 2026q2: 47257 Werte, 617 Firmen
 fsds 2026q3: 59908 Werte, 614 Firmen
