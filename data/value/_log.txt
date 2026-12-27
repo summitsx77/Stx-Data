@@ -1,4 +1,4 @@
-2026-12-20 08:44 UTC
+2026-12-27 09:33 UTC
 french F-F_Research_Data_Factors_CSV.zip: OK
 french F-F_Research_Data_5_Factors_2x3_CSV.zip: OK
 french F-F_Momentum_Factor_CSV.zip: OK
@@ -31,6 +31,75 @@ french North_America_6_Portfolios_ME_BE-ME_CSV.zip: OK
 french Emerging_Markets_6_Portfolios_ME_BE-ME_CSV.zip: OK
 french Developed_Mom_Factor_CSV.zip: OK
 french Developed_ex_US_Mom_Factor_CSV.zip: OK
-cik_ext: 821 Labels, 854 CIKs (davon per Name 22, per Muster 56)
-fsds 2026q2: 47400 Werte, 619 Firmen
-fsds 2026q3: 60113 Werte, 616 Firmen
+cik_ext: 820 Labels, 853 CIKs (davon per Name 22, per Muster 56)
+fsds 2009q1: 0 Werte, 0 Firmen
+fsds 2009q2: 728 Werte, 12 Firmen
+fsds 2009q3: 31311 Werte, 361 Firmen
+fsds 2009q4: 34165 Werte, 391 Firmen
+fsds 2010q1: 33084 Werte, 395 Firmen
+fsds 2010q2: 26887 Werte, 389 Firmen
+fsds 2010q3: 54041 Werte, 601 Firmen
+fsds 2010q4: 57294 Werte, 633 Firmen
+fsds 2011q1: 64806 Werte, 642 Firmen
+fsds 2011q2: 47383 Werte, 644 Firmen
+fsds 2011q3: 61799 Werte, 670 Firmen
+fsds 2011q4: 63404 Werte, 672 Firmen
+fsds 2012q1: 76874 Werte, 682 Firmen
+fsds 2012q2: 50377 Werte, 682 Firmen
+fsds 2012q3: 63725 Werte, 677 Firmen
+fsds 2012q4: 64280 Werte, 686 Firmen
+fsds 2013q1: 78713 Werte, 672 Firmen
+fsds 2013q2: 52474 Werte, 685 Firmen
+fsds 2013q3: 64160 Werte, 687 Firmen
+fsds 2013q4: 65149 Werte, 697 Firmen
+fsds 2014q1: 77397 Werte, 677 Firmen
+fsds 2014q2: 52450 Werte, 689 Firmen
+fsds 2014q3: 64194 Werte, 685 Firmen
+fsds 2014q4: 66878 Werte, 699 Firmen
+fsds 2015q1: 79040 Werte, 689 Firmen
+fsds 2015q2: 51887 Werte, 684 Firmen
+fsds 2015q3: 64098 Werte, 689 Firmen
+fsds 2015q4: 65392 Werte, 693 Firmen
+fsds 2016q1: 80462 Werte, 689 Firmen
+fsds 2016q2: 50767 Werte, 684 Firmen
+fsds 2016q3: 58062 Werte, 620 Firmen
+fsds 2016q4: 64473 Werte, 677 Firmen
+fsds 2017q1: 78393 Werte, 673 Firmen
+fsds 2017q2: 50554 Werte, 671 Firmen
+fsds 2017q3: 62480 Werte, 661 Firmen
+fsds 2017q4: 63023 Werte, 668 Firmen
+fsds 2018q1: 76510 Werte, 655 Firmen
+fsds 2018q2: 52315 Werte, 665 Firmen
+fsds 2018q3: 62434 Werte, 659 Firmen
+fsds 2018q4: 63536 Werte, 662 Firmen
+fsds 2019q1: 76361 Werte, 646 Firmen
+fsds 2019q2: 54265 Werte, 661 Firmen
+fsds 2019q3: 64719 Werte, 650 Firmen
+fsds 2019q4: 67892 Werte, 655 Firmen
+fsds 2020q1: 78256 Werte, 649 Firmen
+fsds 2020q2: 50349 Werte, 644 Firmen
+fsds 2020q3: 65659 Werte, 649 Firmen
+fsds 2020q4: 65949 Werte, 650 Firmen
+fsds 2021q1: 71842 Werte, 649 Firmen
+fsds 2021q2: 50024 Werte, 647 Firmen
+fsds 2021q3: 64059 Werte, 647 Firmen
+fsds 2021q4: 64039 Werte, 645 Firmen
+fsds 2022q1: 62038 Werte, 648 Firmen
+fsds 2022q2: 49280 Werte, 641 Firmen
+fsds 2022q3: 62953 Werte, 638 Firmen
+fsds 2022q4: 64464 Werte, 640 Firmen
+fsds 2023q1: 60421 Werte, 640 Firmen
+fsds 2023q2: 50032 Werte, 641 Firmen
+fsds 2023q3: 63030 Werte, 632 Firmen
+fsds 2023q4: 64269 Werte, 638 Firmen
+fsds 2024q1: 60164 Werte, 633 Firmen
+fsds 2024q2: 50850 Werte, 643 Firmen
+fsds 2024q3: 62009 Werte, 634 Firmen
+fsds 2024q4: 64124 Werte, 636 Firmen
+fsds 2025q1: 59308 Werte, 632 Firmen
+fsds 2025q2: 49302 Werte, 635 Firmen
+fsds 2025q3: 61037 Werte, 625 Firmen
+fsds 2025q4: 62536 Werte, 631 Firmen
+fsds 2026q1: 57076 Werte, 620 Firmen
+fsds 2026q2: 47303 Werte, 618 Firmen
+fsds 2026q3: 60027 Werte, 615 Firmen
